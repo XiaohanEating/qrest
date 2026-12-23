@@ -1,5 +1,7 @@
 # QReST
 
+Repository: https://github.com/XiaohanEating/qrest
+
 QReST is a reliable incremental simulation framework for quantum error-correction (QEC) design-space exploration. It reuses valid intermediate circuits, detector error models, samples, and decoder outputs while checking dependency completeness, artifact identity, and stochastic-task identity. When a dependency cannot be resolved, QReST isolates the affected execution region and records provenance for reproducibility.
 
 This release contains the QReST implementation, reproducible experiment drivers, machine-readable result data, and pinned third-party source trees. It deliberately excludes the manuscript, manuscript source, paper figures, figure-generation directories, and paper build products.
