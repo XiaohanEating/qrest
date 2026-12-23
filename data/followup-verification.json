@@ -1,0 +1,17 @@
+{
+  "created_utc": "2026-12-20T16:43:47.149999+00:00",
+  "status": {
+    "report_updated": true,
+    "mandala_equivalence": "failed, 20 of 62 DEM hashes differ in each of 7 pairs",
+    "mandala_call_count": "unverified, console reports 250 calls while SQL query returns 0",
+    "tcad_tests": "not revalidated in intended Stim 1.16 environment; default Stim 1.14 run had 30 failed, 40 passed due missing instruction tag API",
+    "historical_regression": "TCAD 68 passed and project 288 passed, historical records only"
+  },
+  "files": {
+    "research/tcad-incremental-2026-12-20/controlled/final-report.md": "b923b6d2f1e00ab75c187191a1239efc06f55c0ca467d1508db01015bc019009",
+    "research/tcad-incremental-2026-12-20/results/mandala/stim-repeated.json": "09f38f5fbcb946d61bb2cdbf69f8084aa02ccd02652ca19a74a7bd9fd2b37e19",
+    "research/tcad-incremental-2026-12-20/results/mandala/stim-repeated-reclean.json": "7de572826e42f6b4344440f910fa3ee3f306e9dc33fbbeb16b69a38a8077c9e5",
+    "research/tcad-incremental-2026-12-20/results/controlled-repair-close-loop-v2/repair-replay.json": "49450c9c67a852867e5f0be4e360f9fa8b48c572ccf031eb5306e412d1d83206",
+    "experiments/tcad/controlled/mandala_benchmark.py": "e81757c1f322f57b0a098d75a0dbb764dfc87195a2e917ede36cbb71f62f099e"
+  }
+}

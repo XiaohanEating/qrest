@@ -1,0 +1,34 @@
+{
+  "environment_type": "local Conda environment",
+  "environment_name": "dac",
+  "python_executable": "C:\\Users\\lenovo\\.conda\\envs\\dac\\python.exe",
+  "python": "Python 3.11.17",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "core_packages": {
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "stim": "1.16.0",
+    "pymatching": "2.4.0",
+    "pytest": "9.1.1",
+    "pandas": "3.0.6",
+    "joblib": "1.6.0",
+    "ldpc": "2.4.1",
+    "qldpc": "0.4.1",
+    "sinter": "1.16.0"
+  },
+  "mandala_adapter": {
+    "distribution": "pymandala==0.2.0a0",
+    "source": "amakelov/mandala",
+    "commit": "f9b74695f5add8e3382eb984c1dfca605c7ef106",
+    "additional_dependencies": [
+      "graphviz==0.21",
+      "pyarrow==26.0.1",
+      "ipython==9.19.1"
+    ]
+  },
+  "base_lock_sha256": "91a8c522b9e7b5aee62a58fc2612d75f907e31b6c073fa5d63f16849b0bd2b9f",
+  "conda_freeze_file": "unified-environment/pip-freeze-conda.txt",
+  "conda_freeze_sha256": "c0a2ef5c1fe6765a7287dc1f24b0c3ceb629120cb7c1a84abc272941d36d5cbe",
+  "pip_check": "passed with PYTHONNOUSERSITE=1",
+  "user_site_disabled_for_runs": true
+}

@@ -1,0 +1,35 @@
+{
+  "environment": {
+    "python": "3.11.17 | packaged by Anaconda, Inc. | (main, Oct  1 2026, 20:16:54) [MSC v.1942 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "stim": "1.16.0",
+    "pymatching": "2.4.0"
+  },
+  "configuration_change": {
+    "from": "zero",
+    "to": "matching"
+  },
+  "shots": 256,
+  "baseline_zero_count": 26,
+  "observed_reads_on_decoder": [
+    "decoder_mode"
+  ],
+  "changed_pre_repair_audit": {
+    "changes": [
+      [
+        "decode",
+        "decoder_mode"
+      ]
+    ],
+    "missing_trace": []
+  },
+  "forced_nodes": [
+    "decode"
+  ],
+  "repair_attempts": 1,
+  "repaired_error_count": 5,
+  "direct_error_count": 5,
+  "repaired_matches_direct": true,
+  "elapsed_s": 0.023618599982000887,
+  "result_sha256": "dd0c882e13aefcd51afeae75adc402c3d3c0e91cba80921f57bcc9ed1d76016e"
+}

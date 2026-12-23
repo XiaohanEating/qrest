@@ -1,0 +1,36 @@
+{
+  "instances": [
+    {
+      "family": "BB",
+      "name": "bb-72",
+      "quits_ctor": {
+        "l": 6,
+        "m": 6,
+        "A_x_pows": [3],
+        "A_y_pows": [1, 2],
+        "B_x_pows": [1, 2],
+        "B_y_pows": [3]
+      },
+      "strategies": ["zxcoloration", "custom"]
+    },
+    {
+      "family": "HGP",
+      "name": "hgp-3x3",
+      "quits_ctor": {
+        "h1": [[1, 1, 0], [0, 1, 1]],
+        "h2": [[1, 1, 0], [0, 1, 1]]
+      },
+      "strategies": ["zxcoloration", "custom"]
+    },
+    {
+      "family": "QLP",
+      "name": "qlp-lift12",
+      "quits_ctor": {
+        "b1": [[0, 0], [0, 3]],
+        "b2": [[0, 1, 0], [1, 0, 3]],
+        "lift_size": 12
+      },
+      "strategies": ["zxcoloration", "custom"]
+    }
+  ]
+}

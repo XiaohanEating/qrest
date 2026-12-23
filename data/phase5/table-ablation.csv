@@ -1,0 +1,6 @@
+inconsistent_runs,method,provenance_mismatches,run_isolated_nodes,runs,scientific_mismatches,wall_s
+20,declared,125,0,30,4,6.687282000057166
+0,dynamic,7,0,30,0,23.128534799907357
+0,static,6,0,30,0,16.33593379991362
+0,with_provenance,6,0,30,0,19.369424999895273
+0,full,0,116,30,0,18.109992599958787

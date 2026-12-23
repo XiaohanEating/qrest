@@ -1,0 +1,343 @@
+{
+  "artifact_identity_condition": "I(a)=I(b) implies equivalent behavior in every permitted consumer",
+  "targets": {
+    "X-plain": {
+      "artifact": "identity-raw/targets/X-plain.artifact",
+      "digest": "d8cf538a062daf71b10f3d67b8dd502209cf3b113e223dd53e966ba7c237b061",
+      "native_reference": [
+        false
+      ],
+      "native_roundtrip": true
+    },
+    "X-inverted": {
+      "artifact": "identity-raw/targets/X-inverted.artifact",
+      "digest": "a94a91d5231a0716cfb9e1d163f989da93a0950eae304720d16b0eb56b508319",
+      "native_reference": [
+        true
+      ],
+      "native_roundtrip": true
+    },
+    "Y-plain": {
+      "artifact": "identity-raw/targets/Y-plain.artifact",
+      "digest": "1f1019ae75a45427a4e14f2adafdb1fba1e26de7d5af313841642e2dd846be73",
+      "native_reference": [
+        false
+      ],
+      "native_roundtrip": true
+    },
+    "Y-inverted": {
+      "artifact": "identity-raw/targets/Y-inverted.artifact",
+      "digest": "b629d03e77ca6d1630a76bd4db07c2fabbeb2c2ab09721053f83d2cc8a0d569f",
+      "native_reference": [
+        true
+      ],
+      "native_roundtrip": true
+    },
+    "Z-plain": {
+      "artifact": "identity-raw/targets/Z-plain.artifact",
+      "digest": "e750ae9b47173516bdca236c4747dc086cc22869b6f7935aa8229fcdabafc8c8",
+      "native_reference": [
+        true
+      ],
+      "native_roundtrip": true
+    },
+    "Z-inverted": {
+      "artifact": "identity-raw/targets/Z-inverted.artifact",
+      "digest": "1d610c6ef625d15aa6724e4b468de7f39d181d3e32c0259af0ec6dc50b8eb854",
+      "native_reference": [
+        false
+      ],
+      "native_roundtrip": true
+    }
+  },
+  "axis_steps": [
+    {
+      "step": 0,
+      "axis": "X",
+      "incremental": [
+        true
+      ],
+      "reference": [
+        true
+      ],
+      "statuses": {
+        "circuit": "built",
+        "measurement": "built"
+      },
+      "array_file": "identity-raw/axis/step-0/measurements.npz"
+    },
+    {
+      "step": 1,
+      "axis": "Z",
+      "incremental": [
+        false
+      ],
+      "reference": [
+        false
+      ],
+      "statuses": {
+        "circuit": "built",
+        "measurement": "built"
+      },
+      "array_file": "identity-raw/axis/step-1/measurements.npz"
+    },
+    {
+      "step": 2,
+      "axis": "Z",
+      "incremental": [
+        false
+      ],
+      "reference": [
+        false
+      ],
+      "statuses": {
+        "circuit": "reused",
+        "measurement": "reused"
+      },
+      "array_file": "identity-raw/axis/step-2/measurements.npz"
+    },
+    {
+      "step": 3,
+      "axis": "X",
+      "incremental": [
+        true
+      ],
+      "reference": [
+        true
+      ],
+      "statuses": {
+        "circuit": "reused",
+        "measurement": "reused"
+      },
+      "array_file": "identity-raw/axis/step-3/measurements.npz"
+    }
+  ],
+  "fallback_steps": [
+    {
+      "step": 0,
+      "axis": "X",
+      "statuses": {
+        "circuit": "forced-rebuild",
+        "independent": "built",
+        "measurement": "forced-rebuild"
+      },
+      "scopes": {
+        "circuit": "run_memory_unrepresented",
+        "independent": "shared_cache",
+        "measurement": "run_isolated"
+      },
+      "metrics": {
+        "unrepresented_nodes": 1,
+        "dynamic_conservative_nodes": 2,
+        "run_isolated_nodes": 1
+      },
+      "array_file": "identity-raw/fallback/step-0/measurements.npz"
+    },
+    {
+      "step": 1,
+      "axis": "Z",
+      "statuses": {
+        "circuit": "forced-rebuild",
+        "independent": "reused",
+        "measurement": "forced-rebuild"
+      },
+      "scopes": {
+        "circuit": "run_memory_unrepresented",
+        "independent": "shared_cache",
+        "measurement": "run_isolated"
+      },
+      "metrics": {
+        "unrepresented_nodes": 1,
+        "dynamic_conservative_nodes": 2,
+        "run_isolated_nodes": 1
+      },
+      "array_file": "identity-raw/fallback/step-1/measurements.npz"
+    },
+    {
+      "step": 2,
+      "axis": "X",
+      "statuses": {
+        "circuit": "forced-rebuild",
+        "independent": "reused",
+        "measurement": "forced-rebuild"
+      },
+      "scopes": {
+        "circuit": "run_memory_unrepresented",
+        "independent": "shared_cache",
+        "measurement": "run_isolated"
+      },
+      "metrics": {
+        "unrepresented_nodes": 1,
+        "dynamic_conservative_nodes": 2,
+        "run_isolated_nodes": 1
+      },
+      "array_file": "identity-raw/fallback/step-2/measurements.npz"
+    }
+  ],
+  "dem": {
+    "native_roundtrip": true,
+    "tag_changes_identity": true,
+    "digest": "158ca7d698541c5086942b74db85a1ea04a9b5960a76f15500b9d8eba6dbe24a",
+    "untagged_digest": "002778aaa84dad01d6572d307e5a90c38732acd4c822d9ad03d62e227070e8e6"
+  },
+  "status": "passed",
+  "checks_passed": 95,
+  "raw_files": [
+    {
+      "path": "identity-raw/axis/step-0/incremental-circuit.artifact",
+      "sha256": "a94a91d5231a0716cfb9e1d163f989da93a0950eae304720d16b0eb56b508319"
+    },
+    {
+      "path": "identity-raw/axis/step-0/incremental-circuit.txt",
+      "sha256": "54c2f135b3139428e54d6e4a9792bbca5c7847ed1808e5fbc52baff7407a17f2"
+    },
+    {
+      "path": "identity-raw/axis/step-0/measurements.npz",
+      "sha256": "0bf263560de1455ad055e77cebefdf1ff860383b1e5c910699d43bfdb851cfe6"
+    },
+    {
+      "path": "identity-raw/axis/step-0/reference-circuit.artifact",
+      "sha256": "a94a91d5231a0716cfb9e1d163f989da93a0950eae304720d16b0eb56b508319"
+    },
+    {
+      "path": "identity-raw/axis/step-0/reference-circuit.txt",
+      "sha256": "54c2f135b3139428e54d6e4a9792bbca5c7847ed1808e5fbc52baff7407a17f2"
+    },
+    {
+      "path": "identity-raw/axis/step-1/incremental-circuit.artifact",
+      "sha256": "1d610c6ef625d15aa6724e4b468de7f39d181d3e32c0259af0ec6dc50b8eb854"
+    },
+    {
+      "path": "identity-raw/axis/step-1/incremental-circuit.txt",
+      "sha256": "25c3174b7aaddd7260a252db7b0eb21439dad57a5cfa31fa7f0b37aa4f2da82d"
+    },
+    {
+      "path": "identity-raw/axis/step-1/measurements.npz",
+      "sha256": "6ad7b3bbc96cbf870a5d311f2c6064fb38ca430e5075ce52f2fc8f9d9e57a88f"
+    },
+    {
+      "path": "identity-raw/axis/step-1/reference-circuit.artifact",
+      "sha256": "1d610c6ef625d15aa6724e4b468de7f39d181d3e32c0259af0ec6dc50b8eb854"
+    },
+    {
+      "path": "identity-raw/axis/step-1/reference-circuit.txt",
+      "sha256": "25c3174b7aaddd7260a252db7b0eb21439dad57a5cfa31fa7f0b37aa4f2da82d"
+    },
+    {
+      "path": "identity-raw/axis/step-2/incremental-circuit.artifact",
+      "sha256": "1d610c6ef625d15aa6724e4b468de7f39d181d3e32c0259af0ec6dc50b8eb854"
+    },
+    {
+      "path": "identity-raw/axis/step-2/incremental-circuit.txt",
+      "sha256": "25c3174b7aaddd7260a252db7b0eb21439dad57a5cfa31fa7f0b37aa4f2da82d"
+    },
+    {
+      "path": "identity-raw/axis/step-2/measurements.npz",
+      "sha256": "6ad7b3bbc96cbf870a5d311f2c6064fb38ca430e5075ce52f2fc8f9d9e57a88f"
+    },
+    {
+      "path": "identity-raw/axis/step-2/reference-circuit.artifact",
+      "sha256": "1d610c6ef625d15aa6724e4b468de7f39d181d3e32c0259af0ec6dc50b8eb854"
+    },
+    {
+      "path": "identity-raw/axis/step-2/reference-circuit.txt",
+      "sha256": "25c3174b7aaddd7260a252db7b0eb21439dad57a5cfa31fa7f0b37aa4f2da82d"
+    },
+    {
+      "path": "identity-raw/axis/step-3/incremental-circuit.artifact",
+      "sha256": "a94a91d5231a0716cfb9e1d163f989da93a0950eae304720d16b0eb56b508319"
+    },
+    {
+      "path": "identity-raw/axis/step-3/incremental-circuit.txt",
+      "sha256": "54c2f135b3139428e54d6e4a9792bbca5c7847ed1808e5fbc52baff7407a17f2"
+    },
+    {
+      "path": "identity-raw/axis/step-3/measurements.npz",
+      "sha256": "0bf263560de1455ad055e77cebefdf1ff860383b1e5c910699d43bfdb851cfe6"
+    },
+    {
+      "path": "identity-raw/axis/step-3/reference-circuit.artifact",
+      "sha256": "a94a91d5231a0716cfb9e1d163f989da93a0950eae304720d16b0eb56b508319"
+    },
+    {
+      "path": "identity-raw/axis/step-3/reference-circuit.txt",
+      "sha256": "54c2f135b3139428e54d6e4a9792bbca5c7847ed1808e5fbc52baff7407a17f2"
+    },
+    {
+      "path": "identity-raw/dem/restored.artifact",
+      "sha256": "158ca7d698541c5086942b74db85a1ea04a9b5960a76f15500b9d8eba6dbe24a"
+    },
+    {
+      "path": "identity-raw/dem/restored.txt",
+      "sha256": "0c19f80a3b713033e1a84c68128ad97fea7b7fa11f9bab0a5e9075a75f04828b"
+    },
+    {
+      "path": "identity-raw/dem/tagged.artifact",
+      "sha256": "158ca7d698541c5086942b74db85a1ea04a9b5960a76f15500b9d8eba6dbe24a"
+    },
+    {
+      "path": "identity-raw/dem/tagged.txt",
+      "sha256": "0c19f80a3b713033e1a84c68128ad97fea7b7fa11f9bab0a5e9075a75f04828b"
+    },
+    {
+      "path": "identity-raw/fallback/step-0/measurements.npz",
+      "sha256": "0bf263560de1455ad055e77cebefdf1ff860383b1e5c910699d43bfdb851cfe6"
+    },
+    {
+      "path": "identity-raw/fallback/step-1/measurements.npz",
+      "sha256": "6ad7b3bbc96cbf870a5d311f2c6064fb38ca430e5075ce52f2fc8f9d9e57a88f"
+    },
+    {
+      "path": "identity-raw/fallback/step-2/measurements.npz",
+      "sha256": "0bf263560de1455ad055e77cebefdf1ff860383b1e5c910699d43bfdb851cfe6"
+    },
+    {
+      "path": "identity-raw/targets/X-inverted.artifact",
+      "sha256": "a94a91d5231a0716cfb9e1d163f989da93a0950eae304720d16b0eb56b508319"
+    },
+    {
+      "path": "identity-raw/targets/X-inverted.txt",
+      "sha256": "54c2f135b3139428e54d6e4a9792bbca5c7847ed1808e5fbc52baff7407a17f2"
+    },
+    {
+      "path": "identity-raw/targets/X-plain.artifact",
+      "sha256": "d8cf538a062daf71b10f3d67b8dd502209cf3b113e223dd53e966ba7c237b061"
+    },
+    {
+      "path": "identity-raw/targets/X-plain.txt",
+      "sha256": "d11232b575d332affe22e2daea8493491f7ce78a41b46e90642bd3a30f62328a"
+    },
+    {
+      "path": "identity-raw/targets/Y-inverted.artifact",
+      "sha256": "b629d03e77ca6d1630a76bd4db07c2fabbeb2c2ab09721053f83d2cc8a0d569f"
+    },
+    {
+      "path": "identity-raw/targets/Y-inverted.txt",
+      "sha256": "45bfbb3abd4a8b34be48842fad9030e926bc1f72d4957b0102079fa59f1b3db7"
+    },
+    {
+      "path": "identity-raw/targets/Y-plain.artifact",
+      "sha256": "1f1019ae75a45427a4e14f2adafdb1fba1e26de7d5af313841642e2dd846be73"
+    },
+    {
+      "path": "identity-raw/targets/Y-plain.txt",
+      "sha256": "4f65c23eb4f941f305af40cce142e6aaf1cae1d5a2e72d65715f6635f0b6c054"
+    },
+    {
+      "path": "identity-raw/targets/Z-inverted.artifact",
+      "sha256": "1d610c6ef625d15aa6724e4b468de7f39d181d3e32c0259af0ec6dc50b8eb854"
+    },
+    {
+      "path": "identity-raw/targets/Z-inverted.txt",
+      "sha256": "25c3174b7aaddd7260a252db7b0eb21439dad57a5cfa31fa7f0b37aa4f2da82d"
+    },
+    {
+      "path": "identity-raw/targets/Z-plain.artifact",
+      "sha256": "e750ae9b47173516bdca236c4747dc086cc22869b6f7935aa8229fcdabafc8c8"
+    },
+    {
+      "path": "identity-raw/targets/Z-plain.txt",
+      "sha256": "fc1c78b400c612f794e5893d00cb7ccf85f037d2bc9a6ca54dd2a2139f7c338a"
+    }
+  ]
+}

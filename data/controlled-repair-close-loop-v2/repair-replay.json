@@ -1,0 +1,455 @@
+{
+  "environment": "3.11.17;stim=1.16.0;numpy=2.4.6;pymatching=2.4.0;quits=1.2.0;joblib=1.6.0;ldpc=2.4.1",
+  "python": "3.11.17 (main, Oct  9 2026, 15:19:27) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "seed": "0",
+  "cases": [
+    {
+      "case": {
+        "project": "Stim",
+        "organization": "explicit",
+        "code": null,
+        "change": "noise",
+        "base": {
+          "distance": 3,
+          "rounds": 3,
+          "physical_error_rate": 0.001,
+          "decompose_errors": true,
+          "shots": 16,
+          "sampler_seed": 7
+        },
+        "changed": {
+          "distance": 3,
+          "rounds": 3,
+          "physical_error_rate": 0.02,
+          "decompose_errors": true,
+          "shots": 16,
+          "sampler_seed": 7
+        }
+      },
+      "initial_hashes": {
+        "circuit": "5426c847917b7379e7432adda621479c36cfb6707c5b5ea0bd4e2287705484ae",
+        "dem": "a4d2cb8c6b498b6d2169bfb205a0f7d4990d4adb863ca8a668dff73bfc1c5918",
+        "samples": "0a0354e2ddf3e3acfe8261abecbf41c9bc136985588efe570d2d72861ebe6484",
+        "predictions": "24a7345f6e65636a8b6f04c6e82389dd04bff84e476fd872c8fa2039d4a6c37f",
+        "logical_failure": "b9e86225a402709497667a3c613ec39191eadaf529a6714410d2edeb38372103"
+      },
+      "pre_repair_audit": {
+        "changes": [],
+        "missing_trace": []
+      },
+      "final_audit": {
+        "changes": [],
+        "missing_trace": []
+      },
+      "repair_attempts": 0,
+      "forced_nodes": [],
+      "forced_rebuild_nodes": 0,
+      "equality": {
+        "circuit": true,
+        "dem": true,
+        "samples": true,
+        "predictions": true,
+        "logical_failure": true
+      },
+      "elapsed_s": 0.17071479998412542
+    },
+    {
+      "case": {
+        "project": "Stim",
+        "organization": "explicit",
+        "code": null,
+        "change": "dem",
+        "base": {
+          "distance": 3,
+          "rounds": 3,
+          "physical_error_rate": 0.001,
+          "decompose_errors": true,
+          "shots": 16,
+          "sampler_seed": 7
+        },
+        "changed": {
+          "distance": 3,
+          "rounds": 3,
+          "physical_error_rate": 0.001,
+          "decompose_errors": false,
+          "shots": 16,
+          "sampler_seed": 7
+        }
+      },
+      "initial_hashes": {
+        "circuit": "5426c847917b7379e7432adda621479c36cfb6707c5b5ea0bd4e2287705484ae",
+        "dem": "a4d2cb8c6b498b6d2169bfb205a0f7d4990d4adb863ca8a668dff73bfc1c5918",
+        "samples": "0a0354e2ddf3e3acfe8261abecbf41c9bc136985588efe570d2d72861ebe6484",
+        "predictions": "24a7345f6e65636a8b6f04c6e82389dd04bff84e476fd872c8fa2039d4a6c37f",
+        "logical_failure": "b9e86225a402709497667a3c613ec39191eadaf529a6714410d2edeb38372103"
+      },
+      "pre_repair_audit": {
+        "changes": [],
+        "missing_trace": []
+      },
+      "final_audit": {
+        "changes": [],
+        "missing_trace": []
+      },
+      "repair_attempts": 0,
+      "forced_nodes": [],
+      "forced_rebuild_nodes": 0,
+      "equality": {
+        "circuit": true,
+        "dem": true,
+        "samples": true,
+        "predictions": true,
+        "logical_failure": true
+      },
+      "elapsed_s": 0.07204889997956343
+    },
+    {
+      "case": {
+        "project": "Stim",
+        "organization": "dynamic",
+        "code": null,
+        "change": "dynamic_primary",
+        "base": {
+          "distance": 3,
+          "rounds": 3,
+          "physical_error_rate": 0.001,
+          "decompose_errors": true,
+          "shots": 16,
+          "sampler_seed": 7,
+          "noise_key": "physical_error_rate",
+          "alternate_error_rate": 0.01
+        },
+        "changed": {
+          "distance": 3,
+          "rounds": 3,
+          "physical_error_rate": 0.02,
+          "decompose_errors": true,
+          "shots": 16,
+          "sampler_seed": 7,
+          "noise_key": "physical_error_rate",
+          "alternate_error_rate": 0.01
+        }
+      },
+      "initial_hashes": {
+        "circuit": "5426c847917b7379e7432adda621479c36cfb6707c5b5ea0bd4e2287705484ae",
+        "dem": "a4d2cb8c6b498b6d2169bfb205a0f7d4990d4adb863ca8a668dff73bfc1c5918",
+        "samples": "0a0354e2ddf3e3acfe8261abecbf41c9bc136985588efe570d2d72861ebe6484",
+        "predictions": "24a7345f6e65636a8b6f04c6e82389dd04bff84e476fd872c8fa2039d4a6c37f",
+        "logical_failure": "b9e86225a402709497667a3c613ec39191eadaf529a6714410d2edeb38372103"
+      },
+      "pre_repair_audit": {
+        "changes": [],
+        "missing_trace": []
+      },
+      "final_audit": {
+        "changes": [],
+        "missing_trace": []
+      },
+      "repair_attempts": 0,
+      "forced_nodes": [],
+      "forced_rebuild_nodes": 0,
+      "equality": {
+        "circuit": true,
+        "dem": true,
+        "samples": true,
+        "predictions": true,
+        "logical_failure": true
+      },
+      "elapsed_s": 0.15925050000078045
+    },
+    {
+      "case": {
+        "project": "Stim",
+        "organization": "dynamic",
+        "code": null,
+        "change": "dynamic_alternate",
+        "base": {
+          "distance": 3,
+          "rounds": 3,
+          "physical_error_rate": 0.001,
+          "decompose_errors": true,
+          "shots": 16,
+          "sampler_seed": 7,
+          "noise_key": "alternate_error_rate",
+          "alternate_error_rate": 0.01
+        },
+        "changed": {
+          "distance": 3,
+          "rounds": 3,
+          "physical_error_rate": 0.001,
+          "decompose_errors": true,
+          "shots": 16,
+          "sampler_seed": 7,
+          "noise_key": "alternate_error_rate",
+          "alternate_error_rate": 0.05
+        }
+      },
+      "initial_hashes": {
+        "circuit": "fd8341a8f81476e7098db766b8614702a29a298c572a4dd064c948f979b5ac83",
+        "dem": "c39b13998287baaec1e236eff55638cc235d4519ac28a5692d92ddf967615cd9",
+        "samples": "2670524e3581e9f4132d4852404546644ce6d98ee00f34f79ef6fc96e25778f9",
+        "predictions": "309f1d88c83fa0eb2b5e67e60aecde3e14522e9533b47d4f4ae0417adac3e604",
+        "logical_failure": "794df9986a386ca62a9b1c95732ce3ccf433384d392998394594fe95b271bfa1"
+      },
+      "pre_repair_audit": {
+        "changes": [
+          [
+            "circuit",
+            "alternate_error_rate"
+          ]
+        ],
+        "missing_trace": []
+      },
+      "final_audit": {
+        "changes": [],
+        "missing_trace": []
+      },
+      "repair_attempts": 1,
+      "forced_nodes": [
+        "circuit"
+      ],
+      "forced_rebuild_nodes": 5,
+      "equality": {
+        "circuit": true,
+        "dem": true,
+        "samples": true,
+        "predictions": true,
+        "logical_failure": true
+      },
+      "elapsed_s": 0.18175829999381676
+    },
+    {
+      "case": {
+        "project": "Quits",
+        "organization": "explicit",
+        "code": "BB",
+        "change": "noise",
+        "base": {
+          "code": "BB",
+          "extractor": "zxcoloration",
+          "noise": "SD6",
+          "rounds": 2,
+          "decompose_errors": false,
+          "shots": 8,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        },
+        "changed": {
+          "code": "BB",
+          "extractor": "zxcoloration",
+          "noise": "SI1000",
+          "rounds": 2,
+          "decompose_errors": false,
+          "shots": 8,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        }
+      },
+      "initial_hashes": {
+        "code": "0f63e292646f229ee069e29064d7319a3c3a38787a5121938a60431c52d3c0e3",
+        "circuit": "8f28d3f71a62c7fa29492d7d96adc0127caf6f8724d8f00f6b3fb2359da074d5",
+        "dem": "6056e79e816b9b99657b37664fce8d78ddc124f0bc753c20db269165004e2103",
+        "samples": "2f3cae0de728fdfa58208bf544512779fd8f5a7a2f6f053d60d79cd5679391b0",
+        "predictions": "668b9ca217f8dd2cb10f653b8ea5623669271710891c805ec0b9ff6caabb683d",
+        "logical_failure": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+      },
+      "pre_repair_audit": {
+        "changes": [],
+        "missing_trace": []
+      },
+      "final_audit": {
+        "changes": [],
+        "missing_trace": []
+      },
+      "repair_attempts": 0,
+      "forced_nodes": [],
+      "forced_rebuild_nodes": 0,
+      "equality": {
+        "code": true,
+        "circuit": true,
+        "dem": true,
+        "samples": true,
+        "predictions": true,
+        "logical_failure": true
+      },
+      "elapsed_s": 0.48224249997292645
+    },
+    {
+      "case": {
+        "project": "Quits",
+        "organization": "explicit",
+        "code": "HGP",
+        "change": "dem",
+        "base": {
+          "code": "HGP",
+          "extractor": "zxcoloration",
+          "noise": "SD6",
+          "rounds": 2,
+          "decompose_errors": false,
+          "shots": 8,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        },
+        "changed": {
+          "code": "HGP",
+          "extractor": "zxcoloration",
+          "noise": "SD6",
+          "rounds": 2,
+          "decompose_errors": true,
+          "shots": 8,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        }
+      },
+      "initial_hashes": {
+        "code": "5bde18d2abb4f884a1cd59ea30c1b37341dd92f37d6ad129be02168a206908b4",
+        "circuit": "0d094b7c4ba58b10864dad38b981699ce2c6606300688a082673d2107ee40698",
+        "dem": "e604dafb7ea825305a920cfb4cf7512889a79d16d46af0e712cb0a3ad530a1b4",
+        "samples": "73739b0653181853dff77e1f31185c05434bbcb9928caff65dc974993404480f",
+        "predictions": "04c86a874d753bfd13d6819a1e8b572ebb77ccb233ca8a2f8b3cf4bec09c764e",
+        "logical_failure": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+      },
+      "pre_repair_audit": {
+        "changes": [],
+        "missing_trace": []
+      },
+      "final_audit": {
+        "changes": [],
+        "missing_trace": []
+      },
+      "repair_attempts": 0,
+      "forced_nodes": [],
+      "forced_rebuild_nodes": 0,
+      "equality": {
+        "code": true,
+        "circuit": true,
+        "dem": true,
+        "samples": true,
+        "predictions": true,
+        "logical_failure": true
+      },
+      "elapsed_s": 0.08759049998479895
+    },
+    {
+      "case": {
+        "project": "Quits",
+        "organization": "explicit",
+        "code": "QLP",
+        "change": "noise",
+        "base": {
+          "code": "QLP",
+          "extractor": "zxcoloration",
+          "noise": "SD6",
+          "rounds": 2,
+          "decompose_errors": false,
+          "shots": 8,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        },
+        "changed": {
+          "code": "QLP",
+          "extractor": "zxcoloration",
+          "noise": "SI1000",
+          "rounds": 2,
+          "decompose_errors": false,
+          "shots": 8,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        }
+      },
+      "initial_hashes": {
+        "code": "2c4dfa30564b4f883d6a14766a797615d0e1cba59ec811f3dcfc4a5215c8f58e",
+        "circuit": "7bbfd4cbe020c979da107e4481b71c113241b68892482a32cb2c8b213f020a9d",
+        "dem": "b23f1be7de80f835f9c44b1ae6dd30f119fb8c6a75d13ba09b72f6e9a21a39e6",
+        "samples": "4bb6ae5a9ffad181bb559c2a6b538f70e272c06441323836bde10a2e45291314",
+        "predictions": "3211e6aefc4dcb48006be405d9dad0b9d2cd110af662143c2d5ff5f4ff34d023",
+        "logical_failure": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+      },
+      "pre_repair_audit": {
+        "changes": [],
+        "missing_trace": []
+      },
+      "final_audit": {
+        "changes": [],
+        "missing_trace": []
+      },
+      "repair_attempts": 0,
+      "forced_nodes": [],
+      "forced_rebuild_nodes": 0,
+      "equality": {
+        "code": true,
+        "circuit": true,
+        "dem": true,
+        "samples": true,
+        "predictions": true,
+        "logical_failure": true
+      },
+      "elapsed_s": 0.6559161000186577
+    },
+    {
+      "case": {
+        "project": "Quits",
+        "organization": "explicit",
+        "code": "QLP",
+        "change": "dem",
+        "base": {
+          "code": "QLP",
+          "extractor": "zxcoloration",
+          "noise": "SD6",
+          "rounds": 2,
+          "decompose_errors": false,
+          "shots": 8,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        },
+        "changed": {
+          "code": "QLP",
+          "extractor": "zxcoloration",
+          "noise": "SD6",
+          "rounds": 2,
+          "decompose_errors": true,
+          "shots": 8,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        }
+      },
+      "initial_hashes": {
+        "code": "2c4dfa30564b4f883d6a14766a797615d0e1cba59ec811f3dcfc4a5215c8f58e",
+        "circuit": "7bbfd4cbe020c979da107e4481b71c113241b68892482a32cb2c8b213f020a9d",
+        "dem": "b23f1be7de80f835f9c44b1ae6dd30f119fb8c6a75d13ba09b72f6e9a21a39e6",
+        "samples": "4bb6ae5a9ffad181bb559c2a6b538f70e272c06441323836bde10a2e45291314",
+        "predictions": "3211e6aefc4dcb48006be405d9dad0b9d2cd110af662143c2d5ff5f4ff34d023",
+        "logical_failure": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+      },
+      "pre_repair_audit": {
+        "changes": [],
+        "missing_trace": []
+      },
+      "final_audit": {
+        "changes": [],
+        "missing_trace": []
+      },
+      "repair_attempts": 0,
+      "forced_nodes": [],
+      "forced_rebuild_nodes": 0,
+      "equality": {
+        "code": true,
+        "circuit": true,
+        "dem": true,
+        "samples": true,
+        "predictions": true,
+        "logical_failure": true
+      },
+      "elapsed_s": 0.34907329999259673
+    }
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "protocol": "research/tcad-incremental-2026-12-20/phase4-protocol.md",
+  "protocol_sha256": "09926fc845bddd55e0172156bdb112581fcba4b1c8d0cfe377bab00121dcf6ea",
+  "phase3_sha256": "90c4d5bf5c33e801b948863032183c8c7109bfba285a7b56b52b431315f40769",
+  "environment": {
+    "python": "3.11.17 (main, Oct  9 2026, 15:19:27) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "id": "numpy=2.4.6;stim=1.16.0;pymatching=2.4.0;quits=1.2.0;joblib=1.6.0"
+  },
+  "source_files": [
+    {
+      "path": "experiments/tcad/conftest.py",
+      "sha256": "af71d4612a7dc9ab0e219f364484fa15be05932ac66eb19dfdda42eb8ac13271"
+    },
+    {
+      "path": "experiments/tcad/run_phase1.py",
+      "sha256": "7c0f6fffb1c43533f6e36841a98962e82441b36dec5639540e7ad1d4203e56de"
+    },
+    {
+      "path": "experiments/tcad/run_phase2.py",
+      "sha256": "1f971e70d969b2a0f2c31a116e76a7d0a139730921a7ccdb5e239533773994cc"
+    },
+    {
+      "path": "experiments/tcad/run_phase3.py",
+      "sha256": "6686dedb9896b6d011a68ec3a0877ab29071454fccbc2546bd37b7536bcee75c"
+    },
+    {
+      "path": "experiments/tcad/run_phase4.py",
+      "sha256": "162967ebfb687ed1eaa60c4ecaddc891786276e00f79ab32a6b43fd4ffd1dedd"
+    },
+    {
+      "path": "experiments/tcad/run_phase5.py",
+      "sha256": "88832e7fb10c9b222f78f879dedbb0a294ca4a5bfaae4213264ca016664febe3"
+    },
+    {
+      "path": "experiments/tcad/run_rq_experiments.py",
+      "sha256": "9bc4cd0db78e282ec2e76c6ea3471b500dd7a6aea698bee1e7e40718af652c76"
+    },
+    {
+      "path": "experiments/tcad/test_artifact_identity.py",
+      "sha256": "1ca76f72b8a5a39ff747edb3049578dd7129191f6fca49ebfcc9054c51284f47"
+    },
+    {
+      "path": "experiments/tcad/test_design.py",
+      "sha256": "92b58e80a178f17ddbe490f6a7a85e9ba0e71506fd11d5ba08b0d1f40b697123"
+    },
+    {
+      "path": "experiments/tcad/test_engine.py",
+      "sha256": "9a9d9e07a12d10d844b7996b5abad374be0ca7a807e2b429d84a5d68ef6ae077"
+    },
+    {
+      "path": "experiments/tcad/test_phase2_baselines.py",
+      "sha256": "31bcb8e389eccd985f8fb6ec6a2bd71eaaa42f1228a56e9ad161f26940d78ee0"
+    },
+    {
+      "path": "experiments/tcad/test_quits_workflow.py",
+      "sha256": "be1385c970688378b675d6697cde198be5060413b81fe1b65b128a0c87fa8d96"
+    },
+    {
+      "path": "experiments/tcad/test_serialization.py",
+      "sha256": "8bcb6235759adcb1a13dfa195de5ac1c8457fa89727d3f6c718820923af3bf2d"
+    },
+    {
+      "path": "experiments/tcad/test_statistics.py",
+      "sha256": "56070ba659f642ea4b97b41e30c380ccc92beeb195cb971e81c0b310ccaa1c0d"
+    },
+    {
+      "path": "experiments/tcad/test_stim_memory.py",
+      "sha256": "11d55d4ddc097282b378caf78b3b7aca838c25ecd0eb96b6830258c36424c966"
+    },
+    {
+      "path": "research/tcad-incremental-2026-12-20/scripts/verify_phase4.py",
+      "sha256": "5a6bf99d5b91f68c98ef5c2ea96aa78924f4a2083a90f0dd0744991a255f7a20"
+    },
+    {
+      "path": "src/tcad_incremental/__init__.py",
+      "sha256": "1182da729dcee3ef4d977c4037b71768068dd5234dee7f2906597cfbc752e2f4"
+    },
+    {
+      "path": "src/tcad_incremental/analysis/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/tcad_incremental/analysis/statistics.py",
+      "sha256": "b97e6d885b29a17d12e691e16a05d08e1f2508e71f621d359fcdaa86c8e95508"
+    },
+    {
+      "path": "src/tcad_incremental/baselines/__init__.py",
+      "sha256": "c8ced59bc708004f73af8332b34733ca8a5e100710ab32b2a1262910a7b86505"
+    },
+    {
+      "path": "src/tcad_incremental/baselines/dem_segments.py",
+      "sha256": "075c4fcde4a6ba580c808333fe6503ae42082e1f95cf503e77236cd7f323baa4"
+    },
+    {
+      "path": "src/tcad_incremental/baselines/dynamic.py",
+      "sha256": "38da3ab55bb3914b1cac13eca22d82f03d07b2ef0854c68bd2ab941c33f86f0e"
+    },
+    {
+      "path": "src/tcad_incremental/baselines/joblib_memory.py",
+      "sha256": "deeb10e7f4b0114ce85a76521ac3699fbc201954842d4ab4989a4831614efa04"
+    },
+    {
+      "path": "src/tcad_incremental/baselines/native.py",
+      "sha256": "d392e6143f74900513678e3c5166071b5422b39a502468018f34a739817f2365"
+    },
+    {
+      "path": "src/tcad_incremental/baselines/sinter_native.py",
+      "sha256": "b3d6fde63beb54edaac21434a656c17b30c7554d05cde4b27fd95e8902247735"
+    },
+    {
+      "path": "src/tcad_incremental/design.py",
+      "sha256": "27dea3b9ccacd3ce8d60eded321ea70d89d81f368cf2af51c615db1d70ee968b"
+    },
+    {
+      "path": "src/tcad_incremental/engine.py",
+      "sha256": "eeef30a29981b9603e9538e32b7382ff6f7b3ac741d161f84e8c594da0cb1d11"
+    },
+    {
+      "path": "src/tcad_incremental/errors.py",
+      "sha256": "5cd8c4b1f826c0e2a25b271108a9605df7b6b3bad9a2527e8f22377ed2b59036"
+    },
+    {
+      "path": "src/tcad_incremental/evidence.py",
+      "sha256": "4bb8b2a936334b349ec21586a04fa20d6698bf268417a24aeec081af8faa7973"
+    },
+    {
+      "path": "src/tcad_incremental/metrics.py",
+      "sha256": "62d445b0b3738cc501070008190e8117b270fc8a62d6e7de9297711e15c81287"
+    },
+    {
+      "path": "src/tcad_incremental/serialization.py",
+      "sha256": "524935d43b633af9ab6d3b394fad7ba1303fefbb9ec374aab320d5bab9102aff"
+    },
+    {
+      "path": "src/tcad_incremental/stim_codec.py",
+      "sha256": "461d6156a4cbb79dbaf2da5090cd151a81a01aa242b2c2e8c4b314c46cdb11ed"
+    },
+    {
+      "path": "src/tcad_incremental/store.py",
+      "sha256": "42fc424496237bc6fd57fab322331887efb6eb9fbca3917b0f595c0cd1248b90"
+    },
+    {
+      "path": "src/tcad_incremental/workflows/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/tcad_incremental/workflows/quits_memory.py",
+      "sha256": "0cad73ded0ba8f28171481868a0e7f89200b5db635e6d6456c9b0b8b6a29600f"
+    },
+    {
+      "path": "src/tcad_incremental/workflows/stim_memory.py",
+      "sha256": "9e951122d5ab74b3a827e78b92c21f629149f5584cd6951d2f17056aa8dc7022"
+    }
+  ],
+  "expected_jobs": 2486,
+  "occurrence_identity": "Every revisit occurrence has a distinct job_id and raw artifact",
+  "timing": "Serial execution; raw NPZ writing outside method timers"
+}

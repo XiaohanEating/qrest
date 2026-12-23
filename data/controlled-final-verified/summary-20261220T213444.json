@@ -1,0 +1,3765 @@
+{
+  "campaigns": {
+    "reductions": {
+      "rebuilt": {
+        "point": 0.3723536737235368,
+        "interval": [
+          0.2628571428571429,
+          0.45695364238410596
+        ]
+      },
+      "written": {
+        "point": 0.6042157821720087,
+        "interval": [
+          0.4159483781703006,
+          0.6970577168360248
+        ]
+      },
+      "total_calls": {
+        "point": 0.1357409713574097,
+        "interval": [
+          0.06285714285714283,
+          0.1920529801324503
+        ]
+      }
+    },
+    "pairs": [
+      {
+        "group": "Stim-development-revisit",
+        "n": 40,
+        "full": {
+          "probe_calls": 35,
+          "total_calls": 164,
+          "wall": 7.322301900043385,
+          "setup": 0.09457050001947209,
+          "rss": 89493504,
+          "cold": 0.19630000001052395,
+          "warm": 7.031431400013389,
+          "rebuilt": 129,
+          "alerts": 0,
+          "diff": 0,
+          "science": 0,
+          "audit": 0.0007957000052556396,
+          "written": 2686770
+        },
+        "safe": {
+          "probe_calls": 0,
+          "total_calls": 200,
+          "wall": 9.228665900038322,
+          "setup": 0.0008922999841161072,
+          "rss": 89104384,
+          "cold": 0.14124560001073405,
+          "warm": 9.086528000043472,
+          "rebuilt": 200,
+          "alerts": 0,
+          "diff": 0,
+          "science": 0,
+          "audit": 0.0001880998897831887,
+          "written": 5179943
+        },
+        "ratio": 0.7934301641598033
+      },
+      {
+        "group": "Stim-development-random",
+        "n": 31,
+        "full": {
+          "probe_calls": 35,
+          "total_calls": 164,
+          "wall": 5.130996099993354,
+          "setup": 0.09523240002454259,
+          "rss": 89399296,
+          "cold": 0.16018810000969097,
+          "warm": 4.87557559995912,
+          "rebuilt": 129,
+          "alerts": 0,
+          "diff": 0,
+          "science": 0,
+          "audit": 0.00043700000969693065,
+          "written": 2686770
+        },
+        "safe": {
+          "probe_calls": 0,
+          "total_calls": 155,
+          "wall": 8.086748700065073,
+          "setup": 0.0006358000100590289,
+          "rss": 88965120,
+          "cold": 1.3895199999969918,
+          "warm": 6.696592900058022,
+          "rebuilt": 155,
+          "alerts": 0,
+          "diff": 0,
+          "science": 0,
+          "audit": 0.0001403999631293118,
+          "written": 4105788
+        },
+        "ratio": 0.6344943178402546
+      },
+      {
+        "group": "Stim-holdout-revisit",
+        "n": 38,
+        "full": {
+          "probe_calls": 35,
+          "total_calls": 164,
+          "wall": 7.129976700001862,
+          "setup": 0.0948322000040207,
+          "rss": 95694848,
+          "cold": 0.2412410999822896,
+          "warm": 6.793903400015552,
+          "rebuilt": 129,
+          "alerts": 0,
+          "diff": 0,
+          "science": 0,
+          "audit": 0.0006719001103192568,
+          "written": 8626142
+        },
+        "safe": {
+          "probe_calls": 0,
+          "total_calls": 190,
+          "wall": 13.009370499872603,
+          "setup": 0.0005990000208839774,
+          "rss": 95076352,
+          "cold": 0.32450580000295304,
+          "warm": 12.684265699848766,
+          "rebuilt": 190,
+          "alerts": 0,
+          "diff": 0,
+          "science": 0,
+          "audit": 0.0001750000228639692,
+          "written": 16135895
+        },
+        "ratio": 0.5480646969099453
+      },
+      {
+        "group": "Stim-holdout-random",
+        "n": 31,
+        "full": {
+          "probe_calls": 35,
+          "total_calls": 164,
+          "wall": 27.389558700175257,
+          "setup": 0.0945998000097461,
+          "rss": 95657984,
+          "cold": 0.33847220000461675,
+          "warm": 26.956486700160895,
+          "rebuilt": 129,
+          "alerts": 0,
+          "diff": 0,
+          "science": 0,
+          "audit": 0.0004875000158790499,
+          "written": 8626142
+        },
+        "safe": {
+          "probe_calls": 0,
+          "total_calls": 155,
+          "wall": 33.039235099975485,
+          "setup": 0.0006173999863676727,
+          "rss": 95367168,
+          "cold": 0.919825499993749,
+          "warm": 32.11879219999537,
+          "rebuilt": 155,
+          "alerts": 0,
+          "diff": 0,
+          "science": 0,
+          "audit": 0.0001568998850416392,
+          "written": 13317799
+        },
+        "ratio": 0.829000992828541
+      },
+      {
+        "group": "Quits-development-revisit",
+        "n": 60,
+        "full": {
+          "probe_calls": 60,
+          "total_calls": 215,
+          "wall": 43.02052400010871,
+          "setup": 0.6727885000000242,
+          "rss": 116404224,
+          "cold": 1.9846508000046015,
+          "warm": 40.36308470010408,
+          "rebuilt": 155,
+          "alerts": 0,
+          "diff": 0,
+          "science": 0,
+          "audit": 0.0018453998782206327,
+          "written": 8599529
+        },
+        "safe": {
+          "probe_calls": 0,
+          "total_calls": 302,
+          "wall": 62.41639239990036,
+          "setup": 0.0006572999991476536,
+          "rss": 117874688,
+          "cold": 2.074651700007962,
+          "warm": 60.34108339989325,
+          "rebuilt": 302,
+          "alerts": 0,
+          "diff": 0,
+          "science": 0,
+          "audit": 0.001130999909946695,
+          "written": 22216822
+        },
+        "ratio": 0.6892504091629843
+      },
+      {
+        "group": "Quits-development-random",
+        "n": 48,
+        "full": {
+          "probe_calls": 60,
+          "total_calls": 215,
+          "wall": 15.776441599969985,
+          "setup": 0.6615502999920864,
+          "rss": 116453376,
+          "cold": 0.7529337999876589,
+          "warm": 14.36195749999024,
+          "rebuilt": 155,
+          "alerts": 0,
+          "diff": 0,
+          "science": 0,
+          "audit": 0.001414700149325654,
+          "written": 8599488
+        },
+        "safe": {
+          "probe_calls": 0,
+          "total_calls": 242,
+          "wall": 20.700719599990407,
+          "setup": 0.0006581000052392483,
+          "rss": 114802688,
+          "cold": 1.0329019000055268,
+          "warm": 19.66715959997964,
+          "rebuilt": 242,
+          "alerts": 0,
+          "diff": 0,
+          "science": 0,
+          "audit": 0.0008895998762454838,
+          "written": 17799671
+        },
+        "ratio": 0.7621204433867746
+      },
+      {
+        "group": "Quits-holdout-revisit",
+        "n": 40,
+        "full": {
+          "probe_calls": 60,
+          "total_calls": 151,
+          "wall": 18.01821170002222,
+          "setup": 0.8001071999897249,
+          "rss": 134139904,
+          "cold": 0.7813313000078779,
+          "warm": 16.436773200024618,
+          "rebuilt": 91,
+          "alerts": 0,
+          "diff": 0,
+          "science": 0,
+          "audit": 0.0013638000236824155,
+          "written": 10513066
+        },
+        "safe": {
+          "probe_calls": 0,
+          "total_calls": 201,
+          "wall": 37.552638899942394,
+          "setup": 0.0006447000196203589,
+          "rss": 136351744,
+          "cold": 1.078631000011228,
+          "warm": 36.473363199911546,
+          "rebuilt": 201,
+          "alerts": 0,
+          "diff": 0,
+          "science": 0,
+          "audit": 0.0007959999493323267,
+          "written": 41628416
+        },
+        "ratio": 0.47981213112695154
+      },
+      {
+        "group": "Quits-holdout-random",
+        "n": 32,
+        "full": {
+          "probe_calls": 60,
+          "total_calls": 151,
+          "wall": 28.950265500025125,
+          "setup": 0.6565411000046879,
+          "rss": 134676480,
+          "cold": 2.060471599979792,
+          "warm": 26.233252800040646,
+          "rebuilt": 91,
+          "alerts": 0,
+          "diff": 0,
+          "science": 0,
+          "audit": 0.0010058000043500215,
+          "written": 10513005
+        },
+        "safe": {
+          "probe_calls": 0,
+          "total_calls": 161,
+          "wall": 32.44881259993417,
+          "setup": 0.0013424000062514096,
+          "rss": 136790016,
+          "cold": 1.4227340999932494,
+          "warm": 31.02473609993467,
+          "rebuilt": 161,
+          "alerts": 0,
+          "diff": 0,
+          "science": 0,
+          "audit": 0.0005959000554867089,
+          "written": 33363363
+        },
+        "ratio": 0.8921825848285079
+      }
+    ],
+    "totals": {
+      "full": {
+        "probe_calls": 380,
+        "total_calls": 1388,
+        "wall": 152.7382762003399,
+        "setup": 3.170222000044305,
+        "cold": 6.515588899987051,
+        "warm": 143.05246530030854,
+        "rebuilt": 1008,
+        "audit": 0.0080218001967296,
+        "written": 60850912,
+        "alerts": 0,
+        "diff": 0,
+        "science": 0,
+        "max_rss": 134676480
+      },
+      "safe": {
+        "total_calls": 1606,
+        "wall": 216.48258369971882,
+        "setup": 0.006047000031685457,
+        "cold": 8.384015600022394,
+        "warm": 208.09252109966474,
+        "rebuilt": 1606,
+        "audit": 0.004072899551829323,
+        "written": 153747697,
+        "alerts": 0,
+        "diff": 0,
+        "science": 0,
+        "probe_calls": 0,
+        "max_rss": 136790016
+      }
+    },
+    "pids": 16,
+    "n": 320,
+    "ratio": 0.6900906077719002,
+    "interval": [
+      0.6640915605963204,
+      0.7171075122643704
+    ]
+  },
+  "factorial": {
+    "scores": {
+      "g1": {
+        "declared": {
+          "tp": 50,
+          "fp": 0,
+          "fn": 18,
+          "missing": 18,
+          "recovered": 0,
+          "recall": 0.7352941176470589,
+          "precision": 1.0
+        },
+        "static": {
+          "tp": 64,
+          "fp": 0,
+          "fn": 4,
+          "missing": 18,
+          "recovered": 14,
+          "recall": 0.9411764705882353,
+          "precision": 1.0
+        },
+        "finite": {
+          "tp": 66,
+          "fp": 0,
+          "fn": 2,
+          "missing": 18,
+          "recovered": 16,
+          "recall": 0.9705882352941176,
+          "precision": 1.0
+        },
+        "dynamic": {
+          "tp": 62,
+          "fp": 0,
+          "fn": 6,
+          "missing": 18,
+          "recovered": 16,
+          "recall": 0.9117647058823529,
+          "precision": 1.0
+        },
+        "hybrid": {
+          "tp": 66,
+          "fp": 0,
+          "fn": 2,
+          "missing": 18,
+          "recovered": 16,
+          "recall": 0.9705882352941176,
+          "precision": 1.0
+        }
+      },
+      "g2": {
+        "declared": {
+          "tp": 46,
+          "fp": 4,
+          "fn": 16,
+          "missing": 16,
+          "recovered": 0,
+          "recall": 0.7419354838709677,
+          "precision": 0.92
+        },
+        "static": {
+          "tp": 60,
+          "fp": 4,
+          "fn": 2,
+          "missing": 16,
+          "recovered": 14,
+          "recall": 0.967741935483871,
+          "precision": 0.9375
+        },
+        "finite": {
+          "tp": 61,
+          "fp": 5,
+          "fn": 1,
+          "missing": 16,
+          "recovered": 15,
+          "recall": 0.9838709677419355,
+          "precision": 0.9242424242424242
+        },
+        "dynamic": {
+          "tp": 62,
+          "fp": 0,
+          "fn": 0,
+          "missing": 16,
+          "recovered": 16,
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        "hybrid": {
+          "tp": 61,
+          "fp": 5,
+          "fn": 1,
+          "missing": 16,
+          "recovered": 15,
+          "recall": 0.9838709677419355,
+          "precision": 0.9242424242424242
+        }
+      },
+      "g3": {
+        "declared": {
+          "tp": 41,
+          "fp": 9,
+          "fn": 15,
+          "missing": 15,
+          "recovered": 0,
+          "recall": 0.7321428571428571,
+          "precision": 0.82
+        },
+        "static": {
+          "tp": 54,
+          "fp": 9,
+          "fn": 2,
+          "missing": 15,
+          "recovered": 13,
+          "recall": 0.9642857142857143,
+          "precision": 0.8571428571428571
+        },
+        "finite": {
+          "tp": 55,
+          "fp": 10,
+          "fn": 1,
+          "missing": 15,
+          "recovered": 14,
+          "recall": 0.9821428571428571,
+          "precision": 0.8461538461538461
+        },
+        "dynamic": {
+          "tp": 52,
+          "fp": 9,
+          "fn": 4,
+          "missing": 15,
+          "recovered": 15,
+          "recall": 0.9285714285714286,
+          "precision": 0.8524590163934426
+        },
+        "hybrid": {
+          "tp": 55,
+          "fp": 10,
+          "fn": 1,
+          "missing": 15,
+          "recovered": 14,
+          "recall": 0.9821428571428571,
+          "precision": 0.8461538461538461
+        }
+      }
+    },
+    "variants": {
+      "0000": {
+        "n": 8,
+        "diff": 8,
+        "science": 1,
+        "rebuilt": 0,
+        "audit_s": 4.899949999526143e-06,
+        "wall_s": 0.7097896999621298,
+        "alarms": 0
+      },
+      "0001": {
+        "n": 8,
+        "diff": 0,
+        "science": 0,
+        "rebuilt": 40,
+        "audit_s": 6.199959898367524e-06,
+        "wall_s": 3.1186541000497527,
+        "alarms": 0
+      },
+      "0010": {
+        "n": 8,
+        "diff": 8,
+        "science": 1,
+        "rebuilt": 0,
+        "audit_s": 0.0002297000610269606,
+        "wall_s": 0.7758448999666143,
+        "alarms": 8
+      },
+      "0011": {
+        "n": 8,
+        "diff": 0,
+        "science": 0,
+        "rebuilt": 40,
+        "audit_s": 7.54999928176403e-05,
+        "wall_s": 2.980281199939782,
+        "alarms": 0
+      },
+      "0100": {
+        "n": 8,
+        "diff": 1,
+        "science": 1,
+        "rebuilt": 26,
+        "audit_s": 5.100038833916187e-06,
+        "wall_s": 2.237075499986531,
+        "alarms": 0
+      },
+      "0101": {
+        "n": 8,
+        "diff": 0,
+        "science": 0,
+        "rebuilt": 31,
+        "audit_s": 5.80001506023109e-06,
+        "wall_s": 2.5413322999957018,
+        "alarms": 0
+      },
+      "0110": {
+        "n": 8,
+        "diff": 1,
+        "science": 1,
+        "rebuilt": 26,
+        "audit_s": 0.00014750004629604518,
+        "wall_s": 2.2315218999574427,
+        "alarms": 1
+      },
+      "0111": {
+        "n": 8,
+        "diff": 0,
+        "science": 0,
+        "rebuilt": 31,
+        "audit_s": 0.00011519997497089207,
+        "wall_s": 2.6776203000044916,
+        "alarms": 0
+      },
+      "1000": {
+        "n": 8,
+        "diff": 2,
+        "science": 1,
+        "rebuilt": 21,
+        "audit_s": 4.6000059228390455e-06,
+        "wall_s": 2.101773599977605,
+        "alarms": 0
+      },
+      "1001": {
+        "n": 8,
+        "diff": 0,
+        "science": 0,
+        "rebuilt": 31,
+        "audit_s": 4.9000082071870565e-06,
+        "wall_s": 2.2155393000284676,
+        "alarms": 0
+      },
+      "1010": {
+        "n": 8,
+        "diff": 2,
+        "science": 1,
+        "rebuilt": 21,
+        "audit_s": 0.00016630004392936826,
+        "wall_s": 2.1300772999820765,
+        "alarms": 2
+      },
+      "1011": {
+        "n": 8,
+        "diff": 0,
+        "science": 0,
+        "rebuilt": 31,
+        "audit_s": 0.00014279995230026543,
+        "wall_s": 2.39295549999224,
+        "alarms": 0
+      },
+      "1100": {
+        "n": 8,
+        "diff": 1,
+        "science": 1,
+        "rebuilt": 26,
+        "audit_s": 5.499983672052622e-06,
+        "wall_s": 2.4997379000415094,
+        "alarms": 0
+      },
+      "1101": {
+        "n": 8,
+        "diff": 0,
+        "science": 0,
+        "rebuilt": 31,
+        "audit_s": 5.299923941493034e-06,
+        "wall_s": 2.443848299997626,
+        "alarms": 0
+      },
+      "1110": {
+        "n": 8,
+        "diff": 1,
+        "science": 1,
+        "rebuilt": 26,
+        "audit_s": 0.00014999994891695678,
+        "wall_s": 2.3132812000403646,
+        "alarms": 1
+      },
+      "1111": {
+        "n": 8,
+        "diff": 0,
+        "science": 0,
+        "rebuilt": 31,
+        "audit_s": 0.00011290007387287915,
+        "wall_s": 2.6085779999848455,
+        "alarms": 0
+      }
+    },
+    "effects": {
+      "static": {
+        "n": 64,
+        "rebuilt": 24,
+        "diff": -12,
+        "science": 0
+      },
+      "finite": {
+        "n": 64,
+        "rebuilt": 44,
+        "diff": -16,
+        "science": 0
+      },
+      "audit": {
+        "n": 64,
+        "rebuilt": 0,
+        "diff": 0,
+        "science": 0
+      },
+      "conservative": {
+        "n": 64,
+        "rebuilt": 120,
+        "diff": -24,
+        "science": -8
+      }
+    },
+    "confusion": {
+      "tp": 12,
+      "fp": 0,
+      "tn": 52,
+      "fn": 0
+    },
+    "coverage": {
+      "nodes": 44,
+      "unresolved": 2,
+      "probe_failures": 1
+    },
+    "cases": {
+      "Stim-explicit-None-noise": {
+        "probes": [
+          {
+            "producer": "circuit",
+            "coordinate": "decompose_errors",
+            "variant": false,
+            "status": "executed",
+            "changed": false,
+            "digest": "1e978ebd6fe88c0263604fe3e97b35da54a91204fd1ac6eb193bd1731e3055e3"
+          },
+          {
+            "producer": "circuit",
+            "coordinate": "distance",
+            "variant": 5,
+            "status": "executed",
+            "changed": true,
+            "digest": "ccf2052d603e553642c8e272f8cce16f66e4e9492989bf21ed97456c05da8c1e"
+          },
+          {
+            "producer": "circuit",
+            "coordinate": "physical_error_rate",
+            "variant": 0.04,
+            "status": "executed",
+            "changed": true,
+            "digest": "512c1ffa03204d7bccdb187c6d524191621a682b1fb266ad335b0dff2bec22f1"
+          },
+          {
+            "producer": "circuit",
+            "coordinate": "rounds",
+            "variant": 4,
+            "status": "executed",
+            "changed": true,
+            "digest": "54e28a77bd63a22beaffd189264b9f08eef4e3d70592abd370f0e1e17762edc0"
+          },
+          {
+            "producer": "circuit",
+            "coordinate": "sampler_seed",
+            "variant": 8,
+            "status": "executed",
+            "changed": false,
+            "digest": "1e978ebd6fe88c0263604fe3e97b35da54a91204fd1ac6eb193bd1731e3055e3"
+          },
+          {
+            "producer": "circuit",
+            "coordinate": "shots",
+            "variant": 32,
+            "status": "executed",
+            "changed": false,
+            "digest": "1e978ebd6fe88c0263604fe3e97b35da54a91204fd1ac6eb193bd1731e3055e3"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "decompose_errors",
+            "variant": false,
+            "status": "executed",
+            "changed": true,
+            "digest": "2d31d6afe34ba84a494e2330e20a6e1e57076f777d27afc9e5c71b82341556f2"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "distance",
+            "variant": 5,
+            "status": "executed",
+            "changed": false,
+            "digest": "00a7ef9b5c22558d46b123e89164e8537c02341ea3708a76947201a244648ff8"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "physical_error_rate",
+            "variant": 0.04,
+            "status": "executed",
+            "changed": false,
+            "digest": "00a7ef9b5c22558d46b123e89164e8537c02341ea3708a76947201a244648ff8"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "rounds",
+            "variant": 4,
+            "status": "executed",
+            "changed": false,
+            "digest": "00a7ef9b5c22558d46b123e89164e8537c02341ea3708a76947201a244648ff8"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "sampler_seed",
+            "variant": 8,
+            "status": "executed",
+            "changed": false,
+            "digest": "00a7ef9b5c22558d46b123e89164e8537c02341ea3708a76947201a244648ff8"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "shots",
+            "variant": 32,
+            "status": "executed",
+            "changed": false,
+            "digest": "00a7ef9b5c22558d46b123e89164e8537c02341ea3708a76947201a244648ff8"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "decompose_errors",
+            "variant": false,
+            "status": "executed",
+            "changed": false,
+            "digest": "92f3b6173002c634e4a42b99c18102be33a808312e8bd621fd77db90079c1195"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "distance",
+            "variant": 5,
+            "status": "executed",
+            "changed": false,
+            "digest": "92f3b6173002c634e4a42b99c18102be33a808312e8bd621fd77db90079c1195"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "physical_error_rate",
+            "variant": 0.04,
+            "status": "executed",
+            "changed": false,
+            "digest": "92f3b6173002c634e4a42b99c18102be33a808312e8bd621fd77db90079c1195"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "rounds",
+            "variant": 4,
+            "status": "executed",
+            "changed": false,
+            "digest": "92f3b6173002c634e4a42b99c18102be33a808312e8bd621fd77db90079c1195"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "sampler_seed",
+            "variant": 8,
+            "status": "executed",
+            "changed": true,
+            "digest": "6088d5f85d3bd1464b2890db6b6a19cf3e7cf2ba72d8c9775fb9b960e1b9a354"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "shots",
+            "variant": 32,
+            "status": "executed",
+            "changed": true,
+            "digest": "e16b12319c18d53605f1e9b8d90ed7b3ab0d77f981ac1f8a7d6ec725d6e133be"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "decompose_errors",
+            "variant": false,
+            "status": "executed",
+            "changed": false,
+            "digest": "11ae04b9c1a7b189535cefcb4715a130fad246abc510b6e736feebb51343446e"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "distance",
+            "variant": 5,
+            "status": "executed",
+            "changed": false,
+            "digest": "11ae04b9c1a7b189535cefcb4715a130fad246abc510b6e736feebb51343446e"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "physical_error_rate",
+            "variant": 0.04,
+            "status": "executed",
+            "changed": false,
+            "digest": "11ae04b9c1a7b189535cefcb4715a130fad246abc510b6e736feebb51343446e"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "rounds",
+            "variant": 4,
+            "status": "executed",
+            "changed": false,
+            "digest": "11ae04b9c1a7b189535cefcb4715a130fad246abc510b6e736feebb51343446e"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "sampler_seed",
+            "variant": 8,
+            "status": "executed",
+            "changed": false,
+            "digest": "11ae04b9c1a7b189535cefcb4715a130fad246abc510b6e736feebb51343446e"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "shots",
+            "variant": 32,
+            "status": "executed",
+            "changed": false,
+            "digest": "11ae04b9c1a7b189535cefcb4715a130fad246abc510b6e736feebb51343446e"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "decompose_errors",
+            "variant": false,
+            "status": "executed",
+            "changed": false,
+            "digest": "b9e86225a402709497667a3c613ec39191eadaf529a6714410d2edeb38372103"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "distance",
+            "variant": 5,
+            "status": "executed",
+            "changed": false,
+            "digest": "b9e86225a402709497667a3c613ec39191eadaf529a6714410d2edeb38372103"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "physical_error_rate",
+            "variant": 0.04,
+            "status": "executed",
+            "changed": false,
+            "digest": "b9e86225a402709497667a3c613ec39191eadaf529a6714410d2edeb38372103"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "rounds",
+            "variant": 4,
+            "status": "executed",
+            "changed": false,
+            "digest": "b9e86225a402709497667a3c613ec39191eadaf529a6714410d2edeb38372103"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "sampler_seed",
+            "variant": 8,
+            "status": "executed",
+            "changed": false,
+            "digest": "b9e86225a402709497667a3c613ec39191eadaf529a6714410d2edeb38372103"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "shots",
+            "variant": 32,
+            "status": "executed",
+            "changed": false,
+            "digest": "b9e86225a402709497667a3c613ec39191eadaf529a6714410d2edeb38372103"
+          }
+        ],
+        "case": {
+          "project": "Stim",
+          "organization": "explicit",
+          "code": null,
+          "change": "noise",
+          "base": {
+            "distance": 3,
+            "rounds": 3,
+            "physical_error_rate": 0.001,
+            "decompose_errors": true,
+            "shots": 16,
+            "sampler_seed": 7
+          },
+          "changed": {
+            "distance": 3,
+            "rounds": 3,
+            "physical_error_rate": 0.02,
+            "decompose_errors": true,
+            "shots": 16,
+            "sampler_seed": 7
+          }
+        }
+      },
+      "Stim-explicit-None-dem": {
+        "probes": [
+          {
+            "producer": "circuit",
+            "coordinate": "decompose_errors",
+            "variant": true,
+            "status": "executed",
+            "changed": false,
+            "digest": "5426c847917b7379e7432adda621479c36cfb6707c5b5ea0bd4e2287705484ae"
+          },
+          {
+            "producer": "circuit",
+            "coordinate": "distance",
+            "variant": 5,
+            "status": "executed",
+            "changed": true,
+            "digest": "9311efd4f72642fb34bd54356d87eebce64079c49927e028ad35d74980bcfe5d"
+          },
+          {
+            "producer": "circuit",
+            "coordinate": "physical_error_rate",
+            "variant": 0.002,
+            "status": "executed",
+            "changed": true,
+            "digest": "c3a825a100e85c40b799e9d93424a95d9a95b3a415c7ddc15a98d6cbb705d9f0"
+          },
+          {
+            "producer": "circuit",
+            "coordinate": "rounds",
+            "variant": 4,
+            "status": "executed",
+            "changed": true,
+            "digest": "e812f88118cadadff1854895655a17fe765f4291644e2997852e943099e9bbc9"
+          },
+          {
+            "producer": "circuit",
+            "coordinate": "sampler_seed",
+            "variant": 8,
+            "status": "executed",
+            "changed": false,
+            "digest": "5426c847917b7379e7432adda621479c36cfb6707c5b5ea0bd4e2287705484ae"
+          },
+          {
+            "producer": "circuit",
+            "coordinate": "shots",
+            "variant": 32,
+            "status": "executed",
+            "changed": false,
+            "digest": "5426c847917b7379e7432adda621479c36cfb6707c5b5ea0bd4e2287705484ae"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "decompose_errors",
+            "variant": true,
+            "status": "executed",
+            "changed": true,
+            "digest": "a4d2cb8c6b498b6d2169bfb205a0f7d4990d4adb863ca8a668dff73bfc1c5918"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "distance",
+            "variant": 5,
+            "status": "executed",
+            "changed": false,
+            "digest": "6c107da40d403dbfcba52150319b29016d9b1360b432aa638fe0baeb6ab52087"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "physical_error_rate",
+            "variant": 0.002,
+            "status": "executed",
+            "changed": false,
+            "digest": "6c107da40d403dbfcba52150319b29016d9b1360b432aa638fe0baeb6ab52087"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "rounds",
+            "variant": 4,
+            "status": "executed",
+            "changed": false,
+            "digest": "6c107da40d403dbfcba52150319b29016d9b1360b432aa638fe0baeb6ab52087"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "sampler_seed",
+            "variant": 8,
+            "status": "executed",
+            "changed": false,
+            "digest": "6c107da40d403dbfcba52150319b29016d9b1360b432aa638fe0baeb6ab52087"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "shots",
+            "variant": 32,
+            "status": "executed",
+            "changed": false,
+            "digest": "6c107da40d403dbfcba52150319b29016d9b1360b432aa638fe0baeb6ab52087"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "decompose_errors",
+            "variant": true,
+            "status": "executed",
+            "changed": false,
+            "digest": "0a0354e2ddf3e3acfe8261abecbf41c9bc136985588efe570d2d72861ebe6484"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "distance",
+            "variant": 5,
+            "status": "executed",
+            "changed": false,
+            "digest": "0a0354e2ddf3e3acfe8261abecbf41c9bc136985588efe570d2d72861ebe6484"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "physical_error_rate",
+            "variant": 0.002,
+            "status": "executed",
+            "changed": false,
+            "digest": "0a0354e2ddf3e3acfe8261abecbf41c9bc136985588efe570d2d72861ebe6484"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "rounds",
+            "variant": 4,
+            "status": "executed",
+            "changed": false,
+            "digest": "0a0354e2ddf3e3acfe8261abecbf41c9bc136985588efe570d2d72861ebe6484"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "sampler_seed",
+            "variant": 8,
+            "status": "executed",
+            "changed": false,
+            "digest": "0a0354e2ddf3e3acfe8261abecbf41c9bc136985588efe570d2d72861ebe6484"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "shots",
+            "variant": 32,
+            "status": "executed",
+            "changed": true,
+            "digest": "f35f9747ab52e0d7963c1159086d359b772a78a6c870f874505ca6118a607a31"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "decompose_errors",
+            "variant": true,
+            "status": "executed",
+            "changed": false,
+            "digest": "24a7345f6e65636a8b6f04c6e82389dd04bff84e476fd872c8fa2039d4a6c37f"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "distance",
+            "variant": 5,
+            "status": "executed",
+            "changed": false,
+            "digest": "24a7345f6e65636a8b6f04c6e82389dd04bff84e476fd872c8fa2039d4a6c37f"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "physical_error_rate",
+            "variant": 0.002,
+            "status": "executed",
+            "changed": false,
+            "digest": "24a7345f6e65636a8b6f04c6e82389dd04bff84e476fd872c8fa2039d4a6c37f"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "rounds",
+            "variant": 4,
+            "status": "executed",
+            "changed": false,
+            "digest": "24a7345f6e65636a8b6f04c6e82389dd04bff84e476fd872c8fa2039d4a6c37f"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "sampler_seed",
+            "variant": 8,
+            "status": "executed",
+            "changed": false,
+            "digest": "24a7345f6e65636a8b6f04c6e82389dd04bff84e476fd872c8fa2039d4a6c37f"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "shots",
+            "variant": 32,
+            "status": "executed",
+            "changed": false,
+            "digest": "24a7345f6e65636a8b6f04c6e82389dd04bff84e476fd872c8fa2039d4a6c37f"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "decompose_errors",
+            "variant": true,
+            "status": "executed",
+            "changed": false,
+            "digest": "b9e86225a402709497667a3c613ec39191eadaf529a6714410d2edeb38372103"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "distance",
+            "variant": 5,
+            "status": "executed",
+            "changed": false,
+            "digest": "b9e86225a402709497667a3c613ec39191eadaf529a6714410d2edeb38372103"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "physical_error_rate",
+            "variant": 0.002,
+            "status": "executed",
+            "changed": false,
+            "digest": "b9e86225a402709497667a3c613ec39191eadaf529a6714410d2edeb38372103"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "rounds",
+            "variant": 4,
+            "status": "executed",
+            "changed": false,
+            "digest": "b9e86225a402709497667a3c613ec39191eadaf529a6714410d2edeb38372103"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "sampler_seed",
+            "variant": 8,
+            "status": "executed",
+            "changed": false,
+            "digest": "b9e86225a402709497667a3c613ec39191eadaf529a6714410d2edeb38372103"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "shots",
+            "variant": 32,
+            "status": "executed",
+            "changed": false,
+            "digest": "b9e86225a402709497667a3c613ec39191eadaf529a6714410d2edeb38372103"
+          }
+        ],
+        "case": {
+          "project": "Stim",
+          "organization": "explicit",
+          "code": null,
+          "change": "dem",
+          "base": {
+            "distance": 3,
+            "rounds": 3,
+            "physical_error_rate": 0.001,
+            "decompose_errors": true,
+            "shots": 16,
+            "sampler_seed": 7
+          },
+          "changed": {
+            "distance": 3,
+            "rounds": 3,
+            "physical_error_rate": 0.001,
+            "decompose_errors": false,
+            "shots": 16,
+            "sampler_seed": 7
+          }
+        }
+      },
+      "Stim-dynamic-None-dynamic_primary": {
+        "probes": [
+          {
+            "producer": "circuit",
+            "coordinate": "alternate_error_rate",
+            "variant": 0.02,
+            "status": "executed",
+            "changed": false,
+            "digest": "1e978ebd6fe88c0263604fe3e97b35da54a91204fd1ac6eb193bd1731e3055e3"
+          },
+          {
+            "producer": "circuit",
+            "coordinate": "decompose_errors",
+            "variant": false,
+            "status": "executed",
+            "changed": false,
+            "digest": "1e978ebd6fe88c0263604fe3e97b35da54a91204fd1ac6eb193bd1731e3055e3"
+          },
+          {
+            "producer": "circuit",
+            "coordinate": "distance",
+            "variant": 5,
+            "status": "executed",
+            "changed": true,
+            "digest": "ccf2052d603e553642c8e272f8cce16f66e4e9492989bf21ed97456c05da8c1e"
+          },
+          {
+            "producer": "circuit",
+            "coordinate": "noise_key",
+            "variant": "alternate_error_rate",
+            "status": "executed",
+            "changed": true,
+            "digest": "fd8341a8f81476e7098db766b8614702a29a298c572a4dd064c948f979b5ac83"
+          },
+          {
+            "producer": "circuit",
+            "coordinate": "physical_error_rate",
+            "variant": 0.04,
+            "status": "executed",
+            "changed": true,
+            "digest": "512c1ffa03204d7bccdb187c6d524191621a682b1fb266ad335b0dff2bec22f1"
+          },
+          {
+            "producer": "circuit",
+            "coordinate": "rounds",
+            "variant": 4,
+            "status": "executed",
+            "changed": true,
+            "digest": "54e28a77bd63a22beaffd189264b9f08eef4e3d70592abd370f0e1e17762edc0"
+          },
+          {
+            "producer": "circuit",
+            "coordinate": "sampler_seed",
+            "variant": 8,
+            "status": "executed",
+            "changed": false,
+            "digest": "1e978ebd6fe88c0263604fe3e97b35da54a91204fd1ac6eb193bd1731e3055e3"
+          },
+          {
+            "producer": "circuit",
+            "coordinate": "shots",
+            "variant": 32,
+            "status": "executed",
+            "changed": false,
+            "digest": "1e978ebd6fe88c0263604fe3e97b35da54a91204fd1ac6eb193bd1731e3055e3"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "alternate_error_rate",
+            "variant": 0.02,
+            "status": "executed",
+            "changed": false,
+            "digest": "00a7ef9b5c22558d46b123e89164e8537c02341ea3708a76947201a244648ff8"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "decompose_errors",
+            "variant": false,
+            "status": "executed",
+            "changed": true,
+            "digest": "2d31d6afe34ba84a494e2330e20a6e1e57076f777d27afc9e5c71b82341556f2"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "distance",
+            "variant": 5,
+            "status": "executed",
+            "changed": false,
+            "digest": "00a7ef9b5c22558d46b123e89164e8537c02341ea3708a76947201a244648ff8"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "noise_key",
+            "variant": "alternate_error_rate",
+            "status": "executed",
+            "changed": false,
+            "digest": "00a7ef9b5c22558d46b123e89164e8537c02341ea3708a76947201a244648ff8"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "physical_error_rate",
+            "variant": 0.04,
+            "status": "executed",
+            "changed": false,
+            "digest": "00a7ef9b5c22558d46b123e89164e8537c02341ea3708a76947201a244648ff8"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "rounds",
+            "variant": 4,
+            "status": "executed",
+            "changed": false,
+            "digest": "00a7ef9b5c22558d46b123e89164e8537c02341ea3708a76947201a244648ff8"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "sampler_seed",
+            "variant": 8,
+            "status": "executed",
+            "changed": false,
+            "digest": "00a7ef9b5c22558d46b123e89164e8537c02341ea3708a76947201a244648ff8"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "shots",
+            "variant": 32,
+            "status": "executed",
+            "changed": false,
+            "digest": "00a7ef9b5c22558d46b123e89164e8537c02341ea3708a76947201a244648ff8"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "alternate_error_rate",
+            "variant": 0.02,
+            "status": "executed",
+            "changed": false,
+            "digest": "92f3b6173002c634e4a42b99c18102be33a808312e8bd621fd77db90079c1195"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "decompose_errors",
+            "variant": false,
+            "status": "executed",
+            "changed": false,
+            "digest": "92f3b6173002c634e4a42b99c18102be33a808312e8bd621fd77db90079c1195"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "distance",
+            "variant": 5,
+            "status": "executed",
+            "changed": false,
+            "digest": "92f3b6173002c634e4a42b99c18102be33a808312e8bd621fd77db90079c1195"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "noise_key",
+            "variant": "alternate_error_rate",
+            "status": "executed",
+            "changed": false,
+            "digest": "92f3b6173002c634e4a42b99c18102be33a808312e8bd621fd77db90079c1195"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "physical_error_rate",
+            "variant": 0.04,
+            "status": "executed",
+            "changed": false,
+            "digest": "92f3b6173002c634e4a42b99c18102be33a808312e8bd621fd77db90079c1195"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "rounds",
+            "variant": 4,
+            "status": "executed",
+            "changed": false,
+            "digest": "92f3b6173002c634e4a42b99c18102be33a808312e8bd621fd77db90079c1195"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "sampler_seed",
+            "variant": 8,
+            "status": "executed",
+            "changed": true,
+            "digest": "6088d5f85d3bd1464b2890db6b6a19cf3e7cf2ba72d8c9775fb9b960e1b9a354"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "shots",
+            "variant": 32,
+            "status": "executed",
+            "changed": true,
+            "digest": "e16b12319c18d53605f1e9b8d90ed7b3ab0d77f981ac1f8a7d6ec725d6e133be"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "alternate_error_rate",
+            "variant": 0.02,
+            "status": "executed",
+            "changed": false,
+            "digest": "11ae04b9c1a7b189535cefcb4715a130fad246abc510b6e736feebb51343446e"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "decompose_errors",
+            "variant": false,
+            "status": "executed",
+            "changed": false,
+            "digest": "11ae04b9c1a7b189535cefcb4715a130fad246abc510b6e736feebb51343446e"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "distance",
+            "variant": 5,
+            "status": "executed",
+            "changed": false,
+            "digest": "11ae04b9c1a7b189535cefcb4715a130fad246abc510b6e736feebb51343446e"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "noise_key",
+            "variant": "alternate_error_rate",
+            "status": "executed",
+            "changed": false,
+            "digest": "11ae04b9c1a7b189535cefcb4715a130fad246abc510b6e736feebb51343446e"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "physical_error_rate",
+            "variant": 0.04,
+            "status": "executed",
+            "changed": false,
+            "digest": "11ae04b9c1a7b189535cefcb4715a130fad246abc510b6e736feebb51343446e"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "rounds",
+            "variant": 4,
+            "status": "executed",
+            "changed": false,
+            "digest": "11ae04b9c1a7b189535cefcb4715a130fad246abc510b6e736feebb51343446e"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "sampler_seed",
+            "variant": 8,
+            "status": "executed",
+            "changed": false,
+            "digest": "11ae04b9c1a7b189535cefcb4715a130fad246abc510b6e736feebb51343446e"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "shots",
+            "variant": 32,
+            "status": "executed",
+            "changed": false,
+            "digest": "11ae04b9c1a7b189535cefcb4715a130fad246abc510b6e736feebb51343446e"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "alternate_error_rate",
+            "variant": 0.02,
+            "status": "executed",
+            "changed": false,
+            "digest": "b9e86225a402709497667a3c613ec39191eadaf529a6714410d2edeb38372103"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "decompose_errors",
+            "variant": false,
+            "status": "executed",
+            "changed": false,
+            "digest": "b9e86225a402709497667a3c613ec39191eadaf529a6714410d2edeb38372103"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "distance",
+            "variant": 5,
+            "status": "executed",
+            "changed": false,
+            "digest": "b9e86225a402709497667a3c613ec39191eadaf529a6714410d2edeb38372103"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "noise_key",
+            "variant": "alternate_error_rate",
+            "status": "executed",
+            "changed": false,
+            "digest": "b9e86225a402709497667a3c613ec39191eadaf529a6714410d2edeb38372103"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "physical_error_rate",
+            "variant": 0.04,
+            "status": "executed",
+            "changed": false,
+            "digest": "b9e86225a402709497667a3c613ec39191eadaf529a6714410d2edeb38372103"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "rounds",
+            "variant": 4,
+            "status": "executed",
+            "changed": false,
+            "digest": "b9e86225a402709497667a3c613ec39191eadaf529a6714410d2edeb38372103"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "sampler_seed",
+            "variant": 8,
+            "status": "executed",
+            "changed": false,
+            "digest": "b9e86225a402709497667a3c613ec39191eadaf529a6714410d2edeb38372103"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "shots",
+            "variant": 32,
+            "status": "executed",
+            "changed": false,
+            "digest": "b9e86225a402709497667a3c613ec39191eadaf529a6714410d2edeb38372103"
+          }
+        ],
+        "case": {
+          "project": "Stim",
+          "organization": "dynamic",
+          "code": null,
+          "change": "dynamic_primary",
+          "base": {
+            "distance": 3,
+            "rounds": 3,
+            "physical_error_rate": 0.001,
+            "decompose_errors": true,
+            "shots": 16,
+            "sampler_seed": 7,
+            "noise_key": "physical_error_rate",
+            "alternate_error_rate": 0.01
+          },
+          "changed": {
+            "distance": 3,
+            "rounds": 3,
+            "physical_error_rate": 0.02,
+            "decompose_errors": true,
+            "shots": 16,
+            "sampler_seed": 7,
+            "noise_key": "physical_error_rate",
+            "alternate_error_rate": 0.01
+          }
+        }
+      },
+      "Stim-dynamic-None-dynamic_alternate": {
+        "probes": [
+          {
+            "producer": "circuit",
+            "coordinate": "alternate_error_rate",
+            "variant": 0.1,
+            "status": "executed",
+            "changed": true,
+            "digest": "b0828dda2e5fb5c02cf62b8355c60a1729fad5bd5b4c7826378eb74ba0187712"
+          },
+          {
+            "producer": "circuit",
+            "coordinate": "decompose_errors",
+            "variant": false,
+            "status": "executed",
+            "changed": false,
+            "digest": "dc9341c24bb4e8db92e34e729ed9053d6f4fea41bf92ffc3318ec289786b25cb"
+          },
+          {
+            "producer": "circuit",
+            "coordinate": "distance",
+            "variant": 5,
+            "status": "executed",
+            "changed": true,
+            "digest": "d59a77b8486b456c6467a2b1283de3c51392eb8fccb19e8e87d77e6390673994"
+          },
+          {
+            "producer": "circuit",
+            "coordinate": "noise_key",
+            "variant": "physical_error_rate",
+            "status": "executed",
+            "changed": true,
+            "digest": "5426c847917b7379e7432adda621479c36cfb6707c5b5ea0bd4e2287705484ae"
+          },
+          {
+            "producer": "circuit",
+            "coordinate": "physical_error_rate",
+            "variant": 0.002,
+            "status": "executed",
+            "changed": false,
+            "digest": "dc9341c24bb4e8db92e34e729ed9053d6f4fea41bf92ffc3318ec289786b25cb"
+          },
+          {
+            "producer": "circuit",
+            "coordinate": "rounds",
+            "variant": 4,
+            "status": "executed",
+            "changed": true,
+            "digest": "dba93784f8124c217eda5cf1530143e5baa1685a13a6cf2555872d573d91dc97"
+          },
+          {
+            "producer": "circuit",
+            "coordinate": "sampler_seed",
+            "variant": 8,
+            "status": "executed",
+            "changed": false,
+            "digest": "dc9341c24bb4e8db92e34e729ed9053d6f4fea41bf92ffc3318ec289786b25cb"
+          },
+          {
+            "producer": "circuit",
+            "coordinate": "shots",
+            "variant": 32,
+            "status": "executed",
+            "changed": false,
+            "digest": "dc9341c24bb4e8db92e34e729ed9053d6f4fea41bf92ffc3318ec289786b25cb"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "alternate_error_rate",
+            "variant": 0.1,
+            "status": "executed",
+            "changed": false,
+            "digest": "8b5a78c5e6822e72027148e377781e3742009dd96a002ec3d1ff42ebe6d1d729"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "decompose_errors",
+            "variant": false,
+            "status": "executed",
+            "changed": true,
+            "digest": "f873c5e311b64850a3befa49ffbc4756f66067f1d28aca468c054f3234118653"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "distance",
+            "variant": 5,
+            "status": "executed",
+            "changed": false,
+            "digest": "8b5a78c5e6822e72027148e377781e3742009dd96a002ec3d1ff42ebe6d1d729"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "noise_key",
+            "variant": "physical_error_rate",
+            "status": "executed",
+            "changed": false,
+            "digest": "8b5a78c5e6822e72027148e377781e3742009dd96a002ec3d1ff42ebe6d1d729"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "physical_error_rate",
+            "variant": 0.002,
+            "status": "executed",
+            "changed": false,
+            "digest": "8b5a78c5e6822e72027148e377781e3742009dd96a002ec3d1ff42ebe6d1d729"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "rounds",
+            "variant": 4,
+            "status": "executed",
+            "changed": false,
+            "digest": "8b5a78c5e6822e72027148e377781e3742009dd96a002ec3d1ff42ebe6d1d729"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "sampler_seed",
+            "variant": 8,
+            "status": "executed",
+            "changed": false,
+            "digest": "8b5a78c5e6822e72027148e377781e3742009dd96a002ec3d1ff42ebe6d1d729"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "shots",
+            "variant": 32,
+            "status": "executed",
+            "changed": false,
+            "digest": "8b5a78c5e6822e72027148e377781e3742009dd96a002ec3d1ff42ebe6d1d729"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "alternate_error_rate",
+            "variant": 0.1,
+            "status": "executed",
+            "changed": false,
+            "digest": "271a00efaff76bd51d3905bfd6d594076ed45b10e866c7885d32350deb2641c9"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "decompose_errors",
+            "variant": false,
+            "status": "executed",
+            "changed": false,
+            "digest": "271a00efaff76bd51d3905bfd6d594076ed45b10e866c7885d32350deb2641c9"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "distance",
+            "variant": 5,
+            "status": "executed",
+            "changed": false,
+            "digest": "271a00efaff76bd51d3905bfd6d594076ed45b10e866c7885d32350deb2641c9"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "noise_key",
+            "variant": "physical_error_rate",
+            "status": "executed",
+            "changed": false,
+            "digest": "271a00efaff76bd51d3905bfd6d594076ed45b10e866c7885d32350deb2641c9"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "physical_error_rate",
+            "variant": 0.002,
+            "status": "executed",
+            "changed": false,
+            "digest": "271a00efaff76bd51d3905bfd6d594076ed45b10e866c7885d32350deb2641c9"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "rounds",
+            "variant": 4,
+            "status": "executed",
+            "changed": false,
+            "digest": "271a00efaff76bd51d3905bfd6d594076ed45b10e866c7885d32350deb2641c9"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "sampler_seed",
+            "variant": 8,
+            "status": "executed",
+            "changed": true,
+            "digest": "176bdc7941366b531ac2f932c7f8bb59584332984dfc06d38caffc9d87994d14"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "shots",
+            "variant": 32,
+            "status": "executed",
+            "changed": true,
+            "digest": "563a6c6c082acd436d9f1d55abd683485c836eede3f3e25824ee09434c590aad"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "alternate_error_rate",
+            "variant": 0.1,
+            "status": "executed",
+            "changed": false,
+            "digest": "760a79a042cf0027a67ac42ef42edcd0f0deac7e1200e7f637fd18869b277be5"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "decompose_errors",
+            "variant": false,
+            "status": "executed",
+            "changed": false,
+            "digest": "760a79a042cf0027a67ac42ef42edcd0f0deac7e1200e7f637fd18869b277be5"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "distance",
+            "variant": 5,
+            "status": "executed",
+            "changed": false,
+            "digest": "760a79a042cf0027a67ac42ef42edcd0f0deac7e1200e7f637fd18869b277be5"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "noise_key",
+            "variant": "physical_error_rate",
+            "status": "executed",
+            "changed": false,
+            "digest": "760a79a042cf0027a67ac42ef42edcd0f0deac7e1200e7f637fd18869b277be5"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "physical_error_rate",
+            "variant": 0.002,
+            "status": "executed",
+            "changed": false,
+            "digest": "760a79a042cf0027a67ac42ef42edcd0f0deac7e1200e7f637fd18869b277be5"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "rounds",
+            "variant": 4,
+            "status": "executed",
+            "changed": false,
+            "digest": "760a79a042cf0027a67ac42ef42edcd0f0deac7e1200e7f637fd18869b277be5"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "sampler_seed",
+            "variant": 8,
+            "status": "executed",
+            "changed": false,
+            "digest": "760a79a042cf0027a67ac42ef42edcd0f0deac7e1200e7f637fd18869b277be5"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "shots",
+            "variant": 32,
+            "status": "executed",
+            "changed": false,
+            "digest": "760a79a042cf0027a67ac42ef42edcd0f0deac7e1200e7f637fd18869b277be5"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "alternate_error_rate",
+            "variant": 0.1,
+            "status": "executed",
+            "changed": false,
+            "digest": "9b47814b7dbb18ba18260c0aa740dff21712c140d0145a7a43a90307f50e78e0"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "decompose_errors",
+            "variant": false,
+            "status": "executed",
+            "changed": false,
+            "digest": "9b47814b7dbb18ba18260c0aa740dff21712c140d0145a7a43a90307f50e78e0"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "distance",
+            "variant": 5,
+            "status": "executed",
+            "changed": false,
+            "digest": "9b47814b7dbb18ba18260c0aa740dff21712c140d0145a7a43a90307f50e78e0"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "noise_key",
+            "variant": "physical_error_rate",
+            "status": "executed",
+            "changed": false,
+            "digest": "9b47814b7dbb18ba18260c0aa740dff21712c140d0145a7a43a90307f50e78e0"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "physical_error_rate",
+            "variant": 0.002,
+            "status": "executed",
+            "changed": false,
+            "digest": "9b47814b7dbb18ba18260c0aa740dff21712c140d0145a7a43a90307f50e78e0"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "rounds",
+            "variant": 4,
+            "status": "executed",
+            "changed": false,
+            "digest": "9b47814b7dbb18ba18260c0aa740dff21712c140d0145a7a43a90307f50e78e0"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "sampler_seed",
+            "variant": 8,
+            "status": "executed",
+            "changed": false,
+            "digest": "9b47814b7dbb18ba18260c0aa740dff21712c140d0145a7a43a90307f50e78e0"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "shots",
+            "variant": 32,
+            "status": "executed",
+            "changed": false,
+            "digest": "9b47814b7dbb18ba18260c0aa740dff21712c140d0145a7a43a90307f50e78e0"
+          }
+        ],
+        "case": {
+          "project": "Stim",
+          "organization": "dynamic",
+          "code": null,
+          "change": "dynamic_alternate",
+          "base": {
+            "distance": 3,
+            "rounds": 3,
+            "physical_error_rate": 0.001,
+            "decompose_errors": true,
+            "shots": 16,
+            "sampler_seed": 7,
+            "noise_key": "alternate_error_rate",
+            "alternate_error_rate": 0.01
+          },
+          "changed": {
+            "distance": 3,
+            "rounds": 3,
+            "physical_error_rate": 0.001,
+            "decompose_errors": true,
+            "shots": 16,
+            "sampler_seed": 7,
+            "noise_key": "alternate_error_rate",
+            "alternate_error_rate": 0.05
+          }
+        }
+      },
+      "Quits-explicit-BB-noise": {
+        "probes": [
+          {
+            "producer": "code",
+            "coordinate": "code",
+            "variant": "HGP",
+            "status": "executed",
+            "changed": true,
+            "digest": "5bde18d2abb4f884a1cd59ea30c1b37341dd92f37d6ad129be02168a206908b4"
+          },
+          {
+            "producer": "code",
+            "coordinate": "decoder",
+            "variant": "PyMatching",
+            "status": "executed",
+            "changed": false,
+            "digest": "0f63e292646f229ee069e29064d7319a3c3a38787a5121938a60431c52d3c0e3"
+          },
+          {
+            "producer": "code",
+            "coordinate": "decoder_seed",
+            "variant": 14,
+            "status": "executed",
+            "changed": false,
+            "digest": "0f63e292646f229ee069e29064d7319a3c3a38787a5121938a60431c52d3c0e3"
+          },
+          {
+            "producer": "code",
+            "coordinate": "decompose_errors",
+            "variant": true,
+            "status": "executed",
+            "changed": false,
+            "digest": "0f63e292646f229ee069e29064d7319a3c3a38787a5121938a60431c52d3c0e3"
+          },
+          {
+            "producer": "code",
+            "coordinate": "extractor",
+            "variant": "custom",
+            "status": "executed",
+            "changed": false,
+            "digest": "0f63e292646f229ee069e29064d7319a3c3a38787a5121938a60431c52d3c0e3"
+          },
+          {
+            "producer": "code",
+            "coordinate": "noise",
+            "variant": "SD6",
+            "status": "executed",
+            "changed": false,
+            "digest": "0f63e292646f229ee069e29064d7319a3c3a38787a5121938a60431c52d3c0e3"
+          },
+          {
+            "producer": "code",
+            "coordinate": "rounds",
+            "variant": 3,
+            "status": "executed",
+            "changed": false,
+            "digest": "0f63e292646f229ee069e29064d7319a3c3a38787a5121938a60431c52d3c0e3"
+          },
+          {
+            "producer": "code",
+            "coordinate": "sampler_seed",
+            "variant": 8,
+            "status": "executed",
+            "changed": false,
+            "digest": "0f63e292646f229ee069e29064d7319a3c3a38787a5121938a60431c52d3c0e3"
+          },
+          {
+            "producer": "code",
+            "coordinate": "shots",
+            "variant": 16,
+            "status": "executed",
+            "changed": false,
+            "digest": "0f63e292646f229ee069e29064d7319a3c3a38787a5121938a60431c52d3c0e3"
+          },
+          {
+            "producer": "circuit",
+            "coordinate": "code",
+            "variant": "HGP",
+            "status": "executed",
+            "changed": true,
+            "digest": "033a245a8a2dae45506796fa568032fe0c2cf895b5e747fb0ae4750ff46ca44c"
+          },
+          {
+            "producer": "circuit",
+            "coordinate": "decoder",
+            "variant": "PyMatching",
+            "status": "executed",
+            "changed": false,
+            "digest": "a2c36648bc5ace889238df03d5ebfcb1d1d040de70e43eff4d5d378a28ded8f3"
+          },
+          {
+            "producer": "circuit",
+            "coordinate": "decoder_seed",
+            "variant": 14,
+            "status": "executed",
+            "changed": false,
+            "digest": "a2c36648bc5ace889238df03d5ebfcb1d1d040de70e43eff4d5d378a28ded8f3"
+          },
+          {
+            "producer": "circuit",
+            "coordinate": "decompose_errors",
+            "variant": true,
+            "status": "executed",
+            "changed": false,
+            "digest": "a2c36648bc5ace889238df03d5ebfcb1d1d040de70e43eff4d5d378a28ded8f3"
+          },
+          {
+            "producer": "circuit",
+            "coordinate": "extractor",
+            "variant": "custom",
+            "status": "executed",
+            "changed": true,
+            "digest": "9cb73e27b638935817c9a9c1cd9a1c88b6c75a3f71703226df23de6799cfe0e1"
+          },
+          {
+            "producer": "circuit",
+            "coordinate": "noise",
+            "variant": "SD6",
+            "status": "executed",
+            "changed": true,
+            "digest": "8f28d3f71a62c7fa29492d7d96adc0127caf6f8724d8f00f6b3fb2359da074d5"
+          },
+          {
+            "producer": "circuit",
+            "coordinate": "rounds",
+            "variant": 3,
+            "status": "executed",
+            "changed": true,
+            "digest": "a6d5b7f6bdae1ff4b0448a0d9767d1064244d3beff0a26df74ef8703875cdbff"
+          },
+          {
+            "producer": "circuit",
+            "coordinate": "sampler_seed",
+            "variant": 8,
+            "status": "executed",
+            "changed": false,
+            "digest": "a2c36648bc5ace889238df03d5ebfcb1d1d040de70e43eff4d5d378a28ded8f3"
+          },
+          {
+            "producer": "circuit",
+            "coordinate": "shots",
+            "variant": 16,
+            "status": "executed",
+            "changed": false,
+            "digest": "a2c36648bc5ace889238df03d5ebfcb1d1d040de70e43eff4d5d378a28ded8f3"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "code",
+            "variant": "HGP",
+            "status": "executed",
+            "changed": false,
+            "digest": "f1fa3bab47756ada1d6c5137ec9dfcc4328d889c5c074d5c4ea7b8b951bfb5ba"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "decoder",
+            "variant": "PyMatching",
+            "status": "executed",
+            "changed": false,
+            "digest": "f1fa3bab47756ada1d6c5137ec9dfcc4328d889c5c074d5c4ea7b8b951bfb5ba"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "decoder_seed",
+            "variant": 14,
+            "status": "executed",
+            "changed": false,
+            "digest": "f1fa3bab47756ada1d6c5137ec9dfcc4328d889c5c074d5c4ea7b8b951bfb5ba"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "decompose_errors",
+            "variant": true,
+            "status": "execution_failure",
+            "error": "Failed to decompose errors into graphlike components with at most two symptoms.\nThe error component that failed to decompose is 'D36, D37, D59'.\n\nIn Python, you can ignore this error by passing `ignore_decomposition_failures=True` to `stim.Circuit.detector_error_model(...)`.\nFrom the command line, you can ignore this error by passing the flag `--ignore_decomposition_failures` to `stim analyze_errors`.\n\nCircuit stack trace:\n    during TICK layer #19 of 55\n    at instruction #109 [which is a REPEAT 2 block]"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "extractor",
+            "variant": "custom",
+            "status": "executed",
+            "changed": false,
+            "digest": "f1fa3bab47756ada1d6c5137ec9dfcc4328d889c5c074d5c4ea7b8b951bfb5ba"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "noise",
+            "variant": "SD6",
+            "status": "executed",
+            "changed": false,
+            "digest": "f1fa3bab47756ada1d6c5137ec9dfcc4328d889c5c074d5c4ea7b8b951bfb5ba"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "rounds",
+            "variant": 3,
+            "status": "executed",
+            "changed": false,
+            "digest": "f1fa3bab47756ada1d6c5137ec9dfcc4328d889c5c074d5c4ea7b8b951bfb5ba"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "sampler_seed",
+            "variant": 8,
+            "status": "executed",
+            "changed": false,
+            "digest": "f1fa3bab47756ada1d6c5137ec9dfcc4328d889c5c074d5c4ea7b8b951bfb5ba"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "shots",
+            "variant": 16,
+            "status": "executed",
+            "changed": false,
+            "digest": "f1fa3bab47756ada1d6c5137ec9dfcc4328d889c5c074d5c4ea7b8b951bfb5ba"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "code",
+            "variant": "HGP",
+            "status": "executed",
+            "changed": false,
+            "digest": "842b3688aeccd4502f8bd16ac23da8f516e866f53f2196e163ffdbbde3abe7ef"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "decoder",
+            "variant": "PyMatching",
+            "status": "executed",
+            "changed": false,
+            "digest": "842b3688aeccd4502f8bd16ac23da8f516e866f53f2196e163ffdbbde3abe7ef"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "decoder_seed",
+            "variant": 14,
+            "status": "executed",
+            "changed": false,
+            "digest": "842b3688aeccd4502f8bd16ac23da8f516e866f53f2196e163ffdbbde3abe7ef"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "decompose_errors",
+            "variant": true,
+            "status": "executed",
+            "changed": false,
+            "digest": "842b3688aeccd4502f8bd16ac23da8f516e866f53f2196e163ffdbbde3abe7ef"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "extractor",
+            "variant": "custom",
+            "status": "executed",
+            "changed": false,
+            "digest": "842b3688aeccd4502f8bd16ac23da8f516e866f53f2196e163ffdbbde3abe7ef"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "noise",
+            "variant": "SD6",
+            "status": "executed",
+            "changed": false,
+            "digest": "842b3688aeccd4502f8bd16ac23da8f516e866f53f2196e163ffdbbde3abe7ef"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "rounds",
+            "variant": 3,
+            "status": "executed",
+            "changed": false,
+            "digest": "842b3688aeccd4502f8bd16ac23da8f516e866f53f2196e163ffdbbde3abe7ef"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "sampler_seed",
+            "variant": 8,
+            "status": "executed",
+            "changed": true,
+            "digest": "354735be76b21b13eb80080905b1ac4705e5e7a80d4fc8d9d063949d3c872fc5"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "shots",
+            "variant": 16,
+            "status": "executed",
+            "changed": true,
+            "digest": "d81a0563e22c3b58f778a91555516e3a3e2ce98dfff64b5385ba96f7b03dc5f6"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "code",
+            "variant": "HGP",
+            "status": "executed",
+            "changed": false,
+            "digest": "5f5ea02023618e7d1b5072affc26828024580f39cc029dd1cd4dce1a702191dc"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "decoder",
+            "variant": "PyMatching",
+            "status": "executed",
+            "changed": false,
+            "digest": "5f5ea02023618e7d1b5072affc26828024580f39cc029dd1cd4dce1a702191dc"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "decoder_seed",
+            "variant": 14,
+            "status": "executed",
+            "changed": false,
+            "digest": "5f5ea02023618e7d1b5072affc26828024580f39cc029dd1cd4dce1a702191dc"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "decompose_errors",
+            "variant": true,
+            "status": "executed",
+            "changed": false,
+            "digest": "5f5ea02023618e7d1b5072affc26828024580f39cc029dd1cd4dce1a702191dc"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "extractor",
+            "variant": "custom",
+            "status": "executed",
+            "changed": false,
+            "digest": "5f5ea02023618e7d1b5072affc26828024580f39cc029dd1cd4dce1a702191dc"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "noise",
+            "variant": "SD6",
+            "status": "executed",
+            "changed": false,
+            "digest": "5f5ea02023618e7d1b5072affc26828024580f39cc029dd1cd4dce1a702191dc"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "rounds",
+            "variant": 3,
+            "status": "executed",
+            "changed": false,
+            "digest": "5f5ea02023618e7d1b5072affc26828024580f39cc029dd1cd4dce1a702191dc"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "sampler_seed",
+            "variant": 8,
+            "status": "executed",
+            "changed": false,
+            "digest": "5f5ea02023618e7d1b5072affc26828024580f39cc029dd1cd4dce1a702191dc"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "shots",
+            "variant": 16,
+            "status": "executed",
+            "changed": false,
+            "digest": "5f5ea02023618e7d1b5072affc26828024580f39cc029dd1cd4dce1a702191dc"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "code",
+            "variant": "HGP",
+            "status": "executed",
+            "changed": false,
+            "digest": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "decoder",
+            "variant": "PyMatching",
+            "status": "executed",
+            "changed": false,
+            "digest": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "decoder_seed",
+            "variant": 14,
+            "status": "executed",
+            "changed": false,
+            "digest": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "decompose_errors",
+            "variant": true,
+            "status": "executed",
+            "changed": false,
+            "digest": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "extractor",
+            "variant": "custom",
+            "status": "executed",
+            "changed": false,
+            "digest": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "noise",
+            "variant": "SD6",
+            "status": "executed",
+            "changed": false,
+            "digest": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "rounds",
+            "variant": 3,
+            "status": "executed",
+            "changed": false,
+            "digest": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "sampler_seed",
+            "variant": 8,
+            "status": "executed",
+            "changed": false,
+            "digest": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "shots",
+            "variant": 16,
+            "status": "executed",
+            "changed": false,
+            "digest": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+          }
+        ],
+        "case": {
+          "project": "Quits",
+          "organization": "explicit",
+          "code": "BB",
+          "change": "noise",
+          "base": {
+            "code": "BB",
+            "extractor": "zxcoloration",
+            "noise": "SD6",
+            "rounds": 2,
+            "decompose_errors": false,
+            "shots": 8,
+            "sampler_seed": 7,
+            "decoder": "BP-OSD",
+            "decoder_seed": 13
+          },
+          "changed": {
+            "code": "BB",
+            "extractor": "zxcoloration",
+            "noise": "SI1000",
+            "rounds": 2,
+            "decompose_errors": false,
+            "shots": 8,
+            "sampler_seed": 7,
+            "decoder": "BP-OSD",
+            "decoder_seed": 13
+          }
+        }
+      },
+      "Quits-explicit-HGP-dem": {
+        "probes": [
+          {
+            "producer": "code",
+            "coordinate": "code",
+            "variant": "QLP",
+            "status": "executed",
+            "changed": true,
+            "digest": "2c4dfa30564b4f883d6a14766a797615d0e1cba59ec811f3dcfc4a5215c8f58e"
+          },
+          {
+            "producer": "code",
+            "coordinate": "decoder",
+            "variant": "PyMatching",
+            "status": "executed",
+            "changed": false,
+            "digest": "5bde18d2abb4f884a1cd59ea30c1b37341dd92f37d6ad129be02168a206908b4"
+          },
+          {
+            "producer": "code",
+            "coordinate": "decoder_seed",
+            "variant": 14,
+            "status": "executed",
+            "changed": false,
+            "digest": "5bde18d2abb4f884a1cd59ea30c1b37341dd92f37d6ad129be02168a206908b4"
+          },
+          {
+            "producer": "code",
+            "coordinate": "decompose_errors",
+            "variant": false,
+            "status": "executed",
+            "changed": false,
+            "digest": "5bde18d2abb4f884a1cd59ea30c1b37341dd92f37d6ad129be02168a206908b4"
+          },
+          {
+            "producer": "code",
+            "coordinate": "extractor",
+            "variant": "cardinal",
+            "status": "executed",
+            "changed": false,
+            "digest": "5bde18d2abb4f884a1cd59ea30c1b37341dd92f37d6ad129be02168a206908b4"
+          },
+          {
+            "producer": "code",
+            "coordinate": "noise",
+            "variant": "SI1000",
+            "status": "executed",
+            "changed": false,
+            "digest": "5bde18d2abb4f884a1cd59ea30c1b37341dd92f37d6ad129be02168a206908b4"
+          },
+          {
+            "producer": "code",
+            "coordinate": "rounds",
+            "variant": 3,
+            "status": "executed",
+            "changed": false,
+            "digest": "5bde18d2abb4f884a1cd59ea30c1b37341dd92f37d6ad129be02168a206908b4"
+          },
+          {
+            "producer": "code",
+            "coordinate": "sampler_seed",
+            "variant": 8,
+            "status": "executed",
+            "changed": false,
+            "digest": "5bde18d2abb4f884a1cd59ea30c1b37341dd92f37d6ad129be02168a206908b4"
+          },
+          {
+            "producer": "code",
+            "coordinate": "shots",
+            "variant": 16,
+            "status": "executed",
+            "changed": false,
+            "digest": "5bde18d2abb4f884a1cd59ea30c1b37341dd92f37d6ad129be02168a206908b4"
+          },
+          {
+            "producer": "circuit",
+            "coordinate": "code",
+            "variant": "QLP",
+            "status": "executed",
+            "changed": true,
+            "digest": "7bbfd4cbe020c979da107e4481b71c113241b68892482a32cb2c8b213f020a9d"
+          },
+          {
+            "producer": "circuit",
+            "coordinate": "decoder",
+            "variant": "PyMatching",
+            "status": "executed",
+            "changed": false,
+            "digest": "0d094b7c4ba58b10864dad38b981699ce2c6606300688a082673d2107ee40698"
+          },
+          {
+            "producer": "circuit",
+            "coordinate": "decoder_seed",
+            "variant": 14,
+            "status": "executed",
+            "changed": false,
+            "digest": "0d094b7c4ba58b10864dad38b981699ce2c6606300688a082673d2107ee40698"
+          },
+          {
+            "producer": "circuit",
+            "coordinate": "decompose_errors",
+            "variant": false,
+            "status": "executed",
+            "changed": false,
+            "digest": "0d094b7c4ba58b10864dad38b981699ce2c6606300688a082673d2107ee40698"
+          },
+          {
+            "producer": "circuit",
+            "coordinate": "extractor",
+            "variant": "cardinal",
+            "status": "executed",
+            "changed": true,
+            "digest": "c5325060d9a5633e652b5b8309de404baef917341692c239970e7c25889796de"
+          },
+          {
+            "producer": "circuit",
+            "coordinate": "noise",
+            "variant": "SI1000",
+            "status": "executed",
+            "changed": true,
+            "digest": "033a245a8a2dae45506796fa568032fe0c2cf895b5e747fb0ae4750ff46ca44c"
+          },
+          {
+            "producer": "circuit",
+            "coordinate": "rounds",
+            "variant": 3,
+            "status": "executed",
+            "changed": true,
+            "digest": "052bbb97658411cbe40461ca3dea06a2ce5c3e9eee53317df5c50fba542d1c35"
+          },
+          {
+            "producer": "circuit",
+            "coordinate": "sampler_seed",
+            "variant": 8,
+            "status": "executed",
+            "changed": false,
+            "digest": "0d094b7c4ba58b10864dad38b981699ce2c6606300688a082673d2107ee40698"
+          },
+          {
+            "producer": "circuit",
+            "coordinate": "shots",
+            "variant": 16,
+            "status": "executed",
+            "changed": false,
+            "digest": "0d094b7c4ba58b10864dad38b981699ce2c6606300688a082673d2107ee40698"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "code",
+            "variant": "QLP",
+            "status": "executed",
+            "changed": false,
+            "digest": "8a9798eb8c21989b59583fa3543a3ffc4835663fceab9cafa492683c2b5e1f18"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "decoder",
+            "variant": "PyMatching",
+            "status": "executed",
+            "changed": false,
+            "digest": "8a9798eb8c21989b59583fa3543a3ffc4835663fceab9cafa492683c2b5e1f18"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "decoder_seed",
+            "variant": 14,
+            "status": "executed",
+            "changed": false,
+            "digest": "8a9798eb8c21989b59583fa3543a3ffc4835663fceab9cafa492683c2b5e1f18"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "decompose_errors",
+            "variant": false,
+            "status": "executed",
+            "changed": true,
+            "digest": "e604dafb7ea825305a920cfb4cf7512889a79d16d46af0e712cb0a3ad530a1b4"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "extractor",
+            "variant": "cardinal",
+            "status": "executed",
+            "changed": false,
+            "digest": "8a9798eb8c21989b59583fa3543a3ffc4835663fceab9cafa492683c2b5e1f18"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "noise",
+            "variant": "SI1000",
+            "status": "executed",
+            "changed": false,
+            "digest": "8a9798eb8c21989b59583fa3543a3ffc4835663fceab9cafa492683c2b5e1f18"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "rounds",
+            "variant": 3,
+            "status": "executed",
+            "changed": false,
+            "digest": "8a9798eb8c21989b59583fa3543a3ffc4835663fceab9cafa492683c2b5e1f18"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "sampler_seed",
+            "variant": 8,
+            "status": "executed",
+            "changed": false,
+            "digest": "8a9798eb8c21989b59583fa3543a3ffc4835663fceab9cafa492683c2b5e1f18"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "shots",
+            "variant": 16,
+            "status": "executed",
+            "changed": false,
+            "digest": "8a9798eb8c21989b59583fa3543a3ffc4835663fceab9cafa492683c2b5e1f18"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "code",
+            "variant": "QLP",
+            "status": "executed",
+            "changed": false,
+            "digest": "73739b0653181853dff77e1f31185c05434bbcb9928caff65dc974993404480f"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "decoder",
+            "variant": "PyMatching",
+            "status": "executed",
+            "changed": false,
+            "digest": "73739b0653181853dff77e1f31185c05434bbcb9928caff65dc974993404480f"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "decoder_seed",
+            "variant": 14,
+            "status": "executed",
+            "changed": false,
+            "digest": "73739b0653181853dff77e1f31185c05434bbcb9928caff65dc974993404480f"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "decompose_errors",
+            "variant": false,
+            "status": "executed",
+            "changed": false,
+            "digest": "73739b0653181853dff77e1f31185c05434bbcb9928caff65dc974993404480f"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "extractor",
+            "variant": "cardinal",
+            "status": "executed",
+            "changed": false,
+            "digest": "73739b0653181853dff77e1f31185c05434bbcb9928caff65dc974993404480f"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "noise",
+            "variant": "SI1000",
+            "status": "executed",
+            "changed": false,
+            "digest": "73739b0653181853dff77e1f31185c05434bbcb9928caff65dc974993404480f"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "rounds",
+            "variant": 3,
+            "status": "executed",
+            "changed": false,
+            "digest": "73739b0653181853dff77e1f31185c05434bbcb9928caff65dc974993404480f"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "sampler_seed",
+            "variant": 8,
+            "status": "executed",
+            "changed": true,
+            "digest": "a9bbc30a74f8a3a5ffd55d6259a93a9340cbf03feac56cd02bcf1c35d45a2e7e"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "shots",
+            "variant": 16,
+            "status": "executed",
+            "changed": true,
+            "digest": "6f24337535a131762f644b6d04abed0fa3c8b91b2180adabb3c5c21f78c67dab"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "code",
+            "variant": "QLP",
+            "status": "executed",
+            "changed": false,
+            "digest": "04c86a874d753bfd13d6819a1e8b572ebb77ccb233ca8a2f8b3cf4bec09c764e"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "decoder",
+            "variant": "PyMatching",
+            "status": "executed",
+            "changed": false,
+            "digest": "04c86a874d753bfd13d6819a1e8b572ebb77ccb233ca8a2f8b3cf4bec09c764e"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "decoder_seed",
+            "variant": 14,
+            "status": "executed",
+            "changed": false,
+            "digest": "04c86a874d753bfd13d6819a1e8b572ebb77ccb233ca8a2f8b3cf4bec09c764e"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "decompose_errors",
+            "variant": false,
+            "status": "executed",
+            "changed": false,
+            "digest": "04c86a874d753bfd13d6819a1e8b572ebb77ccb233ca8a2f8b3cf4bec09c764e"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "extractor",
+            "variant": "cardinal",
+            "status": "executed",
+            "changed": false,
+            "digest": "04c86a874d753bfd13d6819a1e8b572ebb77ccb233ca8a2f8b3cf4bec09c764e"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "noise",
+            "variant": "SI1000",
+            "status": "executed",
+            "changed": false,
+            "digest": "04c86a874d753bfd13d6819a1e8b572ebb77ccb233ca8a2f8b3cf4bec09c764e"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "rounds",
+            "variant": 3,
+            "status": "executed",
+            "changed": false,
+            "digest": "04c86a874d753bfd13d6819a1e8b572ebb77ccb233ca8a2f8b3cf4bec09c764e"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "sampler_seed",
+            "variant": 8,
+            "status": "executed",
+            "changed": false,
+            "digest": "04c86a874d753bfd13d6819a1e8b572ebb77ccb233ca8a2f8b3cf4bec09c764e"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "shots",
+            "variant": 16,
+            "status": "executed",
+            "changed": false,
+            "digest": "04c86a874d753bfd13d6819a1e8b572ebb77ccb233ca8a2f8b3cf4bec09c764e"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "code",
+            "variant": "QLP",
+            "status": "executed",
+            "changed": false,
+            "digest": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "decoder",
+            "variant": "PyMatching",
+            "status": "executed",
+            "changed": false,
+            "digest": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "decoder_seed",
+            "variant": 14,
+            "status": "executed",
+            "changed": false,
+            "digest": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "decompose_errors",
+            "variant": false,
+            "status": "executed",
+            "changed": false,
+            "digest": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "extractor",
+            "variant": "cardinal",
+            "status": "executed",
+            "changed": false,
+            "digest": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "noise",
+            "variant": "SI1000",
+            "status": "executed",
+            "changed": false,
+            "digest": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "rounds",
+            "variant": 3,
+            "status": "executed",
+            "changed": false,
+            "digest": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "sampler_seed",
+            "variant": 8,
+            "status": "executed",
+            "changed": false,
+            "digest": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "shots",
+            "variant": 16,
+            "status": "executed",
+            "changed": false,
+            "digest": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+          }
+        ],
+        "case": {
+          "project": "Quits",
+          "organization": "explicit",
+          "code": "HGP",
+          "change": "dem",
+          "base": {
+            "code": "HGP",
+            "extractor": "zxcoloration",
+            "noise": "SD6",
+            "rounds": 2,
+            "decompose_errors": false,
+            "shots": 8,
+            "sampler_seed": 7,
+            "decoder": "BP-OSD",
+            "decoder_seed": 13
+          },
+          "changed": {
+            "code": "HGP",
+            "extractor": "zxcoloration",
+            "noise": "SD6",
+            "rounds": 2,
+            "decompose_errors": true,
+            "shots": 8,
+            "sampler_seed": 7,
+            "decoder": "BP-OSD",
+            "decoder_seed": 13
+          }
+        }
+      },
+      "Quits-explicit-QLP-noise": {
+        "probes": [
+          {
+            "producer": "code",
+            "coordinate": "code",
+            "variant": "HGP",
+            "status": "executed",
+            "changed": true,
+            "digest": "5bde18d2abb4f884a1cd59ea30c1b37341dd92f37d6ad129be02168a206908b4"
+          },
+          {
+            "producer": "code",
+            "coordinate": "decoder",
+            "variant": "PyMatching",
+            "status": "executed",
+            "changed": false,
+            "digest": "2c4dfa30564b4f883d6a14766a797615d0e1cba59ec811f3dcfc4a5215c8f58e"
+          },
+          {
+            "producer": "code",
+            "coordinate": "decoder_seed",
+            "variant": 14,
+            "status": "executed",
+            "changed": false,
+            "digest": "2c4dfa30564b4f883d6a14766a797615d0e1cba59ec811f3dcfc4a5215c8f58e"
+          },
+          {
+            "producer": "code",
+            "coordinate": "decompose_errors",
+            "variant": true,
+            "status": "executed",
+            "changed": false,
+            "digest": "2c4dfa30564b4f883d6a14766a797615d0e1cba59ec811f3dcfc4a5215c8f58e"
+          },
+          {
+            "producer": "code",
+            "coordinate": "extractor",
+            "variant": "cardinal",
+            "status": "executed",
+            "changed": false,
+            "digest": "2c4dfa30564b4f883d6a14766a797615d0e1cba59ec811f3dcfc4a5215c8f58e"
+          },
+          {
+            "producer": "code",
+            "coordinate": "noise",
+            "variant": "SD6",
+            "status": "executed",
+            "changed": false,
+            "digest": "2c4dfa30564b4f883d6a14766a797615d0e1cba59ec811f3dcfc4a5215c8f58e"
+          },
+          {
+            "producer": "code",
+            "coordinate": "rounds",
+            "variant": 3,
+            "status": "executed",
+            "changed": false,
+            "digest": "2c4dfa30564b4f883d6a14766a797615d0e1cba59ec811f3dcfc4a5215c8f58e"
+          },
+          {
+            "producer": "code",
+            "coordinate": "sampler_seed",
+            "variant": 8,
+            "status": "executed",
+            "changed": false,
+            "digest": "2c4dfa30564b4f883d6a14766a797615d0e1cba59ec811f3dcfc4a5215c8f58e"
+          },
+          {
+            "producer": "code",
+            "coordinate": "shots",
+            "variant": 16,
+            "status": "executed",
+            "changed": false,
+            "digest": "2c4dfa30564b4f883d6a14766a797615d0e1cba59ec811f3dcfc4a5215c8f58e"
+          },
+          {
+            "producer": "circuit",
+            "coordinate": "code",
+            "variant": "HGP",
+            "status": "executed",
+            "changed": true,
+            "digest": "033a245a8a2dae45506796fa568032fe0c2cf895b5e747fb0ae4750ff46ca44c"
+          },
+          {
+            "producer": "circuit",
+            "coordinate": "decoder",
+            "variant": "PyMatching",
+            "status": "executed",
+            "changed": false,
+            "digest": "7ecfdecd9b0b59f0ae5e8e707e2a777a9700f788bde10401744f7af6005dfe05"
+          },
+          {
+            "producer": "circuit",
+            "coordinate": "decoder_seed",
+            "variant": 14,
+            "status": "executed",
+            "changed": false,
+            "digest": "7ecfdecd9b0b59f0ae5e8e707e2a777a9700f788bde10401744f7af6005dfe05"
+          },
+          {
+            "producer": "circuit",
+            "coordinate": "decompose_errors",
+            "variant": true,
+            "status": "executed",
+            "changed": false,
+            "digest": "7ecfdecd9b0b59f0ae5e8e707e2a777a9700f788bde10401744f7af6005dfe05"
+          },
+          {
+            "producer": "circuit",
+            "coordinate": "extractor",
+            "variant": "cardinal",
+            "status": "executed",
+            "changed": true,
+            "digest": "6be4b12e299d7c1bb01f0cb2b00b8725ff539df8491a5bb31ecd0fd40f27077b"
+          },
+          {
+            "producer": "circuit",
+            "coordinate": "noise",
+            "variant": "SD6",
+            "status": "executed",
+            "changed": true,
+            "digest": "7bbfd4cbe020c979da107e4481b71c113241b68892482a32cb2c8b213f020a9d"
+          },
+          {
+            "producer": "circuit",
+            "coordinate": "rounds",
+            "variant": 3,
+            "status": "executed",
+            "changed": true,
+            "digest": "be4599fa468734cc1ab74c16683417c82914a02c6a377cfc48aff735e6779ad0"
+          },
+          {
+            "producer": "circuit",
+            "coordinate": "sampler_seed",
+            "variant": 8,
+            "status": "executed",
+            "changed": false,
+            "digest": "7ecfdecd9b0b59f0ae5e8e707e2a777a9700f788bde10401744f7af6005dfe05"
+          },
+          {
+            "producer": "circuit",
+            "coordinate": "shots",
+            "variant": 16,
+            "status": "executed",
+            "changed": false,
+            "digest": "7ecfdecd9b0b59f0ae5e8e707e2a777a9700f788bde10401744f7af6005dfe05"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "code",
+            "variant": "HGP",
+            "status": "executed",
+            "changed": false,
+            "digest": "c2625fa0d5d8fb317eada26617730346cbb64389accf6bdaf73b3c84987c12fb"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "decoder",
+            "variant": "PyMatching",
+            "status": "executed",
+            "changed": false,
+            "digest": "c2625fa0d5d8fb317eada26617730346cbb64389accf6bdaf73b3c84987c12fb"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "decoder_seed",
+            "variant": 14,
+            "status": "executed",
+            "changed": false,
+            "digest": "c2625fa0d5d8fb317eada26617730346cbb64389accf6bdaf73b3c84987c12fb"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "decompose_errors",
+            "variant": true,
+            "status": "executed",
+            "changed": true,
+            "digest": "17fef30026084f6d2be0440b45c685ac151576e4102f23802274d0f449f566d7"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "extractor",
+            "variant": "cardinal",
+            "status": "executed",
+            "changed": false,
+            "digest": "c2625fa0d5d8fb317eada26617730346cbb64389accf6bdaf73b3c84987c12fb"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "noise",
+            "variant": "SD6",
+            "status": "executed",
+            "changed": false,
+            "digest": "c2625fa0d5d8fb317eada26617730346cbb64389accf6bdaf73b3c84987c12fb"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "rounds",
+            "variant": 3,
+            "status": "executed",
+            "changed": false,
+            "digest": "c2625fa0d5d8fb317eada26617730346cbb64389accf6bdaf73b3c84987c12fb"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "sampler_seed",
+            "variant": 8,
+            "status": "executed",
+            "changed": false,
+            "digest": "c2625fa0d5d8fb317eada26617730346cbb64389accf6bdaf73b3c84987c12fb"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "shots",
+            "variant": 16,
+            "status": "executed",
+            "changed": false,
+            "digest": "c2625fa0d5d8fb317eada26617730346cbb64389accf6bdaf73b3c84987c12fb"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "code",
+            "variant": "HGP",
+            "status": "executed",
+            "changed": false,
+            "digest": "26b3a27720a4c488e53093c33cdc62f38164b5abcdcb4163d7e30994597d5012"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "decoder",
+            "variant": "PyMatching",
+            "status": "executed",
+            "changed": false,
+            "digest": "26b3a27720a4c488e53093c33cdc62f38164b5abcdcb4163d7e30994597d5012"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "decoder_seed",
+            "variant": 14,
+            "status": "executed",
+            "changed": false,
+            "digest": "26b3a27720a4c488e53093c33cdc62f38164b5abcdcb4163d7e30994597d5012"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "decompose_errors",
+            "variant": true,
+            "status": "executed",
+            "changed": false,
+            "digest": "26b3a27720a4c488e53093c33cdc62f38164b5abcdcb4163d7e30994597d5012"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "extractor",
+            "variant": "cardinal",
+            "status": "executed",
+            "changed": false,
+            "digest": "26b3a27720a4c488e53093c33cdc62f38164b5abcdcb4163d7e30994597d5012"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "noise",
+            "variant": "SD6",
+            "status": "executed",
+            "changed": false,
+            "digest": "26b3a27720a4c488e53093c33cdc62f38164b5abcdcb4163d7e30994597d5012"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "rounds",
+            "variant": 3,
+            "status": "executed",
+            "changed": false,
+            "digest": "26b3a27720a4c488e53093c33cdc62f38164b5abcdcb4163d7e30994597d5012"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "sampler_seed",
+            "variant": 8,
+            "status": "executed",
+            "changed": true,
+            "digest": "97d471947fcdf220151d33391eb023d2112ac06f96505195ec735c201bb6c289"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "shots",
+            "variant": 16,
+            "status": "executed",
+            "changed": true,
+            "digest": "12bc14a9533a7835d65a1f6d183eb783d685a16f59f5a8ff646e8321afdaebd6"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "code",
+            "variant": "HGP",
+            "status": "executed",
+            "changed": false,
+            "digest": "a9e58126e780b8fd6be488355d5c90502d1a5be870194ec3a34ee349e6cd09a7"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "decoder",
+            "variant": "PyMatching",
+            "status": "executed",
+            "changed": false,
+            "digest": "a9e58126e780b8fd6be488355d5c90502d1a5be870194ec3a34ee349e6cd09a7"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "decoder_seed",
+            "variant": 14,
+            "status": "executed",
+            "changed": false,
+            "digest": "a9e58126e780b8fd6be488355d5c90502d1a5be870194ec3a34ee349e6cd09a7"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "decompose_errors",
+            "variant": true,
+            "status": "executed",
+            "changed": false,
+            "digest": "a9e58126e780b8fd6be488355d5c90502d1a5be870194ec3a34ee349e6cd09a7"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "extractor",
+            "variant": "cardinal",
+            "status": "executed",
+            "changed": false,
+            "digest": "a9e58126e780b8fd6be488355d5c90502d1a5be870194ec3a34ee349e6cd09a7"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "noise",
+            "variant": "SD6",
+            "status": "executed",
+            "changed": false,
+            "digest": "a9e58126e780b8fd6be488355d5c90502d1a5be870194ec3a34ee349e6cd09a7"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "rounds",
+            "variant": 3,
+            "status": "executed",
+            "changed": false,
+            "digest": "a9e58126e780b8fd6be488355d5c90502d1a5be870194ec3a34ee349e6cd09a7"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "sampler_seed",
+            "variant": 8,
+            "status": "executed",
+            "changed": false,
+            "digest": "a9e58126e780b8fd6be488355d5c90502d1a5be870194ec3a34ee349e6cd09a7"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "shots",
+            "variant": 16,
+            "status": "executed",
+            "changed": false,
+            "digest": "a9e58126e780b8fd6be488355d5c90502d1a5be870194ec3a34ee349e6cd09a7"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "code",
+            "variant": "HGP",
+            "status": "executed",
+            "changed": false,
+            "digest": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "decoder",
+            "variant": "PyMatching",
+            "status": "executed",
+            "changed": false,
+            "digest": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "decoder_seed",
+            "variant": 14,
+            "status": "executed",
+            "changed": false,
+            "digest": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "decompose_errors",
+            "variant": true,
+            "status": "executed",
+            "changed": false,
+            "digest": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "extractor",
+            "variant": "cardinal",
+            "status": "executed",
+            "changed": false,
+            "digest": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "noise",
+            "variant": "SD6",
+            "status": "executed",
+            "changed": false,
+            "digest": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "rounds",
+            "variant": 3,
+            "status": "executed",
+            "changed": false,
+            "digest": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "sampler_seed",
+            "variant": 8,
+            "status": "executed",
+            "changed": false,
+            "digest": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "shots",
+            "variant": 16,
+            "status": "executed",
+            "changed": false,
+            "digest": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+          }
+        ],
+        "case": {
+          "project": "Quits",
+          "organization": "explicit",
+          "code": "QLP",
+          "change": "noise",
+          "base": {
+            "code": "QLP",
+            "extractor": "zxcoloration",
+            "noise": "SD6",
+            "rounds": 2,
+            "decompose_errors": false,
+            "shots": 8,
+            "sampler_seed": 7,
+            "decoder": "BP-OSD",
+            "decoder_seed": 13
+          },
+          "changed": {
+            "code": "QLP",
+            "extractor": "zxcoloration",
+            "noise": "SI1000",
+            "rounds": 2,
+            "decompose_errors": false,
+            "shots": 8,
+            "sampler_seed": 7,
+            "decoder": "BP-OSD",
+            "decoder_seed": 13
+          }
+        }
+      },
+      "Quits-explicit-QLP-dem": {
+        "probes": [
+          {
+            "producer": "code",
+            "coordinate": "code",
+            "variant": "HGP",
+            "status": "executed",
+            "changed": true,
+            "digest": "5bde18d2abb4f884a1cd59ea30c1b37341dd92f37d6ad129be02168a206908b4"
+          },
+          {
+            "producer": "code",
+            "coordinate": "decoder",
+            "variant": "PyMatching",
+            "status": "executed",
+            "changed": false,
+            "digest": "2c4dfa30564b4f883d6a14766a797615d0e1cba59ec811f3dcfc4a5215c8f58e"
+          },
+          {
+            "producer": "code",
+            "coordinate": "decoder_seed",
+            "variant": 14,
+            "status": "executed",
+            "changed": false,
+            "digest": "2c4dfa30564b4f883d6a14766a797615d0e1cba59ec811f3dcfc4a5215c8f58e"
+          },
+          {
+            "producer": "code",
+            "coordinate": "decompose_errors",
+            "variant": false,
+            "status": "executed",
+            "changed": false,
+            "digest": "2c4dfa30564b4f883d6a14766a797615d0e1cba59ec811f3dcfc4a5215c8f58e"
+          },
+          {
+            "producer": "code",
+            "coordinate": "extractor",
+            "variant": "cardinal",
+            "status": "executed",
+            "changed": false,
+            "digest": "2c4dfa30564b4f883d6a14766a797615d0e1cba59ec811f3dcfc4a5215c8f58e"
+          },
+          {
+            "producer": "code",
+            "coordinate": "noise",
+            "variant": "SI1000",
+            "status": "executed",
+            "changed": false,
+            "digest": "2c4dfa30564b4f883d6a14766a797615d0e1cba59ec811f3dcfc4a5215c8f58e"
+          },
+          {
+            "producer": "code",
+            "coordinate": "rounds",
+            "variant": 3,
+            "status": "executed",
+            "changed": false,
+            "digest": "2c4dfa30564b4f883d6a14766a797615d0e1cba59ec811f3dcfc4a5215c8f58e"
+          },
+          {
+            "producer": "code",
+            "coordinate": "sampler_seed",
+            "variant": 8,
+            "status": "executed",
+            "changed": false,
+            "digest": "2c4dfa30564b4f883d6a14766a797615d0e1cba59ec811f3dcfc4a5215c8f58e"
+          },
+          {
+            "producer": "code",
+            "coordinate": "shots",
+            "variant": 16,
+            "status": "executed",
+            "changed": false,
+            "digest": "2c4dfa30564b4f883d6a14766a797615d0e1cba59ec811f3dcfc4a5215c8f58e"
+          },
+          {
+            "producer": "circuit",
+            "coordinate": "code",
+            "variant": "HGP",
+            "status": "executed",
+            "changed": true,
+            "digest": "0d094b7c4ba58b10864dad38b981699ce2c6606300688a082673d2107ee40698"
+          },
+          {
+            "producer": "circuit",
+            "coordinate": "decoder",
+            "variant": "PyMatching",
+            "status": "executed",
+            "changed": false,
+            "digest": "7bbfd4cbe020c979da107e4481b71c113241b68892482a32cb2c8b213f020a9d"
+          },
+          {
+            "producer": "circuit",
+            "coordinate": "decoder_seed",
+            "variant": 14,
+            "status": "executed",
+            "changed": false,
+            "digest": "7bbfd4cbe020c979da107e4481b71c113241b68892482a32cb2c8b213f020a9d"
+          },
+          {
+            "producer": "circuit",
+            "coordinate": "decompose_errors",
+            "variant": false,
+            "status": "executed",
+            "changed": false,
+            "digest": "7bbfd4cbe020c979da107e4481b71c113241b68892482a32cb2c8b213f020a9d"
+          },
+          {
+            "producer": "circuit",
+            "coordinate": "extractor",
+            "variant": "cardinal",
+            "status": "executed",
+            "changed": true,
+            "digest": "ec55cea2351d71eda262116d7b222928f7462875c592e77a928405aec14d4c94"
+          },
+          {
+            "producer": "circuit",
+            "coordinate": "noise",
+            "variant": "SI1000",
+            "status": "executed",
+            "changed": true,
+            "digest": "7ecfdecd9b0b59f0ae5e8e707e2a777a9700f788bde10401744f7af6005dfe05"
+          },
+          {
+            "producer": "circuit",
+            "coordinate": "rounds",
+            "variant": 3,
+            "status": "executed",
+            "changed": true,
+            "digest": "92fecfb033133ce7015b49ddca7d64db93cd93dd31b560a104720202fea54781"
+          },
+          {
+            "producer": "circuit",
+            "coordinate": "sampler_seed",
+            "variant": 8,
+            "status": "executed",
+            "changed": false,
+            "digest": "7bbfd4cbe020c979da107e4481b71c113241b68892482a32cb2c8b213f020a9d"
+          },
+          {
+            "producer": "circuit",
+            "coordinate": "shots",
+            "variant": 16,
+            "status": "executed",
+            "changed": false,
+            "digest": "7bbfd4cbe020c979da107e4481b71c113241b68892482a32cb2c8b213f020a9d"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "code",
+            "variant": "HGP",
+            "status": "executed",
+            "changed": false,
+            "digest": "ce2e34a731d0caaa7060e8def6987f289082a616eb612003589120ab9956e021"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "decoder",
+            "variant": "PyMatching",
+            "status": "executed",
+            "changed": false,
+            "digest": "ce2e34a731d0caaa7060e8def6987f289082a616eb612003589120ab9956e021"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "decoder_seed",
+            "variant": 14,
+            "status": "executed",
+            "changed": false,
+            "digest": "ce2e34a731d0caaa7060e8def6987f289082a616eb612003589120ab9956e021"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "decompose_errors",
+            "variant": false,
+            "status": "executed",
+            "changed": true,
+            "digest": "b23f1be7de80f835f9c44b1ae6dd30f119fb8c6a75d13ba09b72f6e9a21a39e6"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "extractor",
+            "variant": "cardinal",
+            "status": "executed",
+            "changed": false,
+            "digest": "ce2e34a731d0caaa7060e8def6987f289082a616eb612003589120ab9956e021"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "noise",
+            "variant": "SI1000",
+            "status": "executed",
+            "changed": false,
+            "digest": "ce2e34a731d0caaa7060e8def6987f289082a616eb612003589120ab9956e021"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "rounds",
+            "variant": 3,
+            "status": "executed",
+            "changed": false,
+            "digest": "ce2e34a731d0caaa7060e8def6987f289082a616eb612003589120ab9956e021"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "sampler_seed",
+            "variant": 8,
+            "status": "executed",
+            "changed": false,
+            "digest": "ce2e34a731d0caaa7060e8def6987f289082a616eb612003589120ab9956e021"
+          },
+          {
+            "producer": "dem",
+            "coordinate": "shots",
+            "variant": 16,
+            "status": "executed",
+            "changed": false,
+            "digest": "ce2e34a731d0caaa7060e8def6987f289082a616eb612003589120ab9956e021"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "code",
+            "variant": "HGP",
+            "status": "executed",
+            "changed": false,
+            "digest": "4bb6ae5a9ffad181bb559c2a6b538f70e272c06441323836bde10a2e45291314"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "decoder",
+            "variant": "PyMatching",
+            "status": "executed",
+            "changed": false,
+            "digest": "4bb6ae5a9ffad181bb559c2a6b538f70e272c06441323836bde10a2e45291314"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "decoder_seed",
+            "variant": 14,
+            "status": "executed",
+            "changed": false,
+            "digest": "4bb6ae5a9ffad181bb559c2a6b538f70e272c06441323836bde10a2e45291314"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "decompose_errors",
+            "variant": false,
+            "status": "executed",
+            "changed": false,
+            "digest": "4bb6ae5a9ffad181bb559c2a6b538f70e272c06441323836bde10a2e45291314"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "extractor",
+            "variant": "cardinal",
+            "status": "executed",
+            "changed": false,
+            "digest": "4bb6ae5a9ffad181bb559c2a6b538f70e272c06441323836bde10a2e45291314"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "noise",
+            "variant": "SI1000",
+            "status": "executed",
+            "changed": false,
+            "digest": "4bb6ae5a9ffad181bb559c2a6b538f70e272c06441323836bde10a2e45291314"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "rounds",
+            "variant": 3,
+            "status": "executed",
+            "changed": false,
+            "digest": "4bb6ae5a9ffad181bb559c2a6b538f70e272c06441323836bde10a2e45291314"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "sampler_seed",
+            "variant": 8,
+            "status": "executed",
+            "changed": true,
+            "digest": "2bb9e4475574f122d45a6f4c8c58c84a81d177ee484ed39dca0e28c624e3255a"
+          },
+          {
+            "producer": "samples",
+            "coordinate": "shots",
+            "variant": 16,
+            "status": "executed",
+            "changed": true,
+            "digest": "8ec14c15bc7b3136d3dd1d05f6eb994bac3c884e88683a54e70dfc71a6fd053d"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "code",
+            "variant": "HGP",
+            "status": "executed",
+            "changed": false,
+            "digest": "3211e6aefc4dcb48006be405d9dad0b9d2cd110af662143c2d5ff5f4ff34d023"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "decoder",
+            "variant": "PyMatching",
+            "status": "executed",
+            "changed": false,
+            "digest": "3211e6aefc4dcb48006be405d9dad0b9d2cd110af662143c2d5ff5f4ff34d023"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "decoder_seed",
+            "variant": 14,
+            "status": "executed",
+            "changed": false,
+            "digest": "3211e6aefc4dcb48006be405d9dad0b9d2cd110af662143c2d5ff5f4ff34d023"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "decompose_errors",
+            "variant": false,
+            "status": "executed",
+            "changed": false,
+            "digest": "3211e6aefc4dcb48006be405d9dad0b9d2cd110af662143c2d5ff5f4ff34d023"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "extractor",
+            "variant": "cardinal",
+            "status": "executed",
+            "changed": false,
+            "digest": "3211e6aefc4dcb48006be405d9dad0b9d2cd110af662143c2d5ff5f4ff34d023"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "noise",
+            "variant": "SI1000",
+            "status": "executed",
+            "changed": false,
+            "digest": "3211e6aefc4dcb48006be405d9dad0b9d2cd110af662143c2d5ff5f4ff34d023"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "rounds",
+            "variant": 3,
+            "status": "executed",
+            "changed": false,
+            "digest": "3211e6aefc4dcb48006be405d9dad0b9d2cd110af662143c2d5ff5f4ff34d023"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "sampler_seed",
+            "variant": 8,
+            "status": "executed",
+            "changed": false,
+            "digest": "3211e6aefc4dcb48006be405d9dad0b9d2cd110af662143c2d5ff5f4ff34d023"
+          },
+          {
+            "producer": "predictions",
+            "coordinate": "shots",
+            "variant": 16,
+            "status": "executed",
+            "changed": false,
+            "digest": "3211e6aefc4dcb48006be405d9dad0b9d2cd110af662143c2d5ff5f4ff34d023"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "code",
+            "variant": "HGP",
+            "status": "executed",
+            "changed": false,
+            "digest": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "decoder",
+            "variant": "PyMatching",
+            "status": "executed",
+            "changed": false,
+            "digest": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "decoder_seed",
+            "variant": 14,
+            "status": "executed",
+            "changed": false,
+            "digest": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "decompose_errors",
+            "variant": false,
+            "status": "executed",
+            "changed": false,
+            "digest": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "extractor",
+            "variant": "cardinal",
+            "status": "executed",
+            "changed": false,
+            "digest": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "noise",
+            "variant": "SI1000",
+            "status": "executed",
+            "changed": false,
+            "digest": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "rounds",
+            "variant": 3,
+            "status": "executed",
+            "changed": false,
+            "digest": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "sampler_seed",
+            "variant": 8,
+            "status": "executed",
+            "changed": false,
+            "digest": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+          },
+          {
+            "producer": "logical_failure",
+            "coordinate": "shots",
+            "variant": 16,
+            "status": "executed",
+            "changed": false,
+            "digest": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+          }
+        ],
+        "case": {
+          "project": "Quits",
+          "organization": "explicit",
+          "code": "QLP",
+          "change": "dem",
+          "base": {
+            "code": "QLP",
+            "extractor": "zxcoloration",
+            "noise": "SD6",
+            "rounds": 2,
+            "decompose_errors": false,
+            "shots": 8,
+            "sampler_seed": 7,
+            "decoder": "BP-OSD",
+            "decoder_seed": 13
+          },
+          "changed": {
+            "code": "QLP",
+            "extractor": "zxcoloration",
+            "noise": "SD6",
+            "rounds": 2,
+            "decompose_errors": true,
+            "shots": 8,
+            "sampler_seed": 7,
+            "decoder": "BP-OSD",
+            "decoder_seed": 13
+          }
+        }
+      }
+    }
+  }
+}

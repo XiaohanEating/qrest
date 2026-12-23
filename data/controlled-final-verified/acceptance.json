@@ -1,0 +1,96 @@
+{
+  "controlled_checks": "passed",
+  "historical_files": 43,
+  "original_sources": 36,
+  "campaigns": 16,
+  "paired_calls": 320,
+  "factorial_calls": 128,
+  "auditor": {
+    "tp": 12,
+    "tn": 52
+  },
+  "pdf": "b5fc78cc35337805e90cc7f2badaeacd1f17e4776f13a16bbe4e729683e7ac73",
+  "pages": 7,
+  "regression": {
+    "tcad": {
+      "command": [
+        "E:\\ISCAS OOPSLA ESOP\\.harness\\envs\\qldpc-submission-audit\\Scripts\\python.exe",
+        "-m",
+        "pytest",
+        "experiments/tcad",
+        "-q"
+      ],
+      "exit_code": 0,
+      "passed": 68,
+      "failed": 0,
+      "failed_tests": [],
+      "new_regressions": [],
+      "duration_seconds": 17.47,
+      "log": "final-tcad-regression.log"
+    },
+    "project": {
+      "command": [
+        "E:\\ISCAS OOPSLA ESOP\\.harness\\envs\\qldpc-submission-audit\\Scripts\\python.exe",
+        "-m",
+        "pytest",
+        "experiments",
+        "-q"
+      ],
+      "exit_code": 0,
+      "passed": 288,
+      "failed": 0,
+      "failed_tests": [],
+      "new_regressions": [],
+      "duration_seconds": 171.04,
+      "log": "final-project-regression.log"
+    },
+    "new_regressions": 0,
+    "known_project_failures": []
+  },
+  "official_dynamic_dem": 180,
+  "updated_test_sha256": "dbfd59915e5cd43052914918b467cda0d24e8d6bb1843fc34584b3927a6ec98d",
+  "summary_sha256": "a486716d96ba5bad50efed8c84183b6b97d130dfb5c4a0e58d15238d46585f5f",
+  "files": {
+    "experiments/tcad/controlled/analyze.py": "4e29af53c1565b52b88234d052ff376d696ff6c5f2cc9641156c4b406c0210cb",
+    "experiments/tcad/controlled/dynamic_dem.py": "98cbbb475a7d7b88b9bb6c9b03629a5742fe2a16b31043a3360a45957413abe4",
+    "experiments/tcad/controlled/factorial.py": "8405af9c84bfc989191f68699177e39bf7342977b0c6e80a57f439c06dbedea0",
+    "experiments/tcad/controlled/study.py": "1245b0891d1706c88d5bc8298ede2d85e3e9d8662b62393b4480d298548335ca",
+    "experiments/tcad/controlled/test_observed.py": "676ae7f000ee0ae1137b4e38fb6e6589d12f0a965a68c1fc0da848ef6fe321b0",
+    "experiments/tcad/controlled/verify.py": "ecd5031ee10b3eb1a336d90b0fa78bb20a4d0e04731986c8c205b4be2e2ef0c5",
+    "paper/tcad/generate_results.py": "10f0e9c792d86b0e6e53310b3273b6d78d9ad24284a2d19e0a834ec9187709d5",
+    "paper/tcad/generate_supplement.py": "382f9c9ae629081558a26fa0c151a24a32ea5839760ec7f2d6c1f35d613497a1",
+    "paper/tcad/plot_results.py": "393f0dd16d64ffa5a1fda07da0f4a983adf053452a54e7cc692f5f8b66d4ae48",
+    "paper/tcad/revise_method.py": "5022f9f85048b54323963a62df650881c10d04c4ee6cb85105f09d91f95b1cd5",
+    "paper/tcad/verify_manuscript.py": "88f1356b41f6995073b6bc5ab585bc641b69f571c00674932520297961037953",
+    "paper/tcad/references.bib": "0bac311265f60ba7fc11a807ca5c42e553a406e911c91508758ac152eac58c75",
+    "paper/tcad/figures/outputs/figure1-sufficiency.pdf": "f6be7bb12be9c8588e26d7c306b00f62f25821210532cdc5ae0da702602da0a6",
+    "paper/tcad/figures/outputs/figure2-architecture.pdf": "30923f64355eff4f97bc2c8ddc366948f35bce6ecd4e6779139c0460c8297cdd",
+    "paper/tcad/figures/outputs/figure3-dependency-recovery.pdf": "430332c36675116c0946d56286d73f27088c31b46c19839f1ac7ae5d81e943a5",
+    "paper/tcad/figures/outputs/figure4-ablation.pdf": "e4e5618f609c6a2d0b298a5c852350e9023a76f215c13fba7cd4f12e28d53b0c",
+    "paper/tcad/figures/outputs/figure5-time-ratios.pdf": "fd0088e395ef5d750b86c6e90d9f66ca3cbd5d6e76c49fdea9a5764cba296a24",
+    "paper/tcad/figures/outputs/figure6-grouped-ratios.pdf": "4926a04d24b6daa366243ff9b2d4b493154a92808b12582ff8d2169fad99c94a",
+    "paper/tcad/figures/outputs/figure7-multivariable-terms.pdf": "ab537b65b4731fc2702302787013076e974f06e0f3fb02215e15424019bce242",
+    "paper/tcad/figures/outputs/figure7-qlp.pdf": "1ff6dae1f07d7e8d38a65877c02d1d9f0ee9afdb78b68e9b1c599887b84af7e7",
+    "paper/tcad/figures/outputs/figure8-original.pdf": "f542e54a172f148f1e53d48bfca64d63722a98e01da86b9a1b6acd6d69973627",
+    "paper/tcad/figures/outputs/figure8-pareto.pdf": "bd0776108573a8375de62a6acb73b1e2adb13b12c6215d846ea785cb16b0d5d9",
+    "research/tcad-incremental-2026-12-20/results/controlled-final-verified/checksums.json": "3e708c81656c53a9e6ae20160a19292ab49a8aadb4299c788dee45a0d96b9e5f",
+    "paper/tcad/verification.json": "c34e0f4216fb1045293ef789e90b998a2a4b5545753f6a6bf26c947e7684006b",
+    ".github/workflows/ci.yml": "3da4bff574d04f84f538590899fd5674ba98417a1476466c729166310dffdcb9",
+    "research/tcad-incremental-2026-12-20/controlled/final-report.md": "c62933768853779906ad07425dc51cd4438455463b97a9dfbda153926f2b90c8",
+    "research/tcad-incremental-2026-12-20/REPRODUCIBILITY.md": "f25da350a1f5642f3b1bf413e5397fe9064d4a5993f1fca22c17974ba38b2cba",
+    "research/tcad-incremental-2026-12-20/results/controlled-final-verified/dynamic.json": "09c460a95e08790436c1cbd899c71e343d30015a97e1c5faaceafa6ce06b30da",
+    "research/tcad-incremental-2026-12-20/results/controlled-final-verified/summary.json": "a486716d96ba5bad50efed8c84183b6b97d130dfb5c4a0e58d15238d46585f5f",
+    "research/tcad-incremental-2026-12-20/results/final-regression.json": "c890e1007ff0bb8d7f110d77e5f680c52e1d1095618ca0c38dbff23e4de35f42",
+    "research/tcad-incremental-2026-12-20/results/final-project-regression.log": "ede48230b341226731df8c3cf29f0691170a221724ec2bd93fa48fd285bf4c85",
+    "research/tcad-incremental-2026-12-20/results/final-tcad-regression.log": "d4445eb3122066a98f487d13aa26b582acab2e97da4d4c683fe3fb1955391568",
+    "experiments/test_silent_error.py": "dbfd59915e5cd43052914918b467cda0d24e8d6bb1843fc34584b3927a6ec98d"
+  },
+  "report_revision": {
+    "prior_record": "../../controlled/previous-report/acceptance.json",
+    "historical_original_matches": 42,
+    "updated_test": "experiments/test_silent_error.py",
+    "links_checked": 24,
+    "recomputed_node_comparisons": 308,
+    "experiment_rerun": false
+  }
+}

@@ -1,0 +1,3811 @@
+{
+  "previous": [
+    {
+      "static_isolation": {
+        "groups": {
+          "Stim-development-revisit": {
+            "requests": 40,
+            "equal": 40,
+            "workflow": 129,
+            "anchor": 0,
+            "interventions": 0,
+            "failed": 0,
+            "total": 129,
+            "written": 2686770,
+            "setup": 0.0038414000009652227,
+            "seconds": 4.046204699989175
+          },
+          "Stim-development-random": {
+            "requests": 31,
+            "equal": 31,
+            "workflow": 129,
+            "anchor": 0,
+            "interventions": 0,
+            "failed": 0,
+            "total": 129,
+            "written": 2686770,
+            "setup": 0.0036851000040769577,
+            "seconds": 3.6702996998501476
+          },
+          "Stim-holdout-revisit": {
+            "requests": 38,
+            "equal": 38,
+            "workflow": 129,
+            "anchor": 0,
+            "interventions": 0,
+            "failed": 0,
+            "total": 129,
+            "written": 8626142,
+            "setup": 0.0035470000002533197,
+            "seconds": 4.706470999983139
+          },
+          "Stim-holdout-random": {
+            "requests": 31,
+            "equal": 31,
+            "workflow": 129,
+            "anchor": 0,
+            "interventions": 0,
+            "failed": 0,
+            "total": 129,
+            "written": 8626142,
+            "setup": 0.0037853999820072204,
+            "seconds": 2.8114567000593524
+          },
+          "Quits-development-revisit": {
+            "requests": 60,
+            "equal": 60,
+            "workflow": 155,
+            "anchor": 0,
+            "interventions": 0,
+            "failed": 0,
+            "total": 155,
+            "written": 8599529,
+            "setup": 0.006112400005804375,
+            "seconds": 9.66199550012243
+          },
+          "Quits-development-random": {
+            "requests": 48,
+            "equal": 48,
+            "workflow": 155,
+            "anchor": 0,
+            "interventions": 0,
+            "failed": 0,
+            "total": 155,
+            "written": 8599488,
+            "setup": 0.0056186999718192965,
+            "seconds": 9.144644100015284
+          },
+          "Quits-holdout-revisit": {
+            "requests": 40,
+            "equal": 40,
+            "workflow": 91,
+            "anchor": 0,
+            "interventions": 0,
+            "failed": 0,
+            "total": 91,
+            "written": 10513066,
+            "setup": 0.005816499993670732,
+            "seconds": 10.895663200091803
+          },
+          "Quits-holdout-random": {
+            "requests": 32,
+            "equal": 32,
+            "workflow": 91,
+            "anchor": 0,
+            "interventions": 0,
+            "failed": 0,
+            "total": 91,
+            "written": 10513005,
+            "setup": 0.005914800014579669,
+            "seconds": 9.724835699918913
+          }
+        },
+        "requests": 320,
+        "equal": 320,
+        "workflow": 1008,
+        "anchor": 0,
+        "interventions": 0,
+        "failed": 0,
+        "total": 1008,
+        "written": 60850912,
+        "setup": 0.03832129997317679,
+        "seconds": 54.661570600030245
+      },
+      "finite_isolation": {
+        "groups": {
+          "Stim-development-revisit": {
+            "requests": 40,
+            "equal": 40,
+            "workflow": 129,
+            "anchor": 5,
+            "interventions": 30,
+            "failed": 0,
+            "total": 164,
+            "written": 2684784,
+            "setup": 0.04324029997223988,
+            "seconds": 3.859127499948954
+          },
+          "Stim-development-random": {
+            "requests": 31,
+            "equal": 31,
+            "workflow": 129,
+            "anchor": 5,
+            "interventions": 30,
+            "failed": 0,
+            "total": 164,
+            "written": 2684784,
+            "setup": 0.0456560000020545,
+            "seconds": 3.7477508999872953
+          },
+          "Stim-holdout-revisit": {
+            "requests": 38,
+            "equal": 38,
+            "workflow": 129,
+            "anchor": 5,
+            "interventions": 30,
+            "failed": 0,
+            "total": 164,
+            "written": 8624156,
+            "setup": 0.04412489998503588,
+            "seconds": 4.644057400117163
+          },
+          "Stim-holdout-random": {
+            "requests": 31,
+            "equal": 31,
+            "workflow": 129,
+            "anchor": 5,
+            "interventions": 30,
+            "failed": 0,
+            "total": 164,
+            "written": 8624156,
+            "setup": 0.044573500024853274,
+            "seconds": 4.579124399955617
+          },
+          "Quits-development-revisit": {
+            "requests": 60,
+            "equal": 60,
+            "workflow": 155,
+            "anchor": 6,
+            "interventions": 54,
+            "failed": 0,
+            "total": 215,
+            "written": 8597533,
+            "setup": 0.3751203000138048,
+            "seconds": 9.979622899962123
+          },
+          "Quits-development-random": {
+            "requests": 48,
+            "equal": 48,
+            "workflow": 155,
+            "anchor": 6,
+            "interventions": 54,
+            "failed": 0,
+            "total": 215,
+            "written": 8597492,
+            "setup": 0.3513489000033587,
+            "seconds": 9.28043909999542
+          },
+          "Quits-holdout-revisit": {
+            "requests": 40,
+            "equal": 40,
+            "workflow": 91,
+            "anchor": 6,
+            "interventions": 54,
+            "failed": 0,
+            "total": 151,
+            "written": 10512180,
+            "setup": 0.3604363999911584,
+            "seconds": 10.767403299978469
+          },
+          "Quits-holdout-random": {
+            "requests": 32,
+            "equal": 32,
+            "workflow": 91,
+            "anchor": 6,
+            "interventions": 54,
+            "failed": 0,
+            "total": 151,
+            "written": 10512119,
+            "setup": 0.3499166000110563,
+            "seconds": 9.534404500067467
+          }
+        },
+        "requests": 320,
+        "equal": 320,
+        "workflow": 1008,
+        "anchor": 44,
+        "interventions": 336,
+        "failed": 0,
+        "total": 1388,
+        "written": 60837204,
+        "setup": 1.6144169000035618,
+        "seconds": 56.39193000001251
+      },
+      "joint_isolation": {
+        "groups": {
+          "Stim-development-revisit": {
+            "requests": 40,
+            "equal": 40,
+            "workflow": 129,
+            "anchor": 5,
+            "interventions": 30,
+            "failed": 0,
+            "total": 164,
+            "written": 2686770,
+            "setup": 0.04832440000609495,
+            "seconds": 3.932955499883974
+          },
+          "Stim-development-random": {
+            "requests": 31,
+            "equal": 31,
+            "workflow": 129,
+            "anchor": 5,
+            "interventions": 30,
+            "failed": 0,
+            "total": 164,
+            "written": 2686770,
+            "setup": 0.04896010001539253,
+            "seconds": 3.69774999996298
+          },
+          "Stim-holdout-revisit": {
+            "requests": 38,
+            "equal": 38,
+            "workflow": 129,
+            "anchor": 5,
+            "interventions": 30,
+            "failed": 0,
+            "total": 164,
+            "written": 8626142,
+            "setup": 0.04823050001868978,
+            "seconds": 4.605124699999578
+          },
+          "Stim-holdout-random": {
+            "requests": 31,
+            "equal": 31,
+            "workflow": 129,
+            "anchor": 5,
+            "interventions": 30,
+            "failed": 0,
+            "total": 164,
+            "written": 8626142,
+            "setup": 0.04703529999824241,
+            "seconds": 4.451584599970374
+          },
+          "Quits-development-revisit": {
+            "requests": 60,
+            "equal": 60,
+            "workflow": 155,
+            "anchor": 6,
+            "interventions": 54,
+            "failed": 0,
+            "total": 215,
+            "written": 8599529,
+            "setup": 0.3604883999796584,
+            "seconds": 9.859197600075277
+          },
+          "Quits-development-random": {
+            "requests": 48,
+            "equal": 48,
+            "workflow": 155,
+            "anchor": 6,
+            "interventions": 54,
+            "failed": 0,
+            "total": 215,
+            "written": 8599488,
+            "setup": 0.34861950000049546,
+            "seconds": 9.028429600148229
+          },
+          "Quits-holdout-revisit": {
+            "requests": 40,
+            "equal": 40,
+            "workflow": 91,
+            "anchor": 6,
+            "interventions": 54,
+            "failed": 0,
+            "total": 151,
+            "written": 10513066,
+            "setup": 0.3661755000066478,
+            "seconds": 10.440498000069056
+          },
+          "Quits-holdout-random": {
+            "requests": 32,
+            "equal": 32,
+            "workflow": 91,
+            "anchor": 6,
+            "interventions": 54,
+            "failed": 0,
+            "total": 151,
+            "written": 10513005,
+            "setup": 0.35845179998432286,
+            "seconds": 9.977734599960968
+          }
+        },
+        "requests": 320,
+        "equal": 320,
+        "workflow": 1008,
+        "anchor": 44,
+        "interventions": 336,
+        "failed": 0,
+        "total": 1388,
+        "written": 60850912,
+        "setup": 1.6262855000095442,
+        "seconds": 55.993274600070436
+      }
+    },
+    {
+      "static_isolation": {
+        "groups": {
+          "Stim-development-revisit": {
+            "requests": 40,
+            "equal": 40,
+            "workflow": 129,
+            "anchor": 0,
+            "interventions": 0,
+            "failed": 0,
+            "total": 129,
+            "written": 2686770,
+            "setup": 0.0037890000094193965,
+            "seconds": 3.7289970998535864
+          },
+          "Stim-development-random": {
+            "requests": 31,
+            "equal": 31,
+            "workflow": 129,
+            "anchor": 0,
+            "interventions": 0,
+            "failed": 0,
+            "total": 129,
+            "written": 2686770,
+            "setup": 0.0037592999869957566,
+            "seconds": 3.7179914999578614
+          },
+          "Stim-holdout-revisit": {
+            "requests": 38,
+            "equal": 38,
+            "workflow": 129,
+            "anchor": 0,
+            "interventions": 0,
+            "failed": 0,
+            "total": 129,
+            "written": 8626142,
+            "setup": 0.0035958000225946307,
+            "seconds": 4.606987000006484
+          },
+          "Stim-holdout-random": {
+            "requests": 31,
+            "equal": 31,
+            "workflow": 129,
+            "anchor": 0,
+            "interventions": 0,
+            "failed": 0,
+            "total": 129,
+            "written": 8626142,
+            "setup": 0.004027899994980544,
+            "seconds": 4.488439200096764
+          },
+          "Quits-development-revisit": {
+            "requests": 60,
+            "equal": 60,
+            "workflow": 155,
+            "anchor": 0,
+            "interventions": 0,
+            "failed": 0,
+            "total": 155,
+            "written": 8599529,
+            "setup": 0.005387699988204986,
+            "seconds": 10.272744299989427
+          },
+          "Quits-development-random": {
+            "requests": 48,
+            "equal": 48,
+            "workflow": 155,
+            "anchor": 0,
+            "interventions": 0,
+            "failed": 0,
+            "total": 155,
+            "written": 8599488,
+            "setup": 0.00530999997863546,
+            "seconds": 9.858391600108007
+          },
+          "Quits-holdout-revisit": {
+            "requests": 40,
+            "equal": 40,
+            "workflow": 91,
+            "anchor": 0,
+            "interventions": 0,
+            "failed": 0,
+            "total": 91,
+            "written": 10513066,
+            "setup": 0.005965099990135059,
+            "seconds": 10.704045600054087
+          },
+          "Quits-holdout-random": {
+            "requests": 32,
+            "equal": 32,
+            "workflow": 91,
+            "anchor": 0,
+            "interventions": 0,
+            "failed": 0,
+            "total": 91,
+            "written": 10513005,
+            "setup": 0.005349899991415441,
+            "seconds": 10.462232600024436
+          }
+        },
+        "requests": 320,
+        "equal": 320,
+        "workflow": 1008,
+        "anchor": 0,
+        "interventions": 0,
+        "failed": 0,
+        "total": 1008,
+        "written": 60850912,
+        "setup": 0.037184699962381274,
+        "seconds": 57.83982890009065
+      },
+      "finite_isolation": {
+        "groups": {
+          "Stim-development-revisit": {
+            "requests": 40,
+            "equal": 40,
+            "workflow": 129,
+            "anchor": 5,
+            "interventions": 30,
+            "failed": 0,
+            "total": 164,
+            "written": 2684784,
+            "setup": 0.04530200001318008,
+            "seconds": 4.02331360016251
+          },
+          "Stim-development-random": {
+            "requests": 31,
+            "equal": 31,
+            "workflow": 129,
+            "anchor": 5,
+            "interventions": 30,
+            "failed": 0,
+            "total": 164,
+            "written": 2684784,
+            "setup": 0.04514750000089407,
+            "seconds": 3.9120095000835136
+          },
+          "Stim-holdout-revisit": {
+            "requests": 38,
+            "equal": 38,
+            "workflow": 129,
+            "anchor": 5,
+            "interventions": 30,
+            "failed": 0,
+            "total": 164,
+            "written": 8624156,
+            "setup": 0.04386560001876205,
+            "seconds": 4.65028060003533
+          },
+          "Stim-holdout-random": {
+            "requests": 31,
+            "equal": 31,
+            "workflow": 129,
+            "anchor": 5,
+            "interventions": 30,
+            "failed": 0,
+            "total": 164,
+            "written": 8624156,
+            "setup": 0.044231000007130206,
+            "seconds": 4.414606099919183
+          },
+          "Quits-development-revisit": {
+            "requests": 60,
+            "equal": 60,
+            "workflow": 155,
+            "anchor": 6,
+            "interventions": 54,
+            "failed": 0,
+            "total": 215,
+            "written": 8597533,
+            "setup": 0.35210920000099577,
+            "seconds": 10.56266840005992
+          },
+          "Quits-development-random": {
+            "requests": 48,
+            "equal": 48,
+            "workflow": 155,
+            "anchor": 6,
+            "interventions": 54,
+            "failed": 0,
+            "total": 215,
+            "written": 8597492,
+            "setup": 0.34636480000335723,
+            "seconds": 10.320204299961915
+          },
+          "Quits-holdout-revisit": {
+            "requests": 40,
+            "equal": 40,
+            "workflow": 91,
+            "anchor": 6,
+            "interventions": 54,
+            "failed": 0,
+            "total": 151,
+            "written": 10512180,
+            "setup": 0.3607202999992296,
+            "seconds": 11.41726909999852
+          },
+          "Quits-holdout-random": {
+            "requests": 32,
+            "equal": 32,
+            "workflow": 91,
+            "anchor": 6,
+            "interventions": 54,
+            "failed": 0,
+            "total": 151,
+            "written": 10512119,
+            "setup": 0.3592642000003252,
+            "seconds": 10.77254870001343
+          }
+        },
+        "requests": 320,
+        "equal": 320,
+        "workflow": 1008,
+        "anchor": 44,
+        "interventions": 336,
+        "failed": 0,
+        "total": 1388,
+        "written": 60837204,
+        "setup": 1.5970046000438742,
+        "seconds": 60.07290030023432
+      },
+      "joint_isolation": {
+        "groups": {
+          "Stim-development-revisit": {
+            "requests": 40,
+            "equal": 40,
+            "workflow": 129,
+            "anchor": 5,
+            "interventions": 30,
+            "failed": 0,
+            "total": 164,
+            "written": 2686770,
+            "setup": 0.048235800000838935,
+            "seconds": 4.00596180013963
+          },
+          "Stim-development-random": {
+            "requests": 31,
+            "equal": 31,
+            "workflow": 129,
+            "anchor": 5,
+            "interventions": 30,
+            "failed": 0,
+            "total": 164,
+            "written": 2686770,
+            "setup": 0.04776970000239089,
+            "seconds": 3.8237860000808723
+          },
+          "Stim-holdout-revisit": {
+            "requests": 38,
+            "equal": 38,
+            "workflow": 129,
+            "anchor": 5,
+            "interventions": 30,
+            "failed": 0,
+            "total": 164,
+            "written": 8626142,
+            "setup": 0.0478307000012137,
+            "seconds": 4.728926200070418
+          },
+          "Stim-holdout-random": {
+            "requests": 31,
+            "equal": 31,
+            "workflow": 129,
+            "anchor": 5,
+            "interventions": 30,
+            "failed": 0,
+            "total": 164,
+            "written": 8626142,
+            "setup": 0.04794749998836778,
+            "seconds": 4.576818199973786
+          },
+          "Quits-development-revisit": {
+            "requests": 60,
+            "equal": 60,
+            "workflow": 155,
+            "anchor": 6,
+            "interventions": 54,
+            "failed": 0,
+            "total": 215,
+            "written": 8599529,
+            "setup": 0.36063239999930374,
+            "seconds": 9.870483900012914
+          },
+          "Quits-development-random": {
+            "requests": 48,
+            "equal": 48,
+            "workflow": 155,
+            "anchor": 6,
+            "interventions": 54,
+            "failed": 0,
+            "total": 215,
+            "written": 8599488,
+            "setup": 0.3538453000073787,
+            "seconds": 9.935110400052508
+          },
+          "Quits-holdout-revisit": {
+            "requests": 40,
+            "equal": 40,
+            "workflow": 91,
+            "anchor": 6,
+            "interventions": 54,
+            "failed": 0,
+            "total": 151,
+            "written": 10513066,
+            "setup": 0.3558883999940008,
+            "seconds": 10.53247660008492
+          },
+          "Quits-holdout-random": {
+            "requests": 32,
+            "equal": 32,
+            "workflow": 91,
+            "anchor": 6,
+            "interventions": 54,
+            "failed": 0,
+            "total": 151,
+            "written": 10513005,
+            "setup": 0.35140419998788275,
+            "seconds": 10.645258499978809
+          }
+        },
+        "requests": 320,
+        "equal": 320,
+        "workflow": 1008,
+        "anchor": 44,
+        "interventions": 336,
+        "failed": 0,
+        "total": 1388,
+        "written": 60850912,
+        "setup": 1.6135539999813773,
+        "seconds": 58.11882160039386
+      }
+    },
+    {
+      "static_isolation": {
+        "groups": {
+          "Stim-development-revisit": {
+            "requests": 40,
+            "equal": 40,
+            "workflow": 129,
+            "anchor": 0,
+            "interventions": 0,
+            "failed": 0,
+            "total": 129,
+            "written": 2686770,
+            "setup": 0.0037487999943550676,
+            "seconds": 3.9576972999202553
+          },
+          "Stim-development-random": {
+            "requests": 31,
+            "equal": 31,
+            "workflow": 129,
+            "anchor": 0,
+            "interventions": 0,
+            "failed": 0,
+            "total": 129,
+            "written": 2686770,
+            "setup": 0.0036644999927375466,
+            "seconds": 3.842361300048651
+          },
+          "Stim-holdout-revisit": {
+            "requests": 38,
+            "equal": 38,
+            "workflow": 129,
+            "anchor": 0,
+            "interventions": 0,
+            "failed": 0,
+            "total": 129,
+            "written": 8626142,
+            "setup": 0.0035749000089708716,
+            "seconds": 4.623925100138877
+          },
+          "Stim-holdout-random": {
+            "requests": 31,
+            "equal": 31,
+            "workflow": 129,
+            "anchor": 0,
+            "interventions": 0,
+            "failed": 0,
+            "total": 129,
+            "written": 8626142,
+            "setup": 0.003629100014222786,
+            "seconds": 4.5178099999029655
+          },
+          "Quits-development-revisit": {
+            "requests": 60,
+            "equal": 60,
+            "workflow": 155,
+            "anchor": 0,
+            "interventions": 0,
+            "failed": 0,
+            "total": 155,
+            "written": 8599529,
+            "setup": 0.005394599982537329,
+            "seconds": 10.315317200060235
+          },
+          "Quits-development-random": {
+            "requests": 48,
+            "equal": 48,
+            "workflow": 155,
+            "anchor": 0,
+            "interventions": 0,
+            "failed": 0,
+            "total": 155,
+            "written": 8599488,
+            "setup": 0.005356600013328716,
+            "seconds": 9.479899700265378
+          },
+          "Quits-holdout-revisit": {
+            "requests": 40,
+            "equal": 40,
+            "workflow": 91,
+            "anchor": 0,
+            "interventions": 0,
+            "failed": 0,
+            "total": 91,
+            "written": 10513066,
+            "setup": 0.005715600011171773,
+            "seconds": 11.219113599741831
+          },
+          "Quits-holdout-random": {
+            "requests": 32,
+            "equal": 32,
+            "workflow": 91,
+            "anchor": 0,
+            "interventions": 0,
+            "failed": 0,
+            "total": 91,
+            "written": 10513005,
+            "setup": 0.005794700002297759,
+            "seconds": 10.87376439984655
+          }
+        },
+        "requests": 320,
+        "equal": 320,
+        "workflow": 1008,
+        "anchor": 0,
+        "interventions": 0,
+        "failed": 0,
+        "total": 1008,
+        "written": 60850912,
+        "setup": 0.03687880001962185,
+        "seconds": 58.82988859992474
+      },
+      "finite_isolation": {
+        "groups": {
+          "Stim-development-revisit": {
+            "requests": 40,
+            "equal": 40,
+            "workflow": 129,
+            "anchor": 5,
+            "interventions": 30,
+            "failed": 0,
+            "total": 164,
+            "written": 2684784,
+            "setup": 0.04516639999928884,
+            "seconds": 3.9704417998727877
+          },
+          "Stim-development-random": {
+            "requests": 31,
+            "equal": 31,
+            "workflow": 129,
+            "anchor": 5,
+            "interventions": 30,
+            "failed": 0,
+            "total": 164,
+            "written": 2684784,
+            "setup": 0.04479799998807721,
+            "seconds": 3.77292679992388
+          },
+          "Stim-holdout-revisit": {
+            "requests": 38,
+            "equal": 38,
+            "workflow": 129,
+            "anchor": 5,
+            "interventions": 30,
+            "failed": 0,
+            "total": 164,
+            "written": 8624156,
+            "setup": 0.04458570000133477,
+            "seconds": 4.727523200010182
+          },
+          "Stim-holdout-random": {
+            "requests": 31,
+            "equal": 31,
+            "workflow": 129,
+            "anchor": 5,
+            "interventions": 30,
+            "failed": 0,
+            "total": 164,
+            "written": 8624156,
+            "setup": 0.04415440000593662,
+            "seconds": 4.431778000056511
+          },
+          "Quits-development-revisit": {
+            "requests": 60,
+            "equal": 60,
+            "workflow": 155,
+            "anchor": 6,
+            "interventions": 54,
+            "failed": 0,
+            "total": 215,
+            "written": 8597533,
+            "setup": 0.3587050999922212,
+            "seconds": 10.59085029992275
+          },
+          "Quits-development-random": {
+            "requests": 48,
+            "equal": 48,
+            "workflow": 155,
+            "anchor": 6,
+            "interventions": 54,
+            "failed": 0,
+            "total": 215,
+            "written": 8597492,
+            "setup": 0.36068869999144226,
+            "seconds": 9.838782500155503
+          },
+          "Quits-holdout-revisit": {
+            "requests": 40,
+            "equal": 40,
+            "workflow": 91,
+            "anchor": 6,
+            "interventions": 54,
+            "failed": 0,
+            "total": 151,
+            "written": 10512180,
+            "setup": 0.3562611000088509,
+            "seconds": 11.488417899992783
+          },
+          "Quits-holdout-random": {
+            "requests": 32,
+            "equal": 32,
+            "workflow": 91,
+            "anchor": 6,
+            "interventions": 54,
+            "failed": 0,
+            "total": 151,
+            "written": 10512119,
+            "setup": 0.34898519999114797,
+            "seconds": 10.839584199973615
+          }
+        },
+        "requests": 320,
+        "equal": 320,
+        "workflow": 1008,
+        "anchor": 44,
+        "interventions": 336,
+        "failed": 0,
+        "total": 1388,
+        "written": 60837204,
+        "setup": 1.6033445999782998,
+        "seconds": 59.66030469990801
+      },
+      "joint_isolation": {
+        "groups": {
+          "Stim-development-revisit": {
+            "requests": 40,
+            "equal": 40,
+            "workflow": 129,
+            "anchor": 5,
+            "interventions": 30,
+            "failed": 0,
+            "total": 164,
+            "written": 2686770,
+            "setup": 0.04784839999047108,
+            "seconds": 3.870730800059391
+          },
+          "Stim-development-random": {
+            "requests": 31,
+            "equal": 31,
+            "workflow": 129,
+            "anchor": 5,
+            "interventions": 30,
+            "failed": 0,
+            "total": 164,
+            "written": 2686770,
+            "setup": 0.048129300004802644,
+            "seconds": 3.916280499979621
+          },
+          "Stim-holdout-revisit": {
+            "requests": 38,
+            "equal": 38,
+            "workflow": 129,
+            "anchor": 5,
+            "interventions": 30,
+            "failed": 0,
+            "total": 164,
+            "written": 8626142,
+            "setup": 0.0494096000038553,
+            "seconds": 4.8082838999980595
+          },
+          "Stim-holdout-random": {
+            "requests": 31,
+            "equal": 31,
+            "workflow": 129,
+            "anchor": 5,
+            "interventions": 30,
+            "failed": 0,
+            "total": 164,
+            "written": 8626142,
+            "setup": 0.05125270001008175,
+            "seconds": 4.328628200019011
+          },
+          "Quits-development-revisit": {
+            "requests": 60,
+            "equal": 60,
+            "workflow": 155,
+            "anchor": 6,
+            "interventions": 54,
+            "failed": 0,
+            "total": 215,
+            "written": 8599529,
+            "setup": 0.355861600022763,
+            "seconds": 10.622359600063646
+          },
+          "Quits-development-random": {
+            "requests": 48,
+            "equal": 48,
+            "workflow": 155,
+            "anchor": 6,
+            "interventions": 54,
+            "failed": 0,
+            "total": 215,
+            "written": 8599488,
+            "setup": 0.3552730999945197,
+            "seconds": 9.055909499933477
+          },
+          "Quits-holdout-revisit": {
+            "requests": 40,
+            "equal": 40,
+            "workflow": 91,
+            "anchor": 6,
+            "interventions": 54,
+            "failed": 0,
+            "total": 151,
+            "written": 10513066,
+            "setup": 0.35667589999502525,
+            "seconds": 11.32405429991195
+          },
+          "Quits-holdout-random": {
+            "requests": 32,
+            "equal": 32,
+            "workflow": 91,
+            "anchor": 6,
+            "interventions": 54,
+            "failed": 0,
+            "total": 151,
+            "written": 10513005,
+            "setup": 0.35899399998015724,
+            "seconds": 10.471393799962243
+          }
+        },
+        "requests": 320,
+        "equal": 320,
+        "workflow": 1008,
+        "anchor": 44,
+        "interventions": 336,
+        "failed": 0,
+        "total": 1388,
+        "written": 60850912,
+        "setup": 1.623444600001676,
+        "seconds": 58.3976405999274
+      }
+    }
+  ],
+  "timing": {
+    "batches": [
+      {
+        "conservative": {
+          "groups": {
+            "Stim-development-revisit": {
+              "requests": 40,
+              "equal": 40,
+              "workflow": 200,
+              "anchor": 0,
+              "interventions": 0,
+              "failed": 0,
+              "total": 200,
+              "written": 5179943,
+              "setup": 0.000754999986384064,
+              "seconds": 8.204175100079738
+            },
+            "Stim-development-random": {
+              "requests": 31,
+              "equal": 31,
+              "workflow": 155,
+              "anchor": 0,
+              "interventions": 0,
+              "failed": 0,
+              "total": 155,
+              "written": 4105788,
+              "setup": 0.0008665000204928219,
+              "seconds": 11.853116899961606
+            },
+            "Stim-holdout-revisit": {
+              "requests": 38,
+              "equal": 38,
+              "workflow": 190,
+              "anchor": 0,
+              "interventions": 0,
+              "failed": 0,
+              "total": 190,
+              "written": 16135895,
+              "setup": 0.0007283000159077346,
+              "seconds": 48.03314740024507
+            },
+            "Stim-holdout-random": {
+              "requests": 31,
+              "equal": 31,
+              "workflow": 155,
+              "anchor": 0,
+              "interventions": 0,
+              "failed": 0,
+              "total": 155,
+              "written": 13317799,
+              "setup": 0.0007230999763123691,
+              "seconds": 45.681554900016636
+            },
+            "Quits-development-revisit": {
+              "requests": 60,
+              "equal": 60,
+              "workflow": 302,
+              "anchor": 0,
+              "interventions": 0,
+              "failed": 0,
+              "total": 302,
+              "written": 22216822,
+              "setup": 0.0007170999888330698,
+              "seconds": 57.88975220004795
+            },
+            "Quits-development-random": {
+              "requests": 48,
+              "equal": 48,
+              "workflow": 242,
+              "anchor": 0,
+              "interventions": 0,
+              "failed": 0,
+              "total": 242,
+              "written": 17799671,
+              "setup": 0.0008412000024691224,
+              "seconds": 66.22726739972131
+            },
+            "Quits-holdout-revisit": {
+              "requests": 40,
+              "equal": 40,
+              "workflow": 201,
+              "anchor": 0,
+              "interventions": 0,
+              "failed": 0,
+              "total": 201,
+              "written": 41628416,
+              "setup": 0.0006918000290170312,
+              "seconds": 39.706301000202075
+            },
+            "Quits-holdout-random": {
+              "requests": 32,
+              "equal": 32,
+              "workflow": 161,
+              "anchor": 0,
+              "interventions": 0,
+              "failed": 0,
+              "total": 161,
+              "written": 33363363,
+              "setup": 0.000667200016323477,
+              "seconds": 52.40559109998867
+            }
+          },
+          "requests": 320,
+          "equal": 320,
+          "workflow": 1606,
+          "anchor": 0,
+          "interventions": 0,
+          "failed": 0,
+          "total": 1606,
+          "written": 153747697,
+          "setup": 0.00599020003573969,
+          "seconds": 330.00090600026306
+        },
+        "static_isolation": {
+          "groups": {
+            "Stim-development-revisit": {
+              "requests": 40,
+              "equal": 40,
+              "workflow": 129,
+              "anchor": 0,
+              "interventions": 0,
+              "failed": 0,
+              "total": 129,
+              "written": 2686770,
+              "setup": 0.004476099973544478,
+              "seconds": 5.389825500024017
+            },
+            "Stim-development-random": {
+              "requests": 31,
+              "equal": 31,
+              "workflow": 129,
+              "anchor": 0,
+              "interventions": 0,
+              "failed": 0,
+              "total": 129,
+              "written": 2686770,
+              "setup": 0.007617500028572977,
+              "seconds": 28.066792500088923
+            },
+            "Stim-holdout-revisit": {
+              "requests": 38,
+              "equal": 38,
+              "workflow": 129,
+              "anchor": 0,
+              "interventions": 0,
+              "failed": 0,
+              "total": 129,
+              "written": 8626142,
+              "setup": 0.007970300037413836,
+              "seconds": 56.6706886003376
+            },
+            "Stim-holdout-random": {
+              "requests": 31,
+              "equal": 31,
+              "workflow": 129,
+              "anchor": 0,
+              "interventions": 0,
+              "failed": 0,
+              "total": 129,
+              "written": 8626142,
+              "setup": 0.007933499990031123,
+              "seconds": 51.53768999961903
+            },
+            "Quits-development-revisit": {
+              "requests": 60,
+              "equal": 60,
+              "workflow": 155,
+              "anchor": 0,
+              "interventions": 0,
+              "failed": 0,
+              "total": 155,
+              "written": 8599529,
+              "setup": 0.010283399955369532,
+              "seconds": 17.964228800090495
+            },
+            "Quits-development-random": {
+              "requests": 48,
+              "equal": 48,
+              "workflow": 155,
+              "anchor": 0,
+              "interventions": 0,
+              "failed": 0,
+              "total": 155,
+              "written": 8599488,
+              "setup": 0.010545399971306324,
+              "seconds": 16.40958459972171
+            },
+            "Quits-holdout-revisit": {
+              "requests": 40,
+              "equal": 40,
+              "workflow": 91,
+              "anchor": 0,
+              "interventions": 0,
+              "failed": 0,
+              "total": 91,
+              "written": 10513066,
+              "setup": 0.01019050000468269,
+              "seconds": 18.899827399873175
+            },
+            "Quits-holdout-random": {
+              "requests": 32,
+              "equal": 32,
+              "workflow": 91,
+              "anchor": 0,
+              "interventions": 0,
+              "failed": 0,
+              "total": 91,
+              "written": 10513005,
+              "setup": 0.010718200006522238,
+              "seconds": 23.905714600114152
+            }
+          },
+          "requests": 320,
+          "equal": 320,
+          "workflow": 1008,
+          "anchor": 0,
+          "interventions": 0,
+          "failed": 0,
+          "total": 1008,
+          "written": 60850912,
+          "setup": 0.0697348999674432,
+          "seconds": 218.8443519998691
+        },
+        "finite_isolation": {
+          "groups": {
+            "Stim-development-revisit": {
+              "requests": 40,
+              "equal": 40,
+              "workflow": 129,
+              "anchor": 5,
+              "interventions": 30,
+              "failed": 0,
+              "total": 164,
+              "written": 2684784,
+              "setup": 0.09229189995676279,
+              "seconds": 9.12325809977483
+            },
+            "Stim-development-random": {
+              "requests": 31,
+              "equal": 31,
+              "workflow": 129,
+              "anchor": 5,
+              "interventions": 30,
+              "failed": 0,
+              "total": 164,
+              "written": 2684784,
+              "setup": 0.10802369995508343,
+              "seconds": 15.652544999902602
+            },
+            "Stim-holdout-revisit": {
+              "requests": 38,
+              "equal": 38,
+              "workflow": 129,
+              "anchor": 5,
+              "interventions": 30,
+              "failed": 0,
+              "total": 164,
+              "written": 8624156,
+              "setup": 0.0986778000369668,
+              "seconds": 42.79604379989905
+            },
+            "Stim-holdout-random": {
+              "requests": 31,
+              "equal": 31,
+              "workflow": 129,
+              "anchor": 5,
+              "interventions": 30,
+              "failed": 0,
+              "total": 164,
+              "written": 8624156,
+              "setup": 0.09414900001138449,
+              "seconds": 50.96483119990444
+            },
+            "Quits-development-revisit": {
+              "requests": 60,
+              "equal": 60,
+              "workflow": 155,
+              "anchor": 6,
+              "interventions": 54,
+              "failed": 0,
+              "total": 215,
+              "written": 8597533,
+              "setup": 0.7252703999984078,
+              "seconds": 17.5701653000433
+            },
+            "Quits-development-random": {
+              "requests": 48,
+              "equal": 48,
+              "workflow": 155,
+              "anchor": 6,
+              "interventions": 54,
+              "failed": 0,
+              "total": 215,
+              "written": 8597492,
+              "setup": 0.726028100005351,
+              "seconds": 16.804127499926835
+            },
+            "Quits-holdout-revisit": {
+              "requests": 40,
+              "equal": 40,
+              "workflow": 91,
+              "anchor": 6,
+              "interventions": 54,
+              "failed": 0,
+              "total": 151,
+              "written": 10512180,
+              "setup": 0.7666907000239007,
+              "seconds": 44.310949100065045
+            },
+            "Quits-holdout-random": {
+              "requests": 32,
+              "equal": 32,
+              "workflow": 91,
+              "anchor": 6,
+              "interventions": 54,
+              "failed": 0,
+              "total": 151,
+              "written": 10512119,
+              "setup": 0.7089616000303067,
+              "seconds": 29.442592099891044
+            }
+          },
+          "requests": 320,
+          "equal": 320,
+          "workflow": 1008,
+          "anchor": 44,
+          "interventions": 336,
+          "failed": 0,
+          "total": 1388,
+          "written": 60837204,
+          "setup": 3.3200932000181638,
+          "seconds": 226.66451209940715
+        },
+        "joint_isolation": {
+          "groups": {
+            "Stim-development-revisit": {
+              "requests": 40,
+              "equal": 40,
+              "workflow": 129,
+              "anchor": 5,
+              "interventions": 30,
+              "failed": 0,
+              "total": 164,
+              "written": 2686770,
+              "setup": 0.10106179997092113,
+              "seconds": 15.904661200125702
+            },
+            "Stim-development-random": {
+              "requests": 31,
+              "equal": 31,
+              "workflow": 129,
+              "anchor": 5,
+              "interventions": 30,
+              "failed": 0,
+              "total": 164,
+              "written": 2686770,
+              "setup": 0.09998980001546443,
+              "seconds": 6.587968899926636
+            },
+            "Stim-holdout-revisit": {
+              "requests": 38,
+              "equal": 38,
+              "workflow": 129,
+              "anchor": 5,
+              "interventions": 30,
+              "failed": 0,
+              "total": 164,
+              "written": 8626142,
+              "setup": 0.10152350005228072,
+              "seconds": 42.33525169995846
+            },
+            "Stim-holdout-random": {
+              "requests": 31,
+              "equal": 31,
+              "workflow": 129,
+              "anchor": 5,
+              "interventions": 30,
+              "failed": 0,
+              "total": 164,
+              "written": 8626142,
+              "setup": 0.10089770000195131,
+              "seconds": 37.813463500118814
+            },
+            "Quits-development-revisit": {
+              "requests": 60,
+              "equal": 60,
+              "workflow": 155,
+              "anchor": 6,
+              "interventions": 54,
+              "failed": 0,
+              "total": 215,
+              "written": 8599529,
+              "setup": 0.7387866000062786,
+              "seconds": 18.287726799491793
+            },
+            "Quits-development-random": {
+              "requests": 48,
+              "equal": 48,
+              "workflow": 155,
+              "anchor": 6,
+              "interventions": 54,
+              "failed": 0,
+              "total": 215,
+              "written": 8599488,
+              "setup": 0.7763498999993317,
+              "seconds": 16.90643540007295
+            },
+            "Quits-holdout-revisit": {
+              "requests": 40,
+              "equal": 40,
+              "workflow": 91,
+              "anchor": 6,
+              "interventions": 54,
+              "failed": 0,
+              "total": 151,
+              "written": 10513066,
+              "setup": 0.7404339999775402,
+              "seconds": 26.25205269997241
+            },
+            "Quits-holdout-random": {
+              "requests": 32,
+              "equal": 32,
+              "workflow": 91,
+              "anchor": 6,
+              "interventions": 54,
+              "failed": 0,
+              "total": 151,
+              "written": 10513005,
+              "setup": 0.7079933999921195,
+              "seconds": 26.79360839992296
+            }
+          },
+          "requests": 320,
+          "equal": 320,
+          "workflow": 1008,
+          "anchor": 44,
+          "interventions": 336,
+          "failed": 0,
+          "total": 1388,
+          "written": 60850912,
+          "setup": 3.3670367000158876,
+          "seconds": 190.88116859958973
+        }
+      },
+      {
+        "conservative": {
+          "groups": {
+            "Stim-development-revisit": {
+              "requests": 40,
+              "equal": 40,
+              "workflow": 200,
+              "anchor": 0,
+              "interventions": 0,
+              "failed": 0,
+              "total": 200,
+              "written": 5179943,
+              "setup": 0.0006632999866269529,
+              "seconds": 8.926040999940597
+            },
+            "Stim-development-random": {
+              "requests": 31,
+              "equal": 31,
+              "workflow": 155,
+              "anchor": 0,
+              "interventions": 0,
+              "failed": 0,
+              "total": 155,
+              "written": 4105788,
+              "setup": 0.0006606000242754817,
+              "seconds": 6.508061400032602
+            },
+            "Stim-holdout-revisit": {
+              "requests": 38,
+              "equal": 38,
+              "workflow": 190,
+              "anchor": 0,
+              "interventions": 0,
+              "failed": 0,
+              "total": 190,
+              "written": 16135895,
+              "setup": 0.0006644999957643449,
+              "seconds": 11.608945499989204
+            },
+            "Stim-holdout-random": {
+              "requests": 31,
+              "equal": 31,
+              "workflow": 155,
+              "anchor": 0,
+              "interventions": 0,
+              "failed": 0,
+              "total": 155,
+              "written": 13317799,
+              "setup": 0.0006572999991476536,
+              "seconds": 9.30660670006182
+            },
+            "Quits-development-revisit": {
+              "requests": 60,
+              "equal": 60,
+              "workflow": 302,
+              "anchor": 0,
+              "interventions": 0,
+              "failed": 0,
+              "total": 302,
+              "written": 22216822,
+              "setup": 0.0006794999935664237,
+              "seconds": 84.97801040014019
+            },
+            "Quits-development-random": {
+              "requests": 48,
+              "equal": 48,
+              "workflow": 242,
+              "anchor": 0,
+              "interventions": 0,
+              "failed": 0,
+              "total": 242,
+              "written": 17799671,
+              "setup": 0.0006722999969497323,
+              "seconds": 60.63488859991776
+            },
+            "Quits-holdout-revisit": {
+              "requests": 40,
+              "equal": 40,
+              "workflow": 201,
+              "anchor": 0,
+              "interventions": 0,
+              "failed": 0,
+              "total": 201,
+              "written": 41628416,
+              "setup": 0.0021042999578639865,
+              "seconds": 71.68483550002566
+            },
+            "Quits-holdout-random": {
+              "requests": 32,
+              "equal": 32,
+              "workflow": 161,
+              "anchor": 0,
+              "interventions": 0,
+              "failed": 0,
+              "total": 161,
+              "written": 33363363,
+              "setup": 0.0006880000000819564,
+              "seconds": 30.65992609987734
+            }
+          },
+          "requests": 320,
+          "equal": 320,
+          "workflow": 1606,
+          "anchor": 0,
+          "interventions": 0,
+          "failed": 0,
+          "total": 1606,
+          "written": 153747697,
+          "setup": 0.006789799954276532,
+          "seconds": 284.30731519998517
+        },
+        "static_isolation": {
+          "groups": {
+            "Stim-development-revisit": {
+              "requests": 40,
+              "equal": 40,
+              "workflow": 129,
+              "anchor": 0,
+              "interventions": 0,
+              "failed": 0,
+              "total": 129,
+              "written": 2686770,
+              "setup": 0.007667800004128367,
+              "seconds": 26.533059399866033
+            },
+            "Stim-development-random": {
+              "requests": 31,
+              "equal": 31,
+              "workflow": 129,
+              "anchor": 0,
+              "interventions": 0,
+              "failed": 0,
+              "total": 129,
+              "written": 2686770,
+              "setup": 0.007260099984705448,
+              "seconds": 5.121275300043635
+            },
+            "Stim-holdout-revisit": {
+              "requests": 38,
+              "equal": 38,
+              "workflow": 129,
+              "anchor": 0,
+              "interventions": 0,
+              "failed": 0,
+              "total": 129,
+              "written": 8626142,
+              "setup": 0.007377800007816404,
+              "seconds": 7.714432199893054
+            },
+            "Stim-holdout-random": {
+              "requests": 31,
+              "equal": 31,
+              "workflow": 129,
+              "anchor": 0,
+              "interventions": 0,
+              "failed": 0,
+              "total": 129,
+              "written": 8626142,
+              "setup": 0.006807200028561056,
+              "seconds": 7.265285400033463
+            },
+            "Quits-development-revisit": {
+              "requests": 60,
+              "equal": 60,
+              "workflow": 155,
+              "anchor": 0,
+              "interventions": 0,
+              "failed": 0,
+              "total": 155,
+              "written": 8599529,
+              "setup": 0.010369999974500388,
+              "seconds": 16.602658000017982
+            },
+            "Quits-development-random": {
+              "requests": 48,
+              "equal": 48,
+              "workflow": 155,
+              "anchor": 0,
+              "interventions": 0,
+              "failed": 0,
+              "total": 155,
+              "written": 8599488,
+              "setup": 0.009873799979686737,
+              "seconds": 40.23363880015677
+            },
+            "Quits-holdout-revisit": {
+              "requests": 40,
+              "equal": 40,
+              "workflow": 91,
+              "anchor": 0,
+              "interventions": 0,
+              "failed": 0,
+              "total": 91,
+              "written": 10513066,
+              "setup": 0.010203100042417645,
+              "seconds": 29.74387319997186
+            },
+            "Quits-holdout-random": {
+              "requests": 32,
+              "equal": 32,
+              "workflow": 91,
+              "anchor": 0,
+              "interventions": 0,
+              "failed": 0,
+              "total": 91,
+              "written": 10513005,
+              "setup": 0.010118099977262318,
+              "seconds": 16.468290200049523
+            }
+          },
+          "requests": 320,
+          "equal": 320,
+          "workflow": 1008,
+          "anchor": 0,
+          "interventions": 0,
+          "failed": 0,
+          "total": 1008,
+          "written": 60850912,
+          "setup": 0.06967789999907836,
+          "seconds": 149.68251250003232
+        },
+        "finite_isolation": {
+          "groups": {
+            "Stim-development-revisit": {
+              "requests": 40,
+              "equal": 40,
+              "workflow": 129,
+              "anchor": 5,
+              "interventions": 30,
+              "failed": 0,
+              "total": 164,
+              "written": 2684784,
+              "setup": 0.0936509000021033,
+              "seconds": 22.74608499999158
+            },
+            "Stim-development-random": {
+              "requests": 31,
+              "equal": 31,
+              "workflow": 129,
+              "anchor": 5,
+              "interventions": 30,
+              "failed": 0,
+              "total": 164,
+              "written": 2684784,
+              "setup": 0.09481649997178465,
+              "seconds": 5.183874799869955
+            },
+            "Stim-holdout-revisit": {
+              "requests": 38,
+              "equal": 38,
+              "workflow": 129,
+              "anchor": 5,
+              "interventions": 30,
+              "failed": 0,
+              "total": 164,
+              "written": 8624156,
+              "setup": 0.09588889998849481,
+              "seconds": 7.754683200037107
+            },
+            "Stim-holdout-random": {
+              "requests": 31,
+              "equal": 31,
+              "workflow": 129,
+              "anchor": 5,
+              "interventions": 30,
+              "failed": 0,
+              "total": 164,
+              "written": 8624156,
+              "setup": 0.09220849996199831,
+              "seconds": 7.339965000050142
+            },
+            "Quits-development-revisit": {
+              "requests": 60,
+              "equal": 60,
+              "workflow": 155,
+              "anchor": 6,
+              "interventions": 54,
+              "failed": 0,
+              "total": 215,
+              "written": 8597533,
+              "setup": 0.6947795000160113,
+              "seconds": 24.219032299879473
+            },
+            "Quits-development-random": {
+              "requests": 48,
+              "equal": 48,
+              "workflow": 155,
+              "anchor": 6,
+              "interventions": 54,
+              "failed": 0,
+              "total": 215,
+              "written": 8597492,
+              "setup": 0.7029290999635123,
+              "seconds": 42.42768399941269
+            },
+            "Quits-holdout-revisit": {
+              "requests": 40,
+              "equal": 40,
+              "workflow": 91,
+              "anchor": 6,
+              "interventions": 54,
+              "failed": 0,
+              "total": 151,
+              "written": 10512180,
+              "setup": 0.6914845000137575,
+              "seconds": 23.022478400205728
+            },
+            "Quits-holdout-random": {
+              "requests": 32,
+              "equal": 32,
+              "workflow": 91,
+              "anchor": 6,
+              "interventions": 54,
+              "failed": 0,
+              "total": 151,
+              "written": 10512119,
+              "setup": 0.685339700023178,
+              "seconds": 16.935803999949712
+            }
+          },
+          "requests": 320,
+          "equal": 320,
+          "workflow": 1008,
+          "anchor": 44,
+          "interventions": 336,
+          "failed": 0,
+          "total": 1388,
+          "written": 60837204,
+          "setup": 3.15109759994084,
+          "seconds": 149.6296066993964
+        },
+        "joint_isolation": {
+          "groups": {
+            "Stim-development-revisit": {
+              "requests": 40,
+              "equal": 40,
+              "workflow": 129,
+              "anchor": 5,
+              "interventions": 30,
+              "failed": 0,
+              "total": 164,
+              "written": 2686770,
+              "setup": 0.10023529996396974,
+              "seconds": 5.642536800063681
+            },
+            "Stim-development-random": {
+              "requests": 31,
+              "equal": 31,
+              "workflow": 129,
+              "anchor": 5,
+              "interventions": 30,
+              "failed": 0,
+              "total": 164,
+              "written": 2686770,
+              "setup": 0.10132210003212094,
+              "seconds": 5.290290699980687
+            },
+            "Stim-holdout-revisit": {
+              "requests": 38,
+              "equal": 38,
+              "workflow": 129,
+              "anchor": 5,
+              "interventions": 30,
+              "failed": 0,
+              "total": 164,
+              "written": 8626142,
+              "setup": 0.10071420000167564,
+              "seconds": 7.814523800101597
+            },
+            "Stim-holdout-random": {
+              "requests": 31,
+              "equal": 31,
+              "workflow": 129,
+              "anchor": 5,
+              "interventions": 30,
+              "failed": 0,
+              "total": 164,
+              "written": 8626142,
+              "setup": 0.09921209997264668,
+              "seconds": 7.188612999743782
+            },
+            "Quits-development-revisit": {
+              "requests": 60,
+              "equal": 60,
+              "workflow": 155,
+              "anchor": 6,
+              "interventions": 54,
+              "failed": 0,
+              "total": 215,
+              "written": 8599529,
+              "setup": 0.7069274999666959,
+              "seconds": 44.77868680015672
+            },
+            "Quits-development-random": {
+              "requests": 48,
+              "equal": 48,
+              "workflow": 155,
+              "anchor": 6,
+              "interventions": 54,
+              "failed": 0,
+              "total": 215,
+              "written": 8599488,
+              "setup": 0.7128453999757767,
+              "seconds": 38.65727470006095
+            },
+            "Quits-holdout-revisit": {
+              "requests": 40,
+              "equal": 40,
+              "workflow": 91,
+              "anchor": 6,
+              "interventions": 54,
+              "failed": 0,
+              "total": 151,
+              "written": 10513066,
+              "setup": 0.7026964999968186,
+              "seconds": 35.37904609995894
+            },
+            "Quits-holdout-random": {
+              "requests": 32,
+              "equal": 32,
+              "workflow": 91,
+              "anchor": 6,
+              "interventions": 54,
+              "failed": 0,
+              "total": 151,
+              "written": 10513005,
+              "setup": 0.7009647999657318,
+              "seconds": 20.62329030019464
+            }
+          },
+          "requests": 320,
+          "equal": 320,
+          "workflow": 1008,
+          "anchor": 44,
+          "interventions": 336,
+          "failed": 0,
+          "total": 1388,
+          "written": 60850912,
+          "setup": 3.224917899875436,
+          "seconds": 165.374262200261
+        }
+      },
+      {
+        "conservative": {
+          "groups": {
+            "Stim-development-revisit": {
+              "requests": 40,
+              "equal": 40,
+              "workflow": 200,
+              "anchor": 0,
+              "interventions": 0,
+              "failed": 0,
+              "total": 200,
+              "written": 5179943,
+              "setup": 0.0006389000336639583,
+              "seconds": 43.967987500014715
+            },
+            "Stim-development-random": {
+              "requests": 31,
+              "equal": 31,
+              "workflow": 155,
+              "anchor": 0,
+              "interventions": 0,
+              "failed": 0,
+              "total": 155,
+              "written": 4105788,
+              "setup": 0.0006536999717354774,
+              "seconds": 30.28751210012706
+            },
+            "Stim-holdout-revisit": {
+              "requests": 38,
+              "equal": 38,
+              "workflow": 190,
+              "anchor": 0,
+              "interventions": 0,
+              "failed": 0,
+              "total": 190,
+              "written": 16135895,
+              "setup": 0.0007883000071160495,
+              "seconds": 11.777648700051941
+            },
+            "Stim-holdout-random": {
+              "requests": 31,
+              "equal": 31,
+              "workflow": 155,
+              "anchor": 0,
+              "interventions": 0,
+              "failed": 0,
+              "total": 155,
+              "written": 13317799,
+              "setup": 0.0006350000039674342,
+              "seconds": 12.777950400079135
+            },
+            "Quits-development-revisit": {
+              "requests": 60,
+              "equal": 60,
+              "workflow": 302,
+              "anchor": 0,
+              "interventions": 0,
+              "failed": 0,
+              "total": 302,
+              "written": 22216822,
+              "setup": 0.0006952999974600971,
+              "seconds": 44.79354450007668
+            },
+            "Quits-development-random": {
+              "requests": 48,
+              "equal": 48,
+              "workflow": 242,
+              "anchor": 0,
+              "interventions": 0,
+              "failed": 0,
+              "total": 242,
+              "written": 17799671,
+              "setup": 0.0004605000140145421,
+              "seconds": 42.291003199934494
+            },
+            "Quits-holdout-revisit": {
+              "requests": 40,
+              "equal": 40,
+              "workflow": 201,
+              "anchor": 0,
+              "interventions": 0,
+              "failed": 0,
+              "total": 201,
+              "written": 41628416,
+              "setup": 0.0005470000323839486,
+              "seconds": 34.122890399827156
+            },
+            "Quits-holdout-random": {
+              "requests": 32,
+              "equal": 32,
+              "workflow": 161,
+              "anchor": 0,
+              "interventions": 0,
+              "failed": 0,
+              "total": 161,
+              "written": 33363363,
+              "setup": 0.00046850001672282815,
+              "seconds": 32.942224299767986
+            }
+          },
+          "requests": 320,
+          "equal": 320,
+          "workflow": 1606,
+          "anchor": 0,
+          "interventions": 0,
+          "failed": 0,
+          "total": 1606,
+          "written": 153747697,
+          "setup": 0.004887200077064335,
+          "seconds": 252.96076109987916
+        },
+        "static_isolation": {
+          "groups": {
+            "Stim-development-revisit": {
+              "requests": 40,
+              "equal": 40,
+              "workflow": 129,
+              "anchor": 0,
+              "interventions": 0,
+              "failed": 0,
+              "total": 129,
+              "written": 2686770,
+              "setup": 0.007328099978622049,
+              "seconds": 29.49784409988206
+            },
+            "Stim-development-random": {
+              "requests": 31,
+              "equal": 31,
+              "workflow": 129,
+              "anchor": 0,
+              "interventions": 0,
+              "failed": 0,
+              "total": 129,
+              "written": 2686770,
+              "setup": 0.006992999988142401,
+              "seconds": 5.303382000012789
+            },
+            "Stim-holdout-revisit": {
+              "requests": 38,
+              "equal": 38,
+              "workflow": 129,
+              "anchor": 0,
+              "interventions": 0,
+              "failed": 0,
+              "total": 129,
+              "written": 8626142,
+              "setup": 0.00681379996240139,
+              "seconds": 7.682115299918223
+            },
+            "Stim-holdout-random": {
+              "requests": 31,
+              "equal": 31,
+              "workflow": 129,
+              "anchor": 0,
+              "interventions": 0,
+              "failed": 0,
+              "total": 129,
+              "written": 8626142,
+              "setup": 0.006766800011973828,
+              "seconds": 7.096552100148983
+            },
+            "Quits-development-revisit": {
+              "requests": 60,
+              "equal": 60,
+              "workflow": 155,
+              "anchor": 0,
+              "interventions": 0,
+              "failed": 0,
+              "total": 155,
+              "written": 8599529,
+              "setup": 0.00550720002502203,
+              "seconds": 38.5080131002469
+            },
+            "Quits-development-random": {
+              "requests": 48,
+              "equal": 48,
+              "workflow": 155,
+              "anchor": 0,
+              "interventions": 0,
+              "failed": 0,
+              "total": 155,
+              "written": 8599488,
+              "setup": 0.005621999967843294,
+              "seconds": 8.623474300315138
+            },
+            "Quits-holdout-revisit": {
+              "requests": 40,
+              "equal": 40,
+              "workflow": 91,
+              "anchor": 0,
+              "interventions": 0,
+              "failed": 0,
+              "total": 91,
+              "written": 10513066,
+              "setup": 0.005614500027149916,
+              "seconds": 24.73365559981903
+            },
+            "Quits-holdout-random": {
+              "requests": 32,
+              "equal": 32,
+              "workflow": 91,
+              "anchor": 0,
+              "interventions": 0,
+              "failed": 0,
+              "total": 91,
+              "written": 10513005,
+              "setup": 0.005364200042095035,
+              "seconds": 21.838595600042026
+            }
+          },
+          "requests": 320,
+          "equal": 320,
+          "workflow": 1008,
+          "anchor": 0,
+          "interventions": 0,
+          "failed": 0,
+          "total": 1008,
+          "written": 60850912,
+          "setup": 0.05000960000324994,
+          "seconds": 143.28363210038515
+        },
+        "finite_isolation": {
+          "groups": {
+            "Stim-development-revisit": {
+              "requests": 40,
+              "equal": 40,
+              "workflow": 129,
+              "anchor": 5,
+              "interventions": 30,
+              "failed": 0,
+              "total": 164,
+              "written": 2684784,
+              "setup": 0.09463169996161014,
+              "seconds": 27.390251100063324
+            },
+            "Stim-development-random": {
+              "requests": 31,
+              "equal": 31,
+              "workflow": 129,
+              "anchor": 5,
+              "interventions": 30,
+              "failed": 0,
+              "total": 164,
+              "written": 2684784,
+              "setup": 0.0933663000469096,
+              "seconds": 5.303861399937887
+            },
+            "Stim-holdout-revisit": {
+              "requests": 38,
+              "equal": 38,
+              "workflow": 129,
+              "anchor": 5,
+              "interventions": 30,
+              "failed": 0,
+              "total": 164,
+              "written": 8624156,
+              "setup": 0.0949663000064902,
+              "seconds": 7.900508099817671
+            },
+            "Stim-holdout-random": {
+              "requests": 31,
+              "equal": 31,
+              "workflow": 129,
+              "anchor": 5,
+              "interventions": 30,
+              "failed": 0,
+              "total": 164,
+              "written": 8624156,
+              "setup": 0.09207219997188076,
+              "seconds": 7.326559300068766
+            },
+            "Quits-development-revisit": {
+              "requests": 60,
+              "equal": 60,
+              "workflow": 155,
+              "anchor": 6,
+              "interventions": 54,
+              "failed": 0,
+              "total": 215,
+              "written": 8597533,
+              "setup": 0.7213693999801762,
+              "seconds": 25.05100559996208
+            },
+            "Quits-development-random": {
+              "requests": 48,
+              "equal": 48,
+              "workflow": 155,
+              "anchor": 6,
+              "interventions": 54,
+              "failed": 0,
+              "total": 215,
+              "written": 8597492,
+              "setup": 0.35304889996768907,
+              "seconds": 9.311633299919777
+            },
+            "Quits-holdout-revisit": {
+              "requests": 40,
+              "equal": 40,
+              "workflow": 91,
+              "anchor": 6,
+              "interventions": 54,
+              "failed": 0,
+              "total": 151,
+              "written": 10512180,
+              "setup": 0.3675037000211887,
+              "seconds": 28.564925500191748
+            },
+            "Quits-holdout-random": {
+              "requests": 32,
+              "equal": 32,
+              "workflow": 91,
+              "anchor": 6,
+              "interventions": 54,
+              "failed": 0,
+              "total": 151,
+              "written": 10512119,
+              "setup": 0.362758900038898,
+              "seconds": 21.88308380008675
+            }
+          },
+          "requests": 320,
+          "equal": 320,
+          "workflow": 1008,
+          "anchor": 44,
+          "interventions": 336,
+          "failed": 0,
+          "total": 1388,
+          "written": 60837204,
+          "setup": 2.1797173999948427,
+          "seconds": 132.731828100048
+        },
+        "joint_isolation": {
+          "groups": {
+            "Stim-development-revisit": {
+              "requests": 40,
+              "equal": 40,
+              "workflow": 129,
+              "anchor": 5,
+              "interventions": 30,
+              "failed": 0,
+              "total": 164,
+              "written": 2686770,
+              "setup": 0.0948740000021644,
+              "seconds": 28.29881590011064
+            },
+            "Stim-development-random": {
+              "requests": 31,
+              "equal": 31,
+              "workflow": 129,
+              "anchor": 5,
+              "interventions": 30,
+              "failed": 0,
+              "total": 164,
+              "written": 2686770,
+              "setup": 0.09871659998316318,
+              "seconds": 24.48696619994007
+            },
+            "Stim-holdout-revisit": {
+              "requests": 38,
+              "equal": 38,
+              "workflow": 129,
+              "anchor": 5,
+              "interventions": 30,
+              "failed": 0,
+              "total": 164,
+              "written": 8626142,
+              "setup": 0.0981061999918893,
+              "seconds": 7.732649100013077
+            },
+            "Stim-holdout-random": {
+              "requests": 31,
+              "equal": 31,
+              "workflow": 129,
+              "anchor": 5,
+              "interventions": 30,
+              "failed": 0,
+              "total": 164,
+              "written": 8626142,
+              "setup": 0.09828069998184219,
+              "seconds": 7.094801800267305
+            },
+            "Quits-development-revisit": {
+              "requests": 60,
+              "equal": 60,
+              "workflow": 155,
+              "anchor": 6,
+              "interventions": 54,
+              "failed": 0,
+              "total": 215,
+              "written": 8599529,
+              "setup": 0.3560478999861516,
+              "seconds": 10.124152499833144
+            },
+            "Quits-development-random": {
+              "requests": 48,
+              "equal": 48,
+              "workflow": 155,
+              "anchor": 6,
+              "interventions": 54,
+              "failed": 0,
+              "total": 215,
+              "written": 8599488,
+              "setup": 0.3523706999840215,
+              "seconds": 34.74420200003078
+            },
+            "Quits-holdout-revisit": {
+              "requests": 40,
+              "equal": 40,
+              "workflow": 91,
+              "anchor": 6,
+              "interventions": 54,
+              "failed": 0,
+              "total": 151,
+              "written": 10513066,
+              "setup": 0.36483289999887347,
+              "seconds": 24.44883390015457
+            },
+            "Quits-holdout-random": {
+              "requests": 32,
+              "equal": 32,
+              "workflow": 91,
+              "anchor": 6,
+              "interventions": 54,
+              "failed": 0,
+              "total": 151,
+              "written": 10513005,
+              "setup": 0.3551725000143051,
+              "seconds": 14.70937420008704
+            }
+          },
+          "requests": 320,
+          "equal": 320,
+          "workflow": 1008,
+          "anchor": 44,
+          "interventions": 336,
+          "failed": 0,
+          "total": 1388,
+          "written": 60850912,
+          "setup": 1.8184014999424107,
+          "seconds": 151.63979560043663
+        }
+      }
+    ],
+    "paired": {
+      "static_isolation/conservative": {
+        "gm": 0.5978343188807284,
+        "minimum": 0.17510127548543483,
+        "maximum": 2.9725450958653017,
+        "faster": 20,
+        "n": 24,
+        "values": [
+          0.656961295227796,
+          2.3678828730846178,
+          1.1798245933817042,
+          1.1281947410157063,
+          0.3103179425956433,
+          0.24777686357916623,
+          0.4759906343272064,
+          0.45616725426305366,
+          2.9725450958653017,
+          0.7869125666236001,
+          0.6645248011458257,
+          0.7806589054617729,
+          0.19537593221870245,
+          0.6635394197823485,
+          0.4149255974781614,
+          0.5371275242609084,
+          0.6708936609816901,
+          0.17510127548543483,
+          0.6522622210564273,
+          0.5553748353965308,
+          0.8596777399515901,
+          0.2039080099270025,
+          0.7248405779817619,
+          0.6629362790233881
+        ]
+      },
+      "finite_isolation/conservative": {
+        "gm": 0.6121317572227238,
+        "minimum": 0.17511710378864814,
+        "maximum": 2.548283724009665,
+        "faster": 19,
+        "n": 24,
+        "values": [
+          1.1120262535213516,
+          1.3205425317245714,
+          0.890968968643531,
+          1.1156544761107918,
+          0.30351080514780204,
+          0.2537342722975997,
+          1.1159676923780821,
+          0.5618215820467563,
+          2.548283724009665,
+          0.796531329566741,
+          0.6679920411414041,
+          0.788683269488694,
+          0.2850035225093893,
+          0.6997239539658401,
+          0.3211624639941803,
+          0.5523758910827077,
+          0.6229589448471836,
+          0.17511710378864814,
+          0.6708052091741222,
+          0.5733751556919012,
+          0.5592548185133954,
+          0.2201800050922935,
+          0.8371191644520372,
+          0.6642867707096778
+        ]
+      },
+      "finite_isolation/static_isolation": {
+        "gm": 1.0239153857355718,
+        "minimum": 0.5576891267448182,
+        "maximum": 2.3445160721606584,
+        "faster": 8,
+        "n": 24,
+        "values": [
+          1.6926815348166981,
+          0.5576891267448182,
+          0.7551707038838436,
+          0.9888846628609309,
+          0.9780639901421646,
+          1.0240434422826166,
+          2.3445160721606584,
+          1.2316131348673616,
+          0.8572733606478274,
+          1.0122234201753977,
+          1.0052176231641017,
+          1.0102789630282571,
+          1.4587442745524988,
+          1.0545326066616518,
+          0.7740242249360958,
+          1.02838872731905,
+          0.9285509479037771,
+          1.0000903951337272,
+          1.0284287323703372,
+          1.0324111197485542,
+          0.6505400716143795,
+          1.0798006668355804,
+          1.1549010773967738,
+          1.0020371364926342
+        ]
+      },
+      "joint_isolation/conservative": {
+        "gm": 0.610536249164446,
+        "minimum": 0.22601811517317666,
+        "maximum": 1.9386057715870937,
+        "faster": 23,
+        "n": 24,
+        "values": [
+          1.9386057715870937,
+          0.5558005506507724,
+          0.8813757580196059,
+          0.8277621806630984,
+          0.31590611644519434,
+          0.2552790725613434,
+          0.6611558377054263,
+          0.5112738514636991,
+          0.6321432760729233,
+          0.8128827272518028,
+          0.6731467384448367,
+          0.7724204139513096,
+          0.5269444011374835,
+          0.6375417782183141,
+          0.4935359878163671,
+          0.6726464451679532,
+          0.6436231792528864,
+          0.8084839097707647,
+          0.6565528737479642,
+          0.5552378572563067,
+          0.22601811517317666,
+          0.8215506696725652,
+          0.7164936385423671,
+          0.4465203705200514
+        ]
+      },
+      "joint_isolation/static_isolation": {
+        "gm": 1.0212465726415612,
+        "minimum": 0.21266061764789063,
+        "maximum": 4.617235982601484,
+        "faster": 11,
+        "n": 24,
+        "values": [
+          2.950867555926408,
+          0.23472468041746358,
+          0.7470396556943595,
+          0.7337050515923071,
+          1.018007897973314,
+          1.030278085184415,
+          1.3890101821855034,
+          1.1208034918895509,
+          0.21266061764789063,
+          1.0330025999452934,
+          1.0129745906911893,
+          0.9894467462641828,
+          2.6970793953659844,
+          0.9608197481732705,
+          1.189456593702545,
+          1.2523030654471112,
+          0.9593520056682308,
+          4.617235982601484,
+          1.006578110080617,
+          0.9997533591162332,
+          0.26291027982869963,
+          4.029025980718825,
+          0.9884844479007565,
+          0.6735494566353312
+        ]
+      }
+    }
+  },
+  "faults": {
+    "all": {
+      "recovery": {
+        "n": 504,
+        "wrong_hits": 1127,
+        "initial": 305,
+        "alerts": 0,
+        "attempts": 0,
+        "success": 0,
+        "missed": 305,
+        "unnecessary": 0,
+        "extra": 0,
+        "extra_s": 0.0,
+        "final": 305,
+        "science": 216,
+        "wall": 23.39249680028297
+      },
+      "isolation": {
+        "n": 504,
+        "wrong_hits": 541,
+        "initial": 179,
+        "alerts": 0,
+        "attempts": 0,
+        "success": 0,
+        "missed": 179,
+        "unnecessary": 0,
+        "extra": 0,
+        "extra_s": 0.0,
+        "final": 179,
+        "science": 124,
+        "wall": 34.22292630013544
+      },
+      "audit": {
+        "n": 504,
+        "wrong_hits": 1127,
+        "initial": 305,
+        "alerts": 312,
+        "attempts": 0,
+        "success": 0,
+        "missed": 62,
+        "unnecessary": 0,
+        "extra": 0,
+        "extra_s": 0.0,
+        "final": 305,
+        "science": 216,
+        "wall": 24.218463499855716
+      },
+      "repair": {
+        "n": 504,
+        "wrong_hits": 1127,
+        "initial": 305,
+        "alerts": 312,
+        "attempts": 312,
+        "success": 243,
+        "missed": 62,
+        "unnecessary": 69,
+        "extra": 1064,
+        "extra_s": 22.48553370096488,
+        "final": 62,
+        "science": 36,
+        "wall": 46.38415249949321
+      },
+      "full": {
+        "n": 504,
+        "wrong_hits": 541,
+        "initial": 179,
+        "alerts": 186,
+        "attempts": 186,
+        "success": 117,
+        "missed": 62,
+        "unnecessary": 69,
+        "extra": 434,
+        "extra_s": 11.958653900714125,
+        "final": 62,
+        "science": 36,
+        "wall": 44.56881680007791
+      },
+      "prevented": 126
+    },
+    "original": {
+      "recovery": {
+        "n": 8,
+        "wrong_hits": 9,
+        "initial": 2,
+        "alerts": 0,
+        "attempts": 0,
+        "success": 0,
+        "missed": 2,
+        "unnecessary": 0,
+        "extra": 0,
+        "extra_s": 0.0,
+        "final": 2,
+        "science": 1,
+        "wall": 0.8198018000111915
+      },
+      "isolation": {
+        "n": 8,
+        "wrong_hits": 0,
+        "initial": 0,
+        "alerts": 0,
+        "attempts": 0,
+        "success": 0,
+        "missed": 0,
+        "unnecessary": 0,
+        "extra": 0,
+        "extra_s": 0.0,
+        "final": 0,
+        "science": 0,
+        "wall": 0.8447757000103593
+      },
+      "audit": {
+        "n": 8,
+        "wrong_hits": 9,
+        "initial": 2,
+        "alerts": 2,
+        "attempts": 0,
+        "success": 0,
+        "missed": 0,
+        "unnecessary": 0,
+        "extra": 0,
+        "extra_s": 0.0,
+        "final": 2,
+        "science": 1,
+        "wall": 0.8122669000877067
+      },
+      "repair": {
+        "n": 8,
+        "wrong_hits": 9,
+        "initial": 2,
+        "alerts": 2,
+        "attempts": 2,
+        "success": 2,
+        "missed": 0,
+        "unnecessary": 0,
+        "extra": 10,
+        "extra_s": 0.06633830000646412,
+        "final": 0,
+        "science": 0,
+        "wall": 0.8779863999225199
+      },
+      "full": {
+        "n": 8,
+        "wrong_hits": 0,
+        "initial": 0,
+        "alerts": 0,
+        "attempts": 0,
+        "success": 0,
+        "missed": 0,
+        "unnecessary": 0,
+        "extra": 0,
+        "extra_s": 0.0,
+        "final": 0,
+        "science": 0,
+        "wall": 0.8499866001075134
+      },
+      "prevented": 2
+    },
+    "explicit": {
+      "recovery": {
+        "n": 62,
+        "wrong_hits": 0,
+        "initial": 0,
+        "alerts": 0,
+        "attempts": 0,
+        "success": 0,
+        "missed": 0,
+        "unnecessary": 0,
+        "extra": 0,
+        "extra_s": 0.0,
+        "final": 0,
+        "science": 0,
+        "wall": 5.956383500189986,
+        "rate_effect": {
+          "mean": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "isolation": {
+        "n": 62,
+        "wrong_hits": 0,
+        "initial": 0,
+        "alerts": 0,
+        "attempts": 0,
+        "success": 0,
+        "missed": 0,
+        "unnecessary": 0,
+        "extra": 0,
+        "extra_s": 0.0,
+        "final": 0,
+        "science": 0,
+        "wall": 5.794485499733128,
+        "rate_effect": {
+          "mean": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "audit": {
+        "n": 62,
+        "wrong_hits": 0,
+        "initial": 0,
+        "alerts": 0,
+        "attempts": 0,
+        "success": 0,
+        "missed": 0,
+        "unnecessary": 0,
+        "extra": 0,
+        "extra_s": 0.0,
+        "final": 0,
+        "science": 0,
+        "wall": 7.49520120001398,
+        "rate_effect": {
+          "mean": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "repair": {
+        "n": 62,
+        "wrong_hits": 0,
+        "initial": 0,
+        "alerts": 0,
+        "attempts": 0,
+        "success": 0,
+        "missed": 0,
+        "unnecessary": 0,
+        "extra": 0,
+        "extra_s": 0.0,
+        "final": 0,
+        "science": 0,
+        "wall": 5.583098699804395,
+        "rate_effect": {
+          "mean": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "full": {
+        "n": 62,
+        "wrong_hits": 0,
+        "initial": 0,
+        "alerts": 0,
+        "attempts": 0,
+        "success": 0,
+        "missed": 0,
+        "unnecessary": 0,
+        "extra": 0,
+        "extra_s": 0.0,
+        "final": 0,
+        "science": 0,
+        "wall": 5.983883499749936,
+        "rate_effect": {
+          "mean": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "prevented": 0
+    },
+    "dynamic": {
+      "recovery": {
+        "n": 62,
+        "wrong_hits": 279,
+        "initial": 62,
+        "alerts": 0,
+        "attempts": 0,
+        "success": 0,
+        "missed": 62,
+        "unnecessary": 0,
+        "extra": 0,
+        "extra_s": 0.0,
+        "final": 62,
+        "science": 36,
+        "wall": 1.9061802999931388,
+        "rate_effect": {
+          "mean": -0.05184085181451613,
+          "interval": [
+            -0.07001835622479839,
+            -0.036212093623991935
+          ]
+        }
+      },
+      "isolation": {
+        "n": 62,
+        "wrong_hits": 0,
+        "initial": 0,
+        "alerts": 0,
+        "attempts": 0,
+        "success": 0,
+        "missed": 0,
+        "unnecessary": 0,
+        "extra": 0,
+        "extra_s": 0.0,
+        "final": 0,
+        "science": 0,
+        "wall": 5.776347600040026,
+        "rate_effect": {
+          "mean": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "audit": {
+        "n": 62,
+        "wrong_hits": 279,
+        "initial": 62,
+        "alerts": 62,
+        "attempts": 0,
+        "success": 0,
+        "missed": 0,
+        "unnecessary": 0,
+        "extra": 0,
+        "extra_s": 0.0,
+        "final": 62,
+        "science": 36,
+        "wall": 1.867644300160464,
+        "rate_effect": {
+          "mean": -0.05184085181451613,
+          "interval": [
+            -0.07001835622479839,
+            -0.036212093623991935
+          ]
+        }
+      },
+      "repair": {
+        "n": 62,
+        "wrong_hits": 279,
+        "initial": 62,
+        "alerts": 62,
+        "attempts": 62,
+        "success": 62,
+        "missed": 0,
+        "unnecessary": 0,
+        "extra": 310,
+        "extra_s": 5.969579300144687,
+        "final": 0,
+        "science": 0,
+        "wall": 7.6985959998564795,
+        "rate_effect": {
+          "mean": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "full": {
+        "n": 62,
+        "wrong_hits": 0,
+        "initial": 0,
+        "alerts": 0,
+        "attempts": 0,
+        "success": 0,
+        "missed": 0,
+        "unnecessary": 0,
+        "extra": 0,
+        "extra_s": 0.0,
+        "final": 0,
+        "science": 0,
+        "wall": 5.68057090009097,
+        "rate_effect": {
+          "mean": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "prevented": 62
+    },
+    "helper": {
+      "recovery": {
+        "n": 62,
+        "wrong_hits": 110,
+        "initial": 55,
+        "alerts": 0,
+        "attempts": 0,
+        "success": 0,
+        "missed": 55,
+        "unnecessary": 0,
+        "extra": 0,
+        "extra_s": 0.0,
+        "final": 55,
+        "science": 55,
+        "wall": 1.9611582998768426,
+        "rate_effect": {
+          "mean": 0.06392275705645162,
+          "interval": [
+            0.04852907951108871,
+            0.08195275957661288
+          ]
+        }
+      },
+      "isolation": {
+        "n": 62,
+        "wrong_hits": 110,
+        "initial": 55,
+        "alerts": 0,
+        "attempts": 0,
+        "success": 0,
+        "missed": 55,
+        "unnecessary": 0,
+        "extra": 0,
+        "extra_s": 0.0,
+        "final": 55,
+        "science": 55,
+        "wall": 1.7153427999000996,
+        "rate_effect": {
+          "mean": 0.06392275705645162,
+          "interval": [
+            0.04852907951108871,
+            0.08195275957661288
+          ]
+        }
+      },
+      "audit": {
+        "n": 62,
+        "wrong_hits": 110,
+        "initial": 55,
+        "alerts": 62,
+        "attempts": 0,
+        "success": 0,
+        "missed": 0,
+        "unnecessary": 0,
+        "extra": 0,
+        "extra_s": 0.0,
+        "final": 55,
+        "science": 55,
+        "wall": 1.7263783998787403,
+        "rate_effect": {
+          "mean": 0.06392275705645162,
+          "interval": [
+            0.04852907951108871,
+            0.08195275957661288
+          ]
+        }
+      },
+      "repair": {
+        "n": 62,
+        "wrong_hits": 110,
+        "initial": 55,
+        "alerts": 62,
+        "attempts": 62,
+        "success": 55,
+        "missed": 0,
+        "unnecessary": 7,
+        "extra": 124,
+        "extra_s": 3.1723690000362694,
+        "final": 0,
+        "science": 0,
+        "wall": 4.928087899868842,
+        "rate_effect": {
+          "mean": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "full": {
+        "n": 62,
+        "wrong_hits": 110,
+        "initial": 55,
+        "alerts": 62,
+        "attempts": 62,
+        "success": 55,
+        "missed": 0,
+        "unnecessary": 7,
+        "extra": 124,
+        "extra_s": 5.502275500271935,
+        "final": 0,
+        "science": 0,
+        "wall": 7.2338021998875774,
+        "rate_effect": {
+          "mean": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "prevented": 0
+    },
+    "seed": {
+      "recovery": {
+        "n": 62,
+        "wrong_hits": 152,
+        "initial": 62,
+        "alerts": 0,
+        "attempts": 0,
+        "success": 0,
+        "missed": 62,
+        "unnecessary": 0,
+        "extra": 0,
+        "extra_s": 0.0,
+        "final": 62,
+        "science": 33,
+        "wall": 1.7984638001653366,
+        "rate_effect": {
+          "mean": -0.0007967489919354838,
+          "interval": [
+            -0.004444663558467742,
+            0.00261767578124999
+          ]
+        }
+      },
+      "isolation": {
+        "n": 62,
+        "wrong_hits": 152,
+        "initial": 62,
+        "alerts": 0,
+        "attempts": 0,
+        "success": 0,
+        "missed": 62,
+        "unnecessary": 0,
+        "extra": 0,
+        "extra_s": 0.0,
+        "final": 62,
+        "science": 33,
+        "wall": 1.8082125997752883,
+        "rate_effect": {
+          "mean": -0.0007967489919354838,
+          "interval": [
+            -0.004444663558467742,
+            0.00261767578124999
+          ]
+        }
+      },
+      "audit": {
+        "n": 62,
+        "wrong_hits": 152,
+        "initial": 62,
+        "alerts": 62,
+        "attempts": 0,
+        "success": 0,
+        "missed": 0,
+        "unnecessary": 0,
+        "extra": 0,
+        "extra_s": 0.0,
+        "final": 62,
+        "science": 33,
+        "wall": 1.7993523998302408,
+        "rate_effect": {
+          "mean": -0.0007967489919354838,
+          "interval": [
+            -0.004444663558467742,
+            0.00261767578124999
+          ]
+        }
+      },
+      "repair": {
+        "n": 62,
+        "wrong_hits": 152,
+        "initial": 62,
+        "alerts": 62,
+        "attempts": 62,
+        "success": 62,
+        "missed": 0,
+        "unnecessary": 0,
+        "extra": 186,
+        "extra_s": 4.131575100298505,
+        "final": 0,
+        "science": 0,
+        "wall": 5.8585816999548115,
+        "rate_effect": {
+          "mean": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "full": {
+        "n": 62,
+        "wrong_hits": 152,
+        "initial": 62,
+        "alerts": 62,
+        "attempts": 62,
+        "success": 62,
+        "missed": 0,
+        "unnecessary": 0,
+        "extra": 186,
+        "extra_s": 3.235170300351456,
+        "final": 0,
+        "science": 0,
+        "wall": 5.07145380001748,
+        "rate_effect": {
+          "mean": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "prevented": 0
+    },
+    "alias": {
+      "recovery": {
+        "n": 62,
+        "wrong_hits": 0,
+        "initial": 0,
+        "alerts": 0,
+        "attempts": 0,
+        "success": 0,
+        "missed": 0,
+        "unnecessary": 0,
+        "extra": 0,
+        "extra_s": 0.0,
+        "final": 0,
+        "science": 0,
+        "wall": 1.7410219000885263,
+        "rate_effect": {
+          "mean": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "isolation": {
+        "n": 62,
+        "wrong_hits": 0,
+        "initial": 0,
+        "alerts": 0,
+        "attempts": 0,
+        "success": 0,
+        "missed": 0,
+        "unnecessary": 0,
+        "extra": 0,
+        "extra_s": 0.0,
+        "final": 0,
+        "science": 0,
+        "wall": 1.9878467005328275,
+        "rate_effect": {
+          "mean": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "audit": {
+        "n": 62,
+        "wrong_hits": 0,
+        "initial": 0,
+        "alerts": 62,
+        "attempts": 0,
+        "success": 0,
+        "missed": 0,
+        "unnecessary": 0,
+        "extra": 0,
+        "extra_s": 0.0,
+        "final": 0,
+        "science": 0,
+        "wall": 1.7677964998874813,
+        "rate_effect": {
+          "mean": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "repair": {
+        "n": 62,
+        "wrong_hits": 0,
+        "initial": 0,
+        "alerts": 62,
+        "attempts": 62,
+        "success": 0,
+        "missed": 0,
+        "unnecessary": 62,
+        "extra": 124,
+        "extra_s": 3.612577800406143,
+        "final": 0,
+        "science": 0,
+        "wall": 5.344794400385581,
+        "rate_effect": {
+          "mean": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "full": {
+        "n": 62,
+        "wrong_hits": 0,
+        "initial": 0,
+        "alerts": 62,
+        "attempts": 62,
+        "success": 0,
+        "missed": 0,
+        "unnecessary": 62,
+        "extra": 124,
+        "extra_s": 3.2212081000907347,
+        "final": 0,
+        "science": 0,
+        "wall": 5.072032999887597,
+        "rate_effect": {
+          "mean": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "prevented": 0
+    },
+    "global": {
+      "recovery": {
+        "n": 62,
+        "wrong_hits": 0,
+        "initial": 0,
+        "alerts": 0,
+        "attempts": 0,
+        "success": 0,
+        "missed": 0,
+        "unnecessary": 0,
+        "extra": 0,
+        "extra_s": 0.0,
+        "final": 0,
+        "science": 0,
+        "wall": 5.630812999734189,
+        "rate_effect": {
+          "mean": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "isolation": {
+        "n": 62,
+        "wrong_hits": 0,
+        "initial": 0,
+        "alerts": 0,
+        "attempts": 0,
+        "success": 0,
+        "missed": 0,
+        "unnecessary": 0,
+        "extra": 0,
+        "extra_s": 0.0,
+        "final": 0,
+        "science": 0,
+        "wall": 6.0375884000677615,
+        "rate_effect": {
+          "mean": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "audit": {
+        "n": 62,
+        "wrong_hits": 0,
+        "initial": 0,
+        "alerts": 0,
+        "attempts": 0,
+        "success": 0,
+        "missed": 0,
+        "unnecessary": 0,
+        "extra": 0,
+        "extra_s": 0.0,
+        "final": 0,
+        "science": 0,
+        "wall": 5.263204900198616,
+        "rate_effect": {
+          "mean": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "repair": {
+        "n": 62,
+        "wrong_hits": 0,
+        "initial": 0,
+        "alerts": 0,
+        "attempts": 0,
+        "success": 0,
+        "missed": 0,
+        "unnecessary": 0,
+        "extra": 0,
+        "extra_s": 0.0,
+        "final": 0,
+        "science": 0,
+        "wall": 6.97328819980612,
+        "rate_effect": {
+          "mean": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "full": {
+        "n": 62,
+        "wrong_hits": 0,
+        "initial": 0,
+        "alerts": 0,
+        "attempts": 0,
+        "success": 0,
+        "missed": 0,
+        "unnecessary": 0,
+        "extra": 0,
+        "extra_s": 0.0,
+        "final": 0,
+        "science": 0,
+        "wall": 7.11958500003675,
+        "rate_effect": {
+          "mean": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "prevented": 0
+    },
+    "hidden": {
+      "recovery": {
+        "n": 62,
+        "wrong_hits": 279,
+        "initial": 62,
+        "alerts": 0,
+        "attempts": 0,
+        "success": 0,
+        "missed": 62,
+        "unnecessary": 0,
+        "extra": 0,
+        "extra_s": 0.0,
+        "final": 62,
+        "science": 36,
+        "wall": 1.7693335998919792,
+        "rate_effect": {
+          "mean": -0.05184085181451613,
+          "interval": [
+            -0.07001835622479839,
+            -0.036212093623991935
+          ]
+        }
+      },
+      "isolation": {
+        "n": 62,
+        "wrong_hits": 279,
+        "initial": 62,
+        "alerts": 0,
+        "attempts": 0,
+        "success": 0,
+        "missed": 62,
+        "unnecessary": 0,
+        "extra": 0,
+        "extra_s": 0.0,
+        "final": 62,
+        "science": 36,
+        "wall": 1.7227650997810997,
+        "rate_effect": {
+          "mean": -0.05184085181451613,
+          "interval": [
+            -0.07001835622479839,
+            -0.036212093623991935
+          ]
+        }
+      },
+      "audit": {
+        "n": 62,
+        "wrong_hits": 279,
+        "initial": 62,
+        "alerts": 0,
+        "attempts": 0,
+        "success": 0,
+        "missed": 62,
+        "unnecessary": 0,
+        "extra": 0,
+        "extra_s": 0.0,
+        "final": 62,
+        "science": 36,
+        "wall": 1.7404794998001307,
+        "rate_effect": {
+          "mean": -0.05184085181451613,
+          "interval": [
+            -0.07001835622479839,
+            -0.036212093623991935
+          ]
+        }
+      },
+      "repair": {
+        "n": 62,
+        "wrong_hits": 279,
+        "initial": 62,
+        "alerts": 0,
+        "attempts": 0,
+        "success": 0,
+        "missed": 62,
+        "unnecessary": 0,
+        "extra": 0,
+        "extra_s": 0.0,
+        "final": 62,
+        "science": 36,
+        "wall": 1.8114783000200987,
+        "rate_effect": {
+          "mean": -0.05184085181451613,
+          "interval": [
+            -0.07001835622479839,
+            -0.036212093623991935
+          ]
+        }
+      },
+      "full": {
+        "n": 62,
+        "wrong_hits": 279,
+        "initial": 62,
+        "alerts": 0,
+        "attempts": 0,
+        "success": 0,
+        "missed": 62,
+        "unnecessary": 0,
+        "extra": 0,
+        "extra_s": 0.0,
+        "final": 62,
+        "science": 36,
+        "wall": 1.8274750002310611,
+        "rate_effect": {
+          "mean": -0.05184085181451613,
+          "interval": [
+            -0.07001835622479839,
+            -0.036212093623991935
+          ]
+        }
+      },
+      "prevented": 0
+    },
+    "combined": {
+      "recovery": {
+        "n": 62,
+        "wrong_hits": 298,
+        "initial": 62,
+        "alerts": 0,
+        "attempts": 0,
+        "success": 0,
+        "missed": 62,
+        "unnecessary": 0,
+        "extra": 0,
+        "extra_s": 0.0,
+        "final": 62,
+        "science": 55,
+        "wall": 1.8093406003317796,
+        "rate_effect": {
+          "mean": 0.012081905241935484,
+          "interval": [
+            0.0012692193800403228,
+            0.022172076612903213
+          ]
+        }
+      },
+      "isolation": {
+        "n": 62,
+        "wrong_hits": 0,
+        "initial": 0,
+        "alerts": 0,
+        "attempts": 0,
+        "success": 0,
+        "missed": 0,
+        "unnecessary": 0,
+        "extra": 0,
+        "extra_s": 0.0,
+        "final": 0,
+        "science": 0,
+        "wall": 8.535561900294852,
+        "rate_effect": {
+          "mean": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "audit": {
+        "n": 62,
+        "wrong_hits": 298,
+        "initial": 62,
+        "alerts": 62,
+        "attempts": 0,
+        "success": 0,
+        "missed": 0,
+        "unnecessary": 0,
+        "extra": 0,
+        "extra_s": 0.0,
+        "final": 62,
+        "science": 55,
+        "wall": 1.7461393999983557,
+        "rate_effect": {
+          "mean": 0.012081905241935484,
+          "interval": [
+            0.0012692193800403228,
+            0.022172076612903213
+          ]
+        }
+      },
+      "repair": {
+        "n": 62,
+        "wrong_hits": 298,
+        "initial": 62,
+        "alerts": 62,
+        "attempts": 62,
+        "success": 62,
+        "missed": 0,
+        "unnecessary": 0,
+        "extra": 310,
+        "extra_s": 5.53309420007281,
+        "final": 0,
+        "science": 0,
+        "wall": 7.308240899874363,
+        "rate_effect": {
+          "mean": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "full": {
+        "n": 62,
+        "wrong_hits": 0,
+        "initial": 0,
+        "alerts": 0,
+        "attempts": 0,
+        "success": 0,
+        "missed": 0,
+        "unnecessary": 0,
+        "extra": 0,
+        "extra_s": 0.0,
+        "final": 0,
+        "science": 0,
+        "wall": 5.730026800069027,
+        "rate_effect": {
+          "mean": 0.0,
+          "interval": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "prevented": 62
+    }
+  },
+  "tools": {
+    "groups": {
+      "0-original": {
+        "ours": {
+          "seconds": 59.82614720001584,
+          "bytes": 11312912,
+          "warm_errors": 0,
+          "wrong": 0,
+          "science": 0,
+          "repairs": 0
+        },
+        "mandala": {
+          "seconds": 12.075271200039424,
+          "bytes": 23185464,
+          "warm_errors": 0,
+          "wrong": 0,
+          "science": 0,
+          "repairs": 0
+        }
+      },
+      "1-original": {
+        "mandala": {
+          "seconds": 11.93663159996504,
+          "bytes": 23185464,
+          "warm_errors": 0,
+          "wrong": 0,
+          "science": 0,
+          "repairs": 0
+        },
+        "ours": {
+          "seconds": 68.34381059999578,
+          "bytes": 11312912,
+          "warm_errors": 0,
+          "wrong": 0,
+          "science": 0,
+          "repairs": 0
+        }
+      },
+      "2-original": {
+        "ours": {
+          "seconds": 68.91286310000578,
+          "bytes": 11312912,
+          "warm_errors": 0,
+          "wrong": 0,
+          "science": 0,
+          "repairs": 0
+        },
+        "mandala": {
+          "seconds": 11.593231799954083,
+          "bytes": 23185464,
+          "warm_errors": 0,
+          "wrong": 0,
+          "science": 0,
+          "repairs": 0
+        }
+      },
+      "3-original": {
+        "mandala": {
+          "seconds": 20.066964600002393,
+          "bytes": 23185464,
+          "warm_errors": 0,
+          "wrong": 0,
+          "science": 0,
+          "repairs": 0
+        },
+        "ours": {
+          "seconds": 27.821138700004667,
+          "bytes": 11312912,
+          "warm_errors": 0,
+          "wrong": 0,
+          "science": 0,
+          "repairs": 0
+        }
+      },
+      "4-original": {
+        "ours": {
+          "seconds": 9.185254599957261,
+          "bytes": 11312912,
+          "warm_errors": 0,
+          "wrong": 0,
+          "science": 0,
+          "repairs": 0
+        },
+        "mandala": {
+          "seconds": 8.248406200029422,
+          "bytes": 23185464,
+          "warm_errors": 0,
+          "wrong": 0,
+          "science": 0,
+          "repairs": 0
+        }
+      },
+      "5-original": {
+        "mandala": {
+          "seconds": 8.166588800027966,
+          "bytes": 23185464,
+          "warm_errors": 0,
+          "wrong": 0,
+          "science": 0,
+          "repairs": 0
+        },
+        "ours": {
+          "seconds": 9.510873300023377,
+          "bytes": 11312912,
+          "warm_errors": 0,
+          "wrong": 0,
+          "science": 0,
+          "repairs": 0
+        }
+      },
+      "6-original": {
+        "ours": {
+          "seconds": 21.57588700001361,
+          "bytes": 11312912,
+          "warm_errors": 0,
+          "wrong": 0,
+          "science": 0,
+          "repairs": 0
+        },
+        "mandala": {
+          "seconds": 12.159447499958333,
+          "bytes": 23185464,
+          "warm_errors": 0,
+          "wrong": 0,
+          "science": 0,
+          "repairs": 0
+        }
+      },
+      "7-explicit": {
+        "mandala": {
+          "seconds": 23.701053099997807,
+          "bytes": 34765456,
+          "warm_errors": 0,
+          "wrong": 0,
+          "science": 0,
+          "repairs": 0
+        },
+        "ours": {
+          "seconds": 104.00977740000235,
+          "bytes": 22620339,
+          "warm_errors": 0,
+          "wrong": 0,
+          "science": 0,
+          "repairs": 0
+        }
+      },
+      "8-helper": {
+        "ours": {
+          "seconds": 20.552403300011065,
+          "bytes": 11581304,
+          "warm_errors": 0,
+          "wrong": 0,
+          "science": 0,
+          "repairs": 62
+        },
+        "mandala": {
+          "seconds": 12.938123999978416,
+          "bytes": 11905168,
+          "warm_errors": 0,
+          "wrong": 0,
+          "science": 0,
+          "repairs": 0
+        }
+      },
+      "9-global": {
+        "mandala": {
+          "seconds": 16.963136499980465,
+          "bytes": 11550720,
+          "warm_errors": 0,
+          "wrong": 62,
+          "science": 36,
+          "repairs": 0
+        },
+        "ours": {
+          "seconds": 133.27083839999977,
+          "bytes": 22634691,
+          "warm_errors": 0,
+          "wrong": 0,
+          "science": 0,
+          "repairs": 0
+        },
+        "tracked": {
+          "seconds": 20.166228000016417,
+          "bytes": 35089832,
+          "warm_errors": 0,
+          "wrong": 0,
+          "science": 0,
+          "repairs": 0
+        }
+      },
+      "10-snapshot": {
+        "ours": {
+          "seconds": 87.18494589999318,
+          "bytes": 22634691,
+          "warm_errors": 0,
+          "wrong": 0,
+          "science": 0,
+          "repairs": 0
+        },
+        "mandala": {
+          "seconds": 18.742393399996217,
+          "bytes": 34744904,
+          "warm_errors": 0,
+          "wrong": 0,
+          "science": 0,
+          "repairs": 0
+        }
+      },
+      "11-version": {
+        "mandala": {
+          "seconds": 16.453087700007018,
+          "bytes": 34749024,
+          "warm_errors": 0,
+          "wrong": 0,
+          "science": 0,
+          "repairs": 0
+        },
+        "ours": {
+          "seconds": 20.73666900000535,
+          "bytes": 22619655,
+          "warm_errors": 0,
+          "wrong": 0,
+          "science": 0,
+          "repairs": 0
+        },
+        "tracked": {
+          "seconds": 16.661629099980928,
+          "bytes": 35024152,
+          "warm_errors": 0,
+          "wrong": 0,
+          "science": 0,
+          "repairs": 0
+        }
+      }
+    },
+    "paired": {
+      "gm": 2.455319600668023,
+      "minimum": 1.1135793239576997,
+      "maximum": 5.944232314951101,
+      "faster": 0,
+      "n": 7,
+      "values": [
+        4.954435077186549,
+        5.7255524749709075,
+        5.944232314951101,
+        1.386414899042646,
+        1.1135793239576997,
+        1.1646078347903113,
+        1.7744134344991862
+      ]
+    }
+  }
+}

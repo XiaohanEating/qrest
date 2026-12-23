@@ -1,0 +1,2 @@
+class ArtifactRepresentationError(RuntimeError):
+    pass

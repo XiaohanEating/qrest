@@ -1,0 +1,9 @@
+{
+  "process_exit_code": 3,
+  "python_traceback_present": false,
+  "last_progress": "noise_grouped index 110; 1782/2486 reported",
+  "record_shards_at_resume": 1787,
+  "source_files_verified_before_resume": 36,
+  "resume_policy": "Reuse valid atomic shards and execute only missing occurrence-level jobs",
+  "root_cause": "Not established from the available log"
+}

@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+title: QReST: Reliable Incremental Simulation for Quantum Error Correction Design Space Exploration
+type: software
+message: Please cite the QReST paper and this software release when using the code or data.
+authors:
+  - family-names: Yu
+    given-names: Xiaohan
+  - family-names: Zhao
+    given-names: Bo
+  - family-names: Qi
+    given-names: Xuyan
+  - family-names: Wang
+    given-names: Wenqing
+  - family-names: Gao
+    given-names: Yimin
+  - family-names: Luan
+    given-names: Tian
+  - family-names: Chen
+    given-names: Zhengyu
+  - family-names: An
+    given-names: Kang
+  - family-names: Shan
+    given-names: Zheng
+version: 1.0.0

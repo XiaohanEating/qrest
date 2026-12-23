@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "checks": {
+    "precision_incremental_matches_full_rerun": true,
+    "exact_noise_preserved": true,
+    "unsupported_identity_uses_conservative_fallback": true
+  },
+  "identity_representation_error": "No lossless artifact representation for Circuit",
+  "environment": {
+    "python": "3.10.0 | packaged by conda-forge | (default, Nov 10 2021, 13:20:59) [MSC v.1916 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "packages": {
+      "numpy": "1.26.4",
+      "stim": "1.14.0",
+      "pymatching": "2.2.0",
+      "joblib": "1.5.1"
+    }
+  },
+  "comparison_scope": "Correctness and native identity only; no timing or version-equivalence claim"
+}

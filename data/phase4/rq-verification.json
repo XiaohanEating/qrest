@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "checks_passed": 28,
+  "faults": 34,
+  "executor_fault_runs": 150,
+  "stale_injections": 4
+}

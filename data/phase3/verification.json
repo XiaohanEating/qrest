@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "checks_passed": 335,
+  "report_sha256": "90c4d5bf5c33e801b948863032183c8c7109bfba285a7b56b52b431315f40769",
+  "manifest_sha256": "e117a6b6c0f8decf91510967647c628dd4190075baea11e30135afafd55f4097",
+  "source_files_verified": 30,
+  "designs": {
+    "designs": 142,
+    "development": 79,
+    "holdout": 63,
+    "stim": 62,
+    "quits": 80,
+    "faults": 34
+  },
+  "g1_labels": 16,
+  "g2_anchors": 4,
+  "g3_perturbations": 30
+}

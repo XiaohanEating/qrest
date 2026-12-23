@@ -1,0 +1,1189 @@
+{
+  "project": "qecc_routing bivariate-bicycle circuit-level simulator",
+  "source": "third_party\\qecc_routing-4ef18121c39492414b85ff36b3a61c83f9ebf95f\\src_py\\bivariate-bicycle\\general.py",
+  "source_sha256": "371ce3cf46afbc54442bde12913c374ffd9327d3857166472111f0eaab2ff2a9",
+  "method": "original upstream Simulation class, with its million-iteration top-level loop excluded",
+  "environment": {
+    "python": "3.11.17 (main, Oct  9 2026, 15:19:27) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "stim": "1.16.0",
+    "numpy": "2.4.6"
+  },
+  "seed": 20261220,
+  "shots": 128,
+  "rounds": [
+    10,
+    20
+  ],
+  "routing_interval": 5,
+  "idle_error_levels": [
+    0.0002,
+    0.0005,
+    0.001
+  ],
+  "static_global_read_lines": [
+    491,
+    414,
+    422
+  ],
+  "runtime_global_reads": [
+    {
+      "name": "Hx",
+      "line": 140
+    },
+    {
+      "name": "Hx",
+      "line": 141
+    },
+    {
+      "name": "Hx",
+      "line": 275
+    },
+    {
+      "name": "Hz",
+      "line": 142
+    },
+    {
+      "name": "Hz",
+      "line": 290
+    },
+    {
+      "name": "SGSOP",
+      "line": 143
+    },
+    {
+      "name": "all_checks",
+      "line": 332
+    },
+    {
+      "name": "all_qbts",
+      "line": 272
+    },
+    {
+      "name": "all_qbts",
+      "line": 273
+    },
+    {
+      "name": "all_qbts",
+      "line": 277
+    },
+    {
+      "name": "all_qbts",
+      "line": 283
+    },
+    {
+      "name": "all_qbts",
+      "line": 284
+    },
+    {
+      "name": "all_qbts",
+      "line": 292
+    },
+    {
+      "name": "all_qbts",
+      "line": 326
+    },
+    {
+      "name": "all_qbts",
+      "line": 329
+    },
+    {
+      "name": "all_qbts",
+      "line": 330
+    },
+    {
+      "name": "all_qbts",
+      "line": 333
+    },
+    {
+      "name": "all_qbts",
+      "line": 334
+    },
+    {
+      "name": "all_qbts",
+      "line": 360
+    },
+    {
+      "name": "all_qbts",
+      "line": 361
+    },
+    {
+      "name": "all_qbts",
+      "line": 364
+    },
+    {
+      "name": "all_qbts",
+      "line": 367
+    },
+    {
+      "name": "all_qbts",
+      "line": 369
+    },
+    {
+      "name": "all_qbts",
+      "line": 372
+    },
+    {
+      "name": "all_qbts",
+      "line": 374
+    },
+    {
+      "name": "all_qbts",
+      "line": 375
+    },
+    {
+      "name": "all_qbts",
+      "line": 392
+    },
+    {
+      "name": "all_qbts",
+      "line": 393
+    },
+    {
+      "name": "all_qbts",
+      "line": 396
+    },
+    {
+      "name": "all_qbts",
+      "line": 399
+    },
+    {
+      "name": "all_qbts",
+      "line": 401
+    },
+    {
+      "name": "all_qbts",
+      "line": 404
+    },
+    {
+      "name": "all_qbts",
+      "line": 406
+    },
+    {
+      "name": "all_qbts",
+      "line": 407
+    },
+    {
+      "name": "all_qbts",
+      "line": 414
+    },
+    {
+      "name": "all_qbts",
+      "line": 422
+    },
+    {
+      "name": "all_qbts",
+      "line": 437
+    },
+    {
+      "name": "code",
+      "line": 414
+    },
+    {
+      "name": "code",
+      "line": 422
+    },
+    {
+      "name": "commute",
+      "line": 122
+    },
+    {
+      "name": "commute",
+      "line": 128
+    },
+    {
+      "name": "ell",
+      "line": 314
+    },
+    {
+      "name": "ell",
+      "line": 315
+    },
+    {
+      "name": "ell",
+      "line": 316
+    },
+    {
+      "name": "ell",
+      "line": 317
+    },
+    {
+      "name": "ell",
+      "line": 319
+    },
+    {
+      "name": "ell",
+      "line": 321
+    },
+    {
+      "name": "ell",
+      "line": 323
+    },
+    {
+      "name": "ell",
+      "line": 328
+    },
+    {
+      "name": "ell",
+      "line": 330
+    },
+    {
+      "name": "ell",
+      "line": 431
+    },
+    {
+      "name": "ell",
+      "line": 432
+    },
+    {
+      "name": "enumerate",
+      "line": 339
+    },
+    {
+      "name": "enumerate",
+      "line": 349
+    },
+    {
+      "name": "enumerate",
+      "line": 363
+    },
+    {
+      "name": "enumerate",
+      "line": 366
+    },
+    {
+      "name": "enumerate",
+      "line": 368
+    },
+    {
+      "name": "enumerate",
+      "line": 371
+    },
+    {
+      "name": "enumerate",
+      "line": 395
+    },
+    {
+      "name": "enumerate",
+      "line": 398
+    },
+    {
+      "name": "enumerate",
+      "line": 400
+    },
+    {
+      "name": "enumerate",
+      "line": 403
+    },
+    {
+      "name": "galois",
+      "line": 74
+    },
+    {
+      "name": "get_logicals",
+      "line": 349
+    },
+    {
+      "name": "idle_error",
+      "line": 414
+    },
+    {
+      "name": "idle_error",
+      "line": 422
+    },
+    {
+      "name": "int",
+      "line": 89
+    },
+    {
+      "name": "int",
+      "line": 98
+    },
+    {
+      "name": "int",
+      "line": 110
+    },
+    {
+      "name": "int",
+      "line": 111
+    },
+    {
+      "name": "int",
+      "line": 314
+    },
+    {
+      "name": "int",
+      "line": 315
+    },
+    {
+      "name": "int",
+      "line": 316
+    },
+    {
+      "name": "int",
+      "line": 317
+    },
+    {
+      "name": "int",
+      "line": 319
+    },
+    {
+      "name": "int",
+      "line": 321
+    },
+    {
+      "name": "lr_x_checks",
+      "line": 305
+    },
+    {
+      "name": "lr_x_checks",
+      "line": 322
+    },
+    {
+      "name": "lr_x_checks",
+      "line": 382
+    },
+    {
+      "name": "lr_x_checks",
+      "line": 387
+    },
+    {
+      "name": "lr_x_checks",
+      "line": 418
+    },
+    {
+      "name": "lr_x_checks",
+      "line": 426
+    },
+    {
+      "name": "lr_z_checks",
+      "line": 303
+    },
+    {
+      "name": "lr_z_checks",
+      "line": 320
+    },
+    {
+      "name": "lr_z_checks",
+      "line": 381
+    },
+    {
+      "name": "lr_z_checks",
+      "line": 386
+    },
+    {
+      "name": "lr_z_checks",
+      "line": 416
+    },
+    {
+      "name": "lr_z_checks",
+      "line": 424
+    },
+    {
+      "name": "m",
+      "line": 314
+    },
+    {
+      "name": "m",
+      "line": 315
+    },
+    {
+      "name": "m",
+      "line": 316
+    },
+    {
+      "name": "m",
+      "line": 317
+    },
+    {
+      "name": "m",
+      "line": 319
+    },
+    {
+      "name": "m",
+      "line": 321
+    },
+    {
+      "name": "m",
+      "line": 323
+    },
+    {
+      "name": "m",
+      "line": 328
+    },
+    {
+      "name": "m",
+      "line": 330
+    },
+    {
+      "name": "m",
+      "line": 431
+    },
+    {
+      "name": "m",
+      "line": 432
+    },
+    {
+      "name": "manhattan",
+      "line": 280
+    },
+    {
+      "name": "manhattan",
+      "line": 295
+    },
+    {
+      "name": "measure_x_checks",
+      "line": 304
+    },
+    {
+      "name": "measure_x_checks",
+      "line": 305
+    },
+    {
+      "name": "measure_x_checks",
+      "line": 358
+    },
+    {
+      "name": "measure_x_checks",
+      "line": 390
+    },
+    {
+      "name": "measure_z_checks",
+      "line": 302
+    },
+    {
+      "name": "measure_z_checks",
+      "line": 303
+    },
+    {
+      "name": "measure_z_checks",
+      "line": 357
+    },
+    {
+      "name": "measure_z_checks",
+      "line": 389
+    },
+    {
+      "name": "muls001",
+      "line": 280
+    },
+    {
+      "name": "muls001",
+      "line": 295
+    },
+    {
+      "name": "np",
+      "line": 76
+    },
+    {
+      "name": "np",
+      "line": 83
+    },
+    {
+      "name": "np",
+      "line": 89
+    },
+    {
+      "name": "np",
+      "line": 95
+    },
+    {
+      "name": "np",
+      "line": 98
+    },
+    {
+      "name": "np",
+      "line": 110
+    },
+    {
+      "name": "np",
+      "line": 111
+    },
+    {
+      "name": "np",
+      "line": 112
+    },
+    {
+      "name": "np",
+      "line": 124
+    },
+    {
+      "name": "np",
+      "line": 134
+    },
+    {
+      "name": "np",
+      "line": 145
+    },
+    {
+      "name": "np",
+      "line": 146
+    },
+    {
+      "name": "np",
+      "line": 154
+    },
+    {
+      "name": "np",
+      "line": 275
+    },
+    {
+      "name": "np",
+      "line": 290
+    },
+    {
+      "name": "np",
+      "line": 314
+    },
+    {
+      "name": "np",
+      "line": 315
+    },
+    {
+      "name": "np",
+      "line": 316
+    },
+    {
+      "name": "np",
+      "line": 317
+    },
+    {
+      "name": "np",
+      "line": 319
+    },
+    {
+      "name": "np",
+      "line": 321
+    },
+    {
+      "name": "np",
+      "line": 323
+    },
+    {
+      "name": "np",
+      "line": 350
+    },
+    {
+      "name": "np",
+      "line": 384
+    },
+    {
+      "name": "np",
+      "line": 385
+    },
+    {
+      "name": "np",
+      "line": 386
+    },
+    {
+      "name": "np",
+      "line": 387
+    },
+    {
+      "name": "np",
+      "line": 415
+    },
+    {
+      "name": "np",
+      "line": 416
+    },
+    {
+      "name": "np",
+      "line": 417
+    },
+    {
+      "name": "np",
+      "line": 418
+    },
+    {
+      "name": "np",
+      "line": 419
+    },
+    {
+      "name": "np",
+      "line": 423
+    },
+    {
+      "name": "np",
+      "line": 425
+    },
+    {
+      "name": "np",
+      "line": 427
+    },
+    {
+      "name": "np",
+      "line": 431
+    },
+    {
+      "name": "np",
+      "line": 432
+    },
+    {
+      "name": "np",
+      "line": 433
+    },
+    {
+      "name": "par2gen",
+      "line": 141
+    },
+    {
+      "name": "par2gen",
+      "line": 142
+    },
+    {
+      "name": "qbts",
+      "line": 275
+    },
+    {
+      "name": "qbts",
+      "line": 290
+    },
+    {
+      "name": "qbts",
+      "line": 414
+    },
+    {
+      "name": "qbts",
+      "line": 422
+    },
+    {
+      "name": "qbts",
+      "line": 437
+    },
+    {
+      "name": "range",
+      "line": 82
+    },
+    {
+      "name": "range",
+      "line": 120
+    },
+    {
+      "name": "range",
+      "line": 126
+    },
+    {
+      "name": "range",
+      "line": 411
+    },
+    {
+      "name": "sr_x_checks",
+      "line": 304
+    },
+    {
+      "name": "sr_x_checks",
+      "line": 356
+    },
+    {
+      "name": "sr_x_checks",
+      "line": 371
+    },
+    {
+      "name": "sr_x_checks",
+      "line": 375
+    },
+    {
+      "name": "sr_x_checks",
+      "line": 380
+    },
+    {
+      "name": "sr_x_checks",
+      "line": 387
+    },
+    {
+      "name": "sr_x_checks",
+      "line": 417
+    },
+    {
+      "name": "sr_x_checks",
+      "line": 425
+    },
+    {
+      "name": "sr_z_checks",
+      "line": 302
+    },
+    {
+      "name": "sr_z_checks",
+      "line": 355
+    },
+    {
+      "name": "sr_z_checks",
+      "line": 366
+    },
+    {
+      "name": "sr_z_checks",
+      "line": 374
+    },
+    {
+      "name": "sr_z_checks",
+      "line": 379
+    },
+    {
+      "name": "sr_z_checks",
+      "line": 386
+    },
+    {
+      "name": "sr_z_checks",
+      "line": 415
+    },
+    {
+      "name": "sr_z_checks",
+      "line": 423
+    },
+    {
+      "name": "stim",
+      "line": 271
+    },
+    {
+      "name": "stim",
+      "line": 288
+    },
+    {
+      "name": "stim",
+      "line": 301
+    },
+    {
+      "name": "stim",
+      "line": 325
+    },
+    {
+      "name": "stim",
+      "line": 342
+    },
+    {
+      "name": "stim",
+      "line": 352
+    },
+    {
+      "name": "x_check_succ_probs",
+      "line": 417
+    },
+    {
+      "name": "x_check_succ_probs",
+      "line": 418
+    },
+    {
+      "name": "x_check_succ_probs",
+      "line": 425
+    },
+    {
+      "name": "x_checks",
+      "line": 272
+    },
+    {
+      "name": "x_checks",
+      "line": 273
+    },
+    {
+      "name": "x_checks",
+      "line": 277
+    },
+    {
+      "name": "x_checks",
+      "line": 280
+    },
+    {
+      "name": "x_checks",
+      "line": 283
+    },
+    {
+      "name": "x_checks",
+      "line": 284
+    },
+    {
+      "name": "x_checks",
+      "line": 334
+    },
+    {
+      "name": "x_checks",
+      "line": 361
+    },
+    {
+      "name": "x_checks",
+      "line": 369
+    },
+    {
+      "name": "x_checks",
+      "line": 372
+    },
+    {
+      "name": "x_checks",
+      "line": 375
+    },
+    {
+      "name": "x_checks",
+      "line": 393
+    },
+    {
+      "name": "x_checks",
+      "line": 401
+    },
+    {
+      "name": "x_checks",
+      "line": 404
+    },
+    {
+      "name": "x_checks",
+      "line": 407
+    },
+    {
+      "name": "z_check_succ_probs",
+      "line": 415
+    },
+    {
+      "name": "z_check_succ_probs",
+      "line": 416
+    },
+    {
+      "name": "z_check_succ_probs",
+      "line": 423
+    },
+    {
+      "name": "z_checks",
+      "line": 292
+    },
+    {
+      "name": "z_checks",
+      "line": 295
+    },
+    {
+      "name": "z_checks",
+      "line": 333
+    },
+    {
+      "name": "z_checks",
+      "line": 340
+    },
+    {
+      "name": "z_checks",
+      "line": 360
+    },
+    {
+      "name": "z_checks",
+      "line": 364
+    },
+    {
+      "name": "z_checks",
+      "line": 367
+    },
+    {
+      "name": "z_checks",
+      "line": 374
+    },
+    {
+      "name": "z_checks",
+      "line": 392
+    },
+    {
+      "name": "z_checks",
+      "line": 396
+    },
+    {
+      "name": "z_checks",
+      "line": 399
+    },
+    {
+      "name": "z_checks",
+      "line": 406
+    }
+  ],
+  "records": [
+    {
+      "rounds": 10,
+      "idle_error": 0.0002,
+      "incomplete_key_reused": true,
+      "incomplete_matches_direct": true,
+      "recovered_matches_direct": true,
+      "reused": {
+        "circuit": "c4b121dd2e1729971ca6152b4e860cd59385d42bb7f77f8de7995a5bc98fa30c",
+        "dem": "ce285ab63102f3a70477365bc5b314a294b08376c531dd51a8609c70e7315683",
+        "detectors": "0d13fbb5129fe49190bd5679222f30812b181145cb1ca06852abe1c147dda64f",
+        "observables": "e134daeb98887d9ce13971ea974e9d620dadb18261cc051ba6d8c007f58ccd51",
+        "num_qubits": 360,
+        "num_detectors": 401,
+        "num_observables": 8,
+        "elapsed_s": 0.6029520999873057
+      },
+      "direct": {
+        "circuit": "c4b121dd2e1729971ca6152b4e860cd59385d42bb7f77f8de7995a5bc98fa30c",
+        "dem": "ce285ab63102f3a70477365bc5b314a294b08376c531dd51a8609c70e7315683",
+        "detectors": "0d13fbb5129fe49190bd5679222f30812b181145cb1ca06852abe1c147dda64f",
+        "observables": "e134daeb98887d9ce13971ea974e9d620dadb18261cc051ba6d8c007f58ccd51",
+        "num_qubits": 360,
+        "num_detectors": 401,
+        "num_observables": 8,
+        "elapsed_s": 0.5948902000091039
+      },
+      "recovered": {
+        "circuit": "c4b121dd2e1729971ca6152b4e860cd59385d42bb7f77f8de7995a5bc98fa30c",
+        "dem": "ce285ab63102f3a70477365bc5b314a294b08376c531dd51a8609c70e7315683",
+        "detectors": "0d13fbb5129fe49190bd5679222f30812b181145cb1ca06852abe1c147dda64f",
+        "observables": "e134daeb98887d9ce13971ea974e9d620dadb18261cc051ba6d8c007f58ccd51",
+        "num_qubits": 360,
+        "num_detectors": 401,
+        "num_observables": 8,
+        "elapsed_s": 0.5948902000091039
+      }
+    },
+    {
+      "rounds": 10,
+      "idle_error": 0.0005,
+      "incomplete_key_reused": true,
+      "incomplete_matches_direct": false,
+      "recovered_matches_direct": true,
+      "reused": {
+        "circuit": "c4b121dd2e1729971ca6152b4e860cd59385d42bb7f77f8de7995a5bc98fa30c",
+        "dem": "ce285ab63102f3a70477365bc5b314a294b08376c531dd51a8609c70e7315683",
+        "detectors": "0d13fbb5129fe49190bd5679222f30812b181145cb1ca06852abe1c147dda64f",
+        "observables": "e134daeb98887d9ce13971ea974e9d620dadb18261cc051ba6d8c007f58ccd51",
+        "num_qubits": 360,
+        "num_detectors": 401,
+        "num_observables": 8,
+        "elapsed_s": 0.6029520999873057
+      },
+      "direct": {
+        "circuit": "61bef3108c9ac12456186bf07074c02cd418afb24d1f685693819e98cabad9d8",
+        "dem": "bdc5edbc988d19569baf7958e040daf73f6fede948dc637b52de04c2c7b66631",
+        "detectors": "cb131587d83042f5b2abd9b6085798b237b373b8c457cdbf4f00e64b3f482a50",
+        "observables": "197338c3fbaa6c4ab27c38f798d21e9cece52f38bddf7db210ef65ca5e7b0bf7",
+        "num_qubits": 360,
+        "num_detectors": 401,
+        "num_observables": 8,
+        "elapsed_s": 0.5559007999836467
+      },
+      "recovered": {
+        "circuit": "61bef3108c9ac12456186bf07074c02cd418afb24d1f685693819e98cabad9d8",
+        "dem": "bdc5edbc988d19569baf7958e040daf73f6fede948dc637b52de04c2c7b66631",
+        "detectors": "cb131587d83042f5b2abd9b6085798b237b373b8c457cdbf4f00e64b3f482a50",
+        "observables": "197338c3fbaa6c4ab27c38f798d21e9cece52f38bddf7db210ef65ca5e7b0bf7",
+        "num_qubits": 360,
+        "num_detectors": 401,
+        "num_observables": 8,
+        "elapsed_s": 0.5559007999836467
+      }
+    },
+    {
+      "rounds": 10,
+      "idle_error": 0.001,
+      "incomplete_key_reused": true,
+      "incomplete_matches_direct": false,
+      "recovered_matches_direct": true,
+      "reused": {
+        "circuit": "c4b121dd2e1729971ca6152b4e860cd59385d42bb7f77f8de7995a5bc98fa30c",
+        "dem": "ce285ab63102f3a70477365bc5b314a294b08376c531dd51a8609c70e7315683",
+        "detectors": "0d13fbb5129fe49190bd5679222f30812b181145cb1ca06852abe1c147dda64f",
+        "observables": "e134daeb98887d9ce13971ea974e9d620dadb18261cc051ba6d8c007f58ccd51",
+        "num_qubits": 360,
+        "num_detectors": 401,
+        "num_observables": 8,
+        "elapsed_s": 0.6029520999873057
+      },
+      "direct": {
+        "circuit": "6fd181e096a6ced1eb30d0bfd11839fd61334eafdf52fa05895006cb421fd2a9",
+        "dem": "6a59b6dcee550f4ea91586952bfa9b83182ef3510b50dc4f4f64d0216de14b00",
+        "detectors": "212289e5caf98ae6dd05e265f0afb0178fb46dde8378cb9d72e0adbb46809487",
+        "observables": "68ecc0d506df42a1cf49173adb95c96409937bd2cb65d7fdf0863c67a0b885b6",
+        "num_qubits": 360,
+        "num_detectors": 401,
+        "num_observables": 8,
+        "elapsed_s": 0.6102593000105117
+      },
+      "recovered": {
+        "circuit": "6fd181e096a6ced1eb30d0bfd11839fd61334eafdf52fa05895006cb421fd2a9",
+        "dem": "6a59b6dcee550f4ea91586952bfa9b83182ef3510b50dc4f4f64d0216de14b00",
+        "detectors": "212289e5caf98ae6dd05e265f0afb0178fb46dde8378cb9d72e0adbb46809487",
+        "observables": "68ecc0d506df42a1cf49173adb95c96409937bd2cb65d7fdf0863c67a0b885b6",
+        "num_qubits": 360,
+        "num_detectors": 401,
+        "num_observables": 8,
+        "elapsed_s": 0.6102593000105117
+      }
+    },
+    {
+      "rounds": 10,
+      "idle_error": 0.0002,
+      "incomplete_key_reused": true,
+      "incomplete_matches_direct": true,
+      "recovered_matches_direct": true,
+      "reused": {
+        "circuit": "c4b121dd2e1729971ca6152b4e860cd59385d42bb7f77f8de7995a5bc98fa30c",
+        "dem": "ce285ab63102f3a70477365bc5b314a294b08376c531dd51a8609c70e7315683",
+        "detectors": "0d13fbb5129fe49190bd5679222f30812b181145cb1ca06852abe1c147dda64f",
+        "observables": "e134daeb98887d9ce13971ea974e9d620dadb18261cc051ba6d8c007f58ccd51",
+        "num_qubits": 360,
+        "num_detectors": 401,
+        "num_observables": 8,
+        "elapsed_s": 0.6029520999873057
+      },
+      "direct": {
+        "circuit": "c4b121dd2e1729971ca6152b4e860cd59385d42bb7f77f8de7995a5bc98fa30c",
+        "dem": "ce285ab63102f3a70477365bc5b314a294b08376c531dd51a8609c70e7315683",
+        "detectors": "0d13fbb5129fe49190bd5679222f30812b181145cb1ca06852abe1c147dda64f",
+        "observables": "e134daeb98887d9ce13971ea974e9d620dadb18261cc051ba6d8c007f58ccd51",
+        "num_qubits": 360,
+        "num_detectors": 401,
+        "num_observables": 8,
+        "elapsed_s": 0.6133932000084314
+      },
+      "recovered": {
+        "circuit": "c4b121dd2e1729971ca6152b4e860cd59385d42bb7f77f8de7995a5bc98fa30c",
+        "dem": "ce285ab63102f3a70477365bc5b314a294b08376c531dd51a8609c70e7315683",
+        "detectors": "0d13fbb5129fe49190bd5679222f30812b181145cb1ca06852abe1c147dda64f",
+        "observables": "e134daeb98887d9ce13971ea974e9d620dadb18261cc051ba6d8c007f58ccd51",
+        "num_qubits": 360,
+        "num_detectors": 401,
+        "num_observables": 8,
+        "elapsed_s": 0.5948902000091039
+      }
+    },
+    {
+      "rounds": 20,
+      "idle_error": 0.0002,
+      "incomplete_key_reused": true,
+      "incomplete_matches_direct": true,
+      "recovered_matches_direct": true,
+      "reused": {
+        "circuit": "aeadcec5075666a7999e5158e12fa50e06941d6cd8ad0593b2bf7a4174ddc3a9",
+        "dem": "68da792a2978587ac1ef2edff5ba5e4450510ad44422bad9edbdadef7263fcac",
+        "detectors": "2ed63ea6e1ad0b5cd2f1265ade1b936ff25ce4dea6bbd74fff5e5bad7421bebd",
+        "observables": "f092f4eec35d1069d79017c88001f8900eeb339dd6fabe3418107a0bec825683",
+        "num_qubits": 360,
+        "num_detectors": 759,
+        "num_observables": 8,
+        "elapsed_s": 1.1637313999817707
+      },
+      "direct": {
+        "circuit": "aeadcec5075666a7999e5158e12fa50e06941d6cd8ad0593b2bf7a4174ddc3a9",
+        "dem": "68da792a2978587ac1ef2edff5ba5e4450510ad44422bad9edbdadef7263fcac",
+        "detectors": "2ed63ea6e1ad0b5cd2f1265ade1b936ff25ce4dea6bbd74fff5e5bad7421bebd",
+        "observables": "f092f4eec35d1069d79017c88001f8900eeb339dd6fabe3418107a0bec825683",
+        "num_qubits": 360,
+        "num_detectors": 759,
+        "num_observables": 8,
+        "elapsed_s": 1.0039244999934454
+      },
+      "recovered": {
+        "circuit": "aeadcec5075666a7999e5158e12fa50e06941d6cd8ad0593b2bf7a4174ddc3a9",
+        "dem": "68da792a2978587ac1ef2edff5ba5e4450510ad44422bad9edbdadef7263fcac",
+        "detectors": "2ed63ea6e1ad0b5cd2f1265ade1b936ff25ce4dea6bbd74fff5e5bad7421bebd",
+        "observables": "f092f4eec35d1069d79017c88001f8900eeb339dd6fabe3418107a0bec825683",
+        "num_qubits": 360,
+        "num_detectors": 759,
+        "num_observables": 8,
+        "elapsed_s": 1.0039244999934454
+      }
+    },
+    {
+      "rounds": 20,
+      "idle_error": 0.0005,
+      "incomplete_key_reused": true,
+      "incomplete_matches_direct": false,
+      "recovered_matches_direct": true,
+      "reused": {
+        "circuit": "aeadcec5075666a7999e5158e12fa50e06941d6cd8ad0593b2bf7a4174ddc3a9",
+        "dem": "68da792a2978587ac1ef2edff5ba5e4450510ad44422bad9edbdadef7263fcac",
+        "detectors": "2ed63ea6e1ad0b5cd2f1265ade1b936ff25ce4dea6bbd74fff5e5bad7421bebd",
+        "observables": "f092f4eec35d1069d79017c88001f8900eeb339dd6fabe3418107a0bec825683",
+        "num_qubits": 360,
+        "num_detectors": 759,
+        "num_observables": 8,
+        "elapsed_s": 1.1637313999817707
+      },
+      "direct": {
+        "circuit": "9a66c14fdf8e62d9d5469b6e8a49b675fe294b59abb0e28928a365678a96724a",
+        "dem": "482b86511d7ae71343337a5b13098f308a2d70933ad1e904ffb8deea549d7169",
+        "detectors": "299da8368d316c34ea35d2e9f2865dae2b39043454d824c30ac6b0333c76aaaa",
+        "observables": "3bcf7939ba95ffe5526a04e8d29dc2dec71279f9fd5989ba86071af547e0e5f8",
+        "num_qubits": 360,
+        "num_detectors": 759,
+        "num_observables": 8,
+        "elapsed_s": 1.0206899000040721
+      },
+      "recovered": {
+        "circuit": "9a66c14fdf8e62d9d5469b6e8a49b675fe294b59abb0e28928a365678a96724a",
+        "dem": "482b86511d7ae71343337a5b13098f308a2d70933ad1e904ffb8deea549d7169",
+        "detectors": "299da8368d316c34ea35d2e9f2865dae2b39043454d824c30ac6b0333c76aaaa",
+        "observables": "3bcf7939ba95ffe5526a04e8d29dc2dec71279f9fd5989ba86071af547e0e5f8",
+        "num_qubits": 360,
+        "num_detectors": 759,
+        "num_observables": 8,
+        "elapsed_s": 1.0206899000040721
+      }
+    },
+    {
+      "rounds": 20,
+      "idle_error": 0.001,
+      "incomplete_key_reused": true,
+      "incomplete_matches_direct": false,
+      "recovered_matches_direct": true,
+      "reused": {
+        "circuit": "aeadcec5075666a7999e5158e12fa50e06941d6cd8ad0593b2bf7a4174ddc3a9",
+        "dem": "68da792a2978587ac1ef2edff5ba5e4450510ad44422bad9edbdadef7263fcac",
+        "detectors": "2ed63ea6e1ad0b5cd2f1265ade1b936ff25ce4dea6bbd74fff5e5bad7421bebd",
+        "observables": "f092f4eec35d1069d79017c88001f8900eeb339dd6fabe3418107a0bec825683",
+        "num_qubits": 360,
+        "num_detectors": 759,
+        "num_observables": 8,
+        "elapsed_s": 1.1637313999817707
+      },
+      "direct": {
+        "circuit": "1178b6823c746d5f42e80dfdd3a167b68a6cf1a38e4868949aa3b61a9e1a65bb",
+        "dem": "6dcd6cb904d6861b20f78947ea470cda80006f0f0317bdc147f33a2e76d94b87",
+        "detectors": "4e4a9acced1714f4dbb659ce56d80f4c5295a8df6fb2f82e4c24313a3dbecf85",
+        "observables": "5dbb358c241f7e27c5c948a8a4f280cf99c73fef19d20c992baf0487a07e1ce8",
+        "num_qubits": 360,
+        "num_detectors": 759,
+        "num_observables": 8,
+        "elapsed_s": 1.0241626000206452
+      },
+      "recovered": {
+        "circuit": "1178b6823c746d5f42e80dfdd3a167b68a6cf1a38e4868949aa3b61a9e1a65bb",
+        "dem": "6dcd6cb904d6861b20f78947ea470cda80006f0f0317bdc147f33a2e76d94b87",
+        "detectors": "4e4a9acced1714f4dbb659ce56d80f4c5295a8df6fb2f82e4c24313a3dbecf85",
+        "observables": "5dbb358c241f7e27c5c948a8a4f280cf99c73fef19d20c992baf0487a07e1ce8",
+        "num_qubits": 360,
+        "num_detectors": 759,
+        "num_observables": 8,
+        "elapsed_s": 1.0241626000206452
+      }
+    },
+    {
+      "rounds": 20,
+      "idle_error": 0.0002,
+      "incomplete_key_reused": true,
+      "incomplete_matches_direct": true,
+      "recovered_matches_direct": true,
+      "reused": {
+        "circuit": "aeadcec5075666a7999e5158e12fa50e06941d6cd8ad0593b2bf7a4174ddc3a9",
+        "dem": "68da792a2978587ac1ef2edff5ba5e4450510ad44422bad9edbdadef7263fcac",
+        "detectors": "2ed63ea6e1ad0b5cd2f1265ade1b936ff25ce4dea6bbd74fff5e5bad7421bebd",
+        "observables": "f092f4eec35d1069d79017c88001f8900eeb339dd6fabe3418107a0bec825683",
+        "num_qubits": 360,
+        "num_detectors": 759,
+        "num_observables": 8,
+        "elapsed_s": 1.1637313999817707
+      },
+      "direct": {
+        "circuit": "aeadcec5075666a7999e5158e12fa50e06941d6cd8ad0593b2bf7a4174ddc3a9",
+        "dem": "68da792a2978587ac1ef2edff5ba5e4450510ad44422bad9edbdadef7263fcac",
+        "detectors": "2ed63ea6e1ad0b5cd2f1265ade1b936ff25ce4dea6bbd74fff5e5bad7421bebd",
+        "observables": "f092f4eec35d1069d79017c88001f8900eeb339dd6fabe3418107a0bec825683",
+        "num_qubits": 360,
+        "num_detectors": 759,
+        "num_observables": 8,
+        "elapsed_s": 1.2748840999847744
+      },
+      "recovered": {
+        "circuit": "aeadcec5075666a7999e5158e12fa50e06941d6cd8ad0593b2bf7a4174ddc3a9",
+        "dem": "68da792a2978587ac1ef2edff5ba5e4450510ad44422bad9edbdadef7263fcac",
+        "detectors": "2ed63ea6e1ad0b5cd2f1265ade1b936ff25ce4dea6bbd74fff5e5bad7421bebd",
+        "observables": "f092f4eec35d1069d79017c88001f8900eeb339dd6fabe3418107a0bec825683",
+        "num_qubits": 360,
+        "num_detectors": 759,
+        "num_observables": 8,
+        "elapsed_s": 1.0039244999934454
+      }
+    }
+  ]
+}

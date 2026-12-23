@@ -1,0 +1,19 @@
+{
+  "status": "not_applicable_dependency_unavailable",
+  "official_cuda_q_dynamic_dem_executed": false,
+  "cudaq_env": {
+    "python": "3.11.11",
+    "cudaq_module": null,
+    "cudaq_qec_module": null,
+    "import_error": "ModuleNotFoundError: No module named 'cudaq_qec'"
+  },
+  "official_interface_checked": "https://nvidia.github.io/cudaqx/api/qec/python_api.html",
+  "required_native_objects": ["DemChunksSpec", "PhaseConnection", "SeamConnection", "dem_chunks_from_spec"],
+  "environment_policy": "No package installation or environment replacement was performed",
+  "completed_overlap_evaluation": {
+    "stim_circuit_repeat_extension": "Native five-round Circuit equality passed",
+    "stim_dem_instruction_splice": "Rejected because exact native cycle validation failed",
+    "scope": "Adapted Stim rule only; not a CUDA-Q Dynamic DEM result"
+  },
+  "conclusion": "No official Dynamic DEM or combination performance claim is made. The native dependency is absent from every checked CUDA-Q environment, so a common semantic execution task cannot be formed locally."
+}

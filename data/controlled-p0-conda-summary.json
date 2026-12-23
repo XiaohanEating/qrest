@@ -1,0 +1,286 @@
+{
+  "primary_environment": "C:\\Users\\lenovo\\.conda\\envs\\dac\\python.exe",
+  "fixed_pythonhashseed": "0",
+  "order_offsets": [
+    0,
+    1,
+    2
+  ],
+  "matching_unit": "project \u00d7 split \u00d7 access order full sequence",
+  "campaigns": [
+    {
+      "campaign": "conda-1",
+      "order_offset": 0,
+      "source_sha256": {
+        "experiments/tcad/controlled/sequence_variants.py": "2875ea25ae2d8ee7e624a9ec5ec0f8bb150cbe6f66bc545ec05bb9d93c519fda",
+        "experiments/tcad/controlled/study.py": "1245b0891d1706c88d5bc8298ede2d85e3e9d8662b62393b4480d298548335ca",
+        "research/tcad-incremental-2026-12-20/results/phase3/workload-manifest.json": "e117a6b6c0f8decf91510967647c628dd4190075baea11e30135afafd55f4097"
+      },
+      "environment": "3.11.17;stim=1.16.0;numpy=2.4.6;pymatching=2.4.0;quits=1.2.0;joblib=1.6.0;ldpc=2.4.1",
+      "methods": {
+        "static_isolation": {
+          "sequences": 8,
+          "requests": 320,
+          "rebuilds": 1008,
+          "artifacts_equal_requests": 320,
+          "total_s": 54.661570600030245,
+          "min_sequence_s": 2.8114567000593524,
+          "max_sequence_s": 10.895663200091803,
+          "sequence_s": {
+            "Quits-development-random": 9.144644100015284,
+            "Quits-development-revisit": 9.66199550012243,
+            "Quits-holdout-random": 9.724835699918913,
+            "Quits-holdout-revisit": 10.895663200091803,
+            "Stim-development-random": 3.6702996998501476,
+            "Stim-development-revisit": 4.046204699989175,
+            "Stim-holdout-random": 2.8114567000593524,
+            "Stim-holdout-revisit": 4.706470999983139
+          }
+        },
+        "finite_isolation": {
+          "sequences": 8,
+          "requests": 320,
+          "rebuilds": 1008,
+          "artifacts_equal_requests": 320,
+          "total_s": 56.39193000001251,
+          "min_sequence_s": 3.7477508999872953,
+          "max_sequence_s": 10.767403299978469,
+          "sequence_s": {
+            "Quits-development-random": 9.28043909999542,
+            "Quits-development-revisit": 9.979622899962123,
+            "Quits-holdout-random": 9.534404500067467,
+            "Quits-holdout-revisit": 10.767403299978469,
+            "Stim-development-random": 3.7477508999872953,
+            "Stim-development-revisit": 3.859127499948954,
+            "Stim-holdout-random": 4.579124399955617,
+            "Stim-holdout-revisit": 4.644057400117163
+          }
+        },
+        "joint_isolation": {
+          "sequences": 8,
+          "requests": 320,
+          "rebuilds": 1008,
+          "artifacts_equal_requests": 320,
+          "total_s": 55.993274600070436,
+          "min_sequence_s": 3.69774999996298,
+          "max_sequence_s": 10.440498000069056,
+          "sequence_s": {
+            "Quits-development-random": 9.028429600148229,
+            "Quits-development-revisit": 9.859197600075277,
+            "Quits-holdout-random": 9.977734599960968,
+            "Quits-holdout-revisit": 10.440498000069056,
+            "Stim-development-random": 3.69774999996298,
+            "Stim-development-revisit": 3.932955499883974,
+            "Stim-holdout-random": 4.451584599970374,
+            "Stim-holdout-revisit": 4.605124699999578
+          }
+        }
+      }
+    },
+    {
+      "campaign": "conda-2",
+      "order_offset": 1,
+      "source_sha256": {
+        "experiments/tcad/controlled/sequence_variants.py": "2875ea25ae2d8ee7e624a9ec5ec0f8bb150cbe6f66bc545ec05bb9d93c519fda",
+        "experiments/tcad/controlled/study.py": "1245b0891d1706c88d5bc8298ede2d85e3e9d8662b62393b4480d298548335ca",
+        "research/tcad-incremental-2026-12-20/results/phase3/workload-manifest.json": "e117a6b6c0f8decf91510967647c628dd4190075baea11e30135afafd55f4097"
+      },
+      "environment": "3.11.17;stim=1.16.0;numpy=2.4.6;pymatching=2.4.0;quits=1.2.0;joblib=1.6.0;ldpc=2.4.1",
+      "methods": {
+        "static_isolation": {
+          "sequences": 8,
+          "requests": 320,
+          "rebuilds": 1008,
+          "artifacts_equal_requests": 320,
+          "total_s": 57.83982890009065,
+          "min_sequence_s": 3.7179914999578614,
+          "max_sequence_s": 10.704045600054087,
+          "sequence_s": {
+            "Quits-development-random": 9.858391600108007,
+            "Quits-development-revisit": 10.272744299989427,
+            "Quits-holdout-random": 10.462232600024436,
+            "Quits-holdout-revisit": 10.704045600054087,
+            "Stim-development-random": 3.7179914999578614,
+            "Stim-development-revisit": 3.7289970998535864,
+            "Stim-holdout-random": 4.488439200096764,
+            "Stim-holdout-revisit": 4.606987000006484
+          }
+        },
+        "finite_isolation": {
+          "sequences": 8,
+          "requests": 320,
+          "rebuilds": 1008,
+          "artifacts_equal_requests": 320,
+          "total_s": 60.07290030023432,
+          "min_sequence_s": 3.9120095000835136,
+          "max_sequence_s": 11.41726909999852,
+          "sequence_s": {
+            "Quits-development-random": 10.320204299961915,
+            "Quits-development-revisit": 10.56266840005992,
+            "Quits-holdout-random": 10.77254870001343,
+            "Quits-holdout-revisit": 11.41726909999852,
+            "Stim-development-random": 3.9120095000835136,
+            "Stim-development-revisit": 4.02331360016251,
+            "Stim-holdout-random": 4.414606099919183,
+            "Stim-holdout-revisit": 4.65028060003533
+          }
+        },
+        "joint_isolation": {
+          "sequences": 8,
+          "requests": 320,
+          "rebuilds": 1008,
+          "artifacts_equal_requests": 320,
+          "total_s": 58.11882160039386,
+          "min_sequence_s": 3.8237860000808723,
+          "max_sequence_s": 10.645258499978809,
+          "sequence_s": {
+            "Quits-development-random": 9.935110400052508,
+            "Quits-development-revisit": 9.870483900012914,
+            "Quits-holdout-random": 10.645258499978809,
+            "Quits-holdout-revisit": 10.53247660008492,
+            "Stim-development-random": 3.8237860000808723,
+            "Stim-development-revisit": 4.00596180013963,
+            "Stim-holdout-random": 4.576818199973786,
+            "Stim-holdout-revisit": 4.728926200070418
+          }
+        }
+      }
+    },
+    {
+      "campaign": "conda-3",
+      "order_offset": 2,
+      "source_sha256": {
+        "experiments/tcad/controlled/sequence_variants.py": "2875ea25ae2d8ee7e624a9ec5ec0f8bb150cbe6f66bc545ec05bb9d93c519fda",
+        "experiments/tcad/controlled/study.py": "1245b0891d1706c88d5bc8298ede2d85e3e9d8662b62393b4480d298548335ca",
+        "research/tcad-incremental-2026-12-20/results/phase3/workload-manifest.json": "e117a6b6c0f8decf91510967647c628dd4190075baea11e30135afafd55f4097"
+      },
+      "environment": "3.11.17;stim=1.16.0;numpy=2.4.6;pymatching=2.4.0;quits=1.2.0;joblib=1.6.0;ldpc=2.4.1",
+      "methods": {
+        "static_isolation": {
+          "sequences": 8,
+          "requests": 320,
+          "rebuilds": 1008,
+          "artifacts_equal_requests": 320,
+          "total_s": 58.82988859992474,
+          "min_sequence_s": 3.842361300048651,
+          "max_sequence_s": 11.219113599741831,
+          "sequence_s": {
+            "Quits-development-random": 9.479899700265378,
+            "Quits-development-revisit": 10.315317200060235,
+            "Quits-holdout-random": 10.87376439984655,
+            "Quits-holdout-revisit": 11.219113599741831,
+            "Stim-development-random": 3.842361300048651,
+            "Stim-development-revisit": 3.9576972999202553,
+            "Stim-holdout-random": 4.5178099999029655,
+            "Stim-holdout-revisit": 4.623925100138877
+          }
+        },
+        "finite_isolation": {
+          "sequences": 8,
+          "requests": 320,
+          "rebuilds": 1008,
+          "artifacts_equal_requests": 320,
+          "total_s": 59.66030469990801,
+          "min_sequence_s": 3.77292679992388,
+          "max_sequence_s": 11.488417899992783,
+          "sequence_s": {
+            "Quits-development-random": 9.838782500155503,
+            "Quits-development-revisit": 10.59085029992275,
+            "Quits-holdout-random": 10.839584199973615,
+            "Quits-holdout-revisit": 11.488417899992783,
+            "Stim-development-random": 3.77292679992388,
+            "Stim-development-revisit": 3.9704417998727877,
+            "Stim-holdout-random": 4.431778000056511,
+            "Stim-holdout-revisit": 4.727523200010182
+          }
+        },
+        "joint_isolation": {
+          "sequences": 8,
+          "requests": 320,
+          "rebuilds": 1008,
+          "artifacts_equal_requests": 320,
+          "total_s": 58.3976405999274,
+          "min_sequence_s": 3.870730800059391,
+          "max_sequence_s": 11.32405429991195,
+          "sequence_s": {
+            "Quits-development-random": 9.055909499933477,
+            "Quits-development-revisit": 10.622359600063646,
+            "Quits-holdout-random": 10.471393799962243,
+            "Quits-holdout-revisit": 11.32405429991195,
+            "Stim-development-random": 3.916280499979621,
+            "Stim-development-revisit": 3.870730800059391,
+            "Stim-holdout-random": 4.328628200019011,
+            "Stim-holdout-revisit": 4.8082838999980595
+          }
+        }
+      }
+    }
+  ],
+  "pooled_ratios_to_static": {
+    "finite_isolation": {
+      "n_sequences": 24,
+      "geometric_mean": 1.0348612331201994,
+      "min": 0.9537647712087524,
+      "max": 1.6287373018616818,
+      "values": [
+        1.0148496757768743,
+        1.0328738923378373,
+        0.9804180547900636,
+        0.988228353083431,
+        1.0211021460019492,
+        0.9537647712087524,
+        1.6287373018616818,
+        0.9867387688426849,
+        1.0468446292850497,
+        1.0282226532272192,
+        1.0296606003567794,
+        1.0666312090393963,
+        1.052183551287799,
+        1.078926449237646,
+        0.9835503842458223,
+        1.0093973783795755,
+        1.037857235966334,
+        1.0267110641891755,
+        0.9968566359711254,
+        1.0240040621620186,
+        0.9819292110494939,
+        1.0032201805713614,
+        0.980957145199045,
+        1.0224047962775595
+      ]
+    },
+    "joint_isolation": {
+      "n_sequences": 24,
+      "geometric_mean": 1.0197728747655244,
+      "min": 0.9552748221249607,
+      "max": 1.5833729894813593,
+      "values": [
+        0.9872915229290485,
+        1.0204100798794977,
+        1.0260054676341899,
+        0.958225103725773,
+        1.0074790350537186,
+        0.972011005744345,
+        1.5833729894813593,
+        0.9784666048119867,
+        1.0077820807953766,
+        0.9608419728721441,
+        1.0174939620396077,
+        0.9839715742645658,
+        1.028454745021394,
+        1.074273241000085,
+        1.0196903636068229,
+        1.0264683186785122,
+        0.9552748221249607,
+        1.0297656770071615,
+        0.9629962002956414,
+        1.0093537425427739,
+        1.0192379618049021,
+        0.9780259849931887,
+        0.9581253306606481,
+        1.0398706284956143
+      ]
+    }
+  },
+  "source_workload_and_environment_hashes_identical": true
+}

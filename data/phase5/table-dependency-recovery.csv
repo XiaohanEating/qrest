@@ -1,0 +1,7 @@
+false_negatives,fn,fnr,fp,group,precision,recall,tp
+[],0,0.0,0,Stim:visible_declared,1.0,1.0,6
+"[['Quits', 'circuit', 'noise']]",1,0.1,0,Quits:visible_declared,1.0,0.9,9
+[],0,0.0,0,Stim:dynamic_trace,1.0,1.0,6
+[],0,0.0,0,Quits:dynamic_trace,1.0,1.0,10
+[],0,0.0,0,Stim:ours,1.0,1.0,6
+[],0,0.0,0,Quits:ours,1.0,1.0,10

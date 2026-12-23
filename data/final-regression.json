@@ -1,0 +1,36 @@
+{
+  "tcad": {
+    "command": [
+      "E:\\ISCAS OOPSLA ESOP\\.harness\\envs\\qldpc-submission-audit\\Scripts\\python.exe",
+      "-m",
+      "pytest",
+      "experiments/tcad",
+      "-q"
+    ],
+    "exit_code": 0,
+    "passed": 68,
+    "failed": 0,
+    "failed_tests": [],
+    "new_regressions": [],
+    "duration_seconds": 17.47,
+    "log": "final-tcad-regression.log"
+  },
+  "project": {
+    "command": [
+      "E:\\ISCAS OOPSLA ESOP\\.harness\\envs\\qldpc-submission-audit\\Scripts\\python.exe",
+      "-m",
+      "pytest",
+      "experiments",
+      "-q"
+    ],
+    "exit_code": 0,
+    "passed": 288,
+    "failed": 0,
+    "failed_tests": [],
+    "new_regressions": [],
+    "duration_seconds": 171.04,
+    "log": "final-project-regression.log"
+  },
+  "new_regressions": 0,
+  "known_project_failures": []
+}

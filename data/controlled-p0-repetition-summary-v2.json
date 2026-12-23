@@ -1,0 +1,357 @@
+{
+  "protocol_version": "frozen-source-v1",
+  "environment": "3.11.17;stim=1.16.0;numpy=2.4.6;pymatching=2.4.0;quits=1.2.0;joblib=1.6.0;ldpc=2.4.1",
+  "python": "3.11.17 (main, Oct  9 2026, 15:19:27) [MSC v.1944 64 bit (AMD64)]",
+  "fixed_pythonhashseed": "0",
+  "campaigns_in_pooled_repetition_summary": [
+    {
+      "campaign": "repetition-1",
+      "folder": "controlled-p0-repetition-1",
+      "order_offset": 0,
+      "source_sha256": {
+        "experiments/tcad/controlled/sequence_variants.py": "4caf8af4e7c5483a89a270a6957a212a67cd7141553489eaddb34f814f65e692",
+        "experiments/tcad/controlled/study.py": "1245b0891d1706c88d5bc8298ede2d85e3e9d8662b62393b4480d298548335ca",
+        "research/tcad-incremental-2026-12-20/results/phase3/workload-manifest.json": "e117a6b6c0f8decf91510967647c628dd4190075baea11e30135afafd55f4097"
+      },
+      "environment": "3.11.17;stim=1.16.0;numpy=2.4.6;pymatching=2.4.0;quits=1.2.0;joblib=1.6.0;ldpc=2.4.1",
+      "python": "3.11.17 (main, Oct  9 2026, 15:19:27) [MSC v.1944 64 bit (AMD64)]",
+      "methods": {
+        "static_isolation": {
+          "total_s": 86.92516199979582,
+          "min_s": 2.9435719999019057,
+          "max_s": 37.616510900028516,
+          "rebuilds": 1008,
+          "requests": 320,
+          "correct": 320,
+          "sequence_times": {
+            "Quits-development-random": 9.444019100046717,
+            "Quits-development-revisit": 37.616510900028516,
+            "Quits-holdout-random": 9.704647100006696,
+            "Quits-holdout-revisit": 10.392712799919536,
+            "Stim-development-random": 2.9435719999019057,
+            "Stim-development-revisit": 4.5337267999129836,
+            "Stim-holdout-random": 5.789831899950514,
+            "Stim-holdout-revisit": 6.5001414000289515
+          }
+        },
+        "finite_isolation": {
+          "total_s": 63.4583992997359,
+          "min_s": 4.645084499963559,
+          "max_s": 12.17448119999608,
+          "rebuilds": 1008,
+          "requests": 320,
+          "correct": 320,
+          "sequence_times": {
+            "Quits-development-random": 9.696458499965956,
+            "Quits-development-revisit": 12.17448119999608,
+            "Quits-holdout-random": 9.99049679999007,
+            "Quits-holdout-revisit": 10.365024399914546,
+            "Stim-development-random": 4.645084499963559,
+            "Stim-development-revisit": 4.795318199991016,
+            "Stim-holdout-random": 5.705455299903406,
+            "Stim-holdout-revisit": 6.086080400011269
+          }
+        },
+        "joint_isolation": {
+          "total_s": 79.5939294002601,
+          "min_s": 4.44933689996833,
+          "max_s": 27.79655920001096,
+          "rebuilds": 1008,
+          "requests": 320,
+          "correct": 320,
+          "sequence_times": {
+            "Quits-development-random": 10.023002100089798,
+            "Quits-development-revisit": 27.79655920001096,
+            "Quits-holdout-random": 9.616969100083224,
+            "Quits-holdout-revisit": 10.999406499991892,
+            "Stim-development-random": 4.44933689996833,
+            "Stim-development-revisit": 4.66150590009056,
+            "Stim-holdout-random": 5.774843300023349,
+            "Stim-holdout-revisit": 6.27230640000198
+          }
+        }
+      }
+    },
+    {
+      "campaign": "frozen-1",
+      "folder": "controlled-p0-frozen-1",
+      "order_offset": 0,
+      "source_sha256": {
+        "experiments/tcad/controlled/sequence_variants.py": "2875ea25ae2d8ee7e624a9ec5ec0f8bb150cbe6f66bc545ec05bb9d93c519fda",
+        "experiments/tcad/controlled/study.py": "1245b0891d1706c88d5bc8298ede2d85e3e9d8662b62393b4480d298548335ca",
+        "research/tcad-incremental-2026-12-20/results/phase3/workload-manifest.json": "e117a6b6c0f8decf91510967647c628dd4190075baea11e30135afafd55f4097"
+      },
+      "environment": "3.11.17;stim=1.16.0;numpy=2.4.6;pymatching=2.4.0;quits=1.2.0;joblib=1.6.0;ldpc=2.4.1",
+      "python": "3.11.17 (main, Oct  9 2026, 15:19:27) [MSC v.1944 64 bit (AMD64)]",
+      "methods": {
+        "static_isolation": {
+          "total_s": 65.28659070003778,
+          "min_s": 4.3182626001071185,
+          "max_s": 13.085272800031817,
+          "rebuilds": 1008,
+          "requests": 320,
+          "correct": 320,
+          "sequence_times": {
+            "Quits-development-random": 10.501159500039648,
+            "Quits-development-revisit": 9.831423899973743,
+            "Quits-holdout-random": 11.947486899996875,
+            "Quits-holdout-revisit": 13.085272800031817,
+            "Stim-development-random": 4.3182626001071185,
+            "Stim-development-revisit": 4.338937900000019,
+            "Stim-holdout-random": 4.622538999974495,
+            "Stim-holdout-revisit": 6.641508099914063
+          }
+        },
+        "finite_isolation": {
+          "total_s": 66.0175806999905,
+          "min_s": 4.600886000000173,
+          "max_s": 12.99495529991691,
+          "rebuilds": 1008,
+          "requests": 320,
+          "correct": 320,
+          "sequence_times": {
+            "Quits-development-random": 11.923913500009803,
+            "Quits-development-revisit": 10.395964899944374,
+            "Quits-holdout-random": 11.799062100006267,
+            "Quits-holdout-revisit": 12.99495529991691,
+            "Stim-development-random": 4.673660300060874,
+            "Stim-development-revisit": 4.600886000000173,
+            "Stim-holdout-random": 4.651283200073522,
+            "Stim-holdout-revisit": 4.97785539997858
+          }
+        },
+        "joint_isolation": {
+          "total_s": 64.8626528000168,
+          "min_s": 4.377940300124465,
+          "max_s": 12.31843609988573,
+          "rebuilds": 1008,
+          "requests": 320,
+          "correct": 320,
+          "sequence_times": {
+            "Quits-development-random": 9.728062400070485,
+            "Quits-development-revisit": 10.12704960006522,
+            "Quits-holdout-random": 12.31843609988573,
+            "Quits-holdout-revisit": 12.314299599966034,
+            "Stim-development-random": 4.377940300124465,
+            "Stim-development-revisit": 5.02966820000438,
+            "Stim-holdout-random": 4.735780199960573,
+            "Stim-holdout-revisit": 6.231416399939917
+          }
+        }
+      }
+    },
+    {
+      "campaign": "frozen-2-retry",
+      "folder": "controlled-p0-frozen-2-retry",
+      "order_offset": 1,
+      "source_sha256": {
+        "experiments/tcad/controlled/sequence_variants.py": "2875ea25ae2d8ee7e624a9ec5ec0f8bb150cbe6f66bc545ec05bb9d93c519fda",
+        "experiments/tcad/controlled/study.py": "1245b0891d1706c88d5bc8298ede2d85e3e9d8662b62393b4480d298548335ca",
+        "research/tcad-incremental-2026-12-20/results/phase3/workload-manifest.json": "e117a6b6c0f8decf91510967647c628dd4190075baea11e30135afafd55f4097"
+      },
+      "environment": "3.11.17;stim=1.16.0;numpy=2.4.6;pymatching=2.4.0;quits=1.2.0;joblib=1.6.0;ldpc=2.4.1",
+      "python": "3.11.17 (main, Oct  9 2026, 15:19:27) [MSC v.1944 64 bit (AMD64)]",
+      "methods": {
+        "static_isolation": {
+          "total_s": 56.254210500454064,
+          "min_s": 3.8608072000497486,
+          "max_s": 10.478594800079009,
+          "rebuilds": 1008,
+          "requests": 320,
+          "correct": 320,
+          "sequence_times": {
+            "Quits-development-random": 9.518569700070657,
+            "Quits-development-revisit": 9.610318200051552,
+            "Quits-holdout-random": 9.33407230002922,
+            "Quits-holdout-revisit": 10.478594800079009,
+            "Stim-development-random": 3.8608072000497486,
+            "Stim-development-revisit": 4.1304746001260355,
+            "Stim-holdout-random": 4.5612225999939255,
+            "Stim-holdout-revisit": 4.760151100053918
+          }
+        },
+        "finite_isolation": {
+          "total_s": 59.931429299671436,
+          "min_s": 3.8353922000096645,
+          "max_s": 10.985733899840852,
+          "rebuilds": 1008,
+          "requests": 320,
+          "correct": 320,
+          "sequence_times": {
+            "Quits-development-random": 10.694711700110929,
+            "Quits-development-revisit": 10.623654899944086,
+            "Quits-holdout-random": 10.263041499943938,
+            "Quits-holdout-revisit": 10.985733899840852,
+            "Stim-development-random": 3.8353922000096645,
+            "Stim-development-revisit": 4.064586299995426,
+            "Stim-holdout-random": 4.592724099959014,
+            "Stim-holdout-revisit": 4.871584699867526
+          }
+        },
+        "joint_isolation": {
+          "total_s": 57.21976649973658,
+          "min_s": 3.8681180999265052,
+          "max_s": 10.367253499833168,
+          "rebuilds": 1008,
+          "requests": 320,
+          "correct": 320,
+          "sequence_times": {
+            "Quits-development-random": 10.367253499833168,
+            "Quits-development-revisit": 8.920810099953087,
+            "Quits-holdout-random": 10.152385200111894,
+            "Quits-holdout-revisit": 10.31522369995946,
+            "Stim-development-random": 3.8681180999265052,
+            "Stim-development-revisit": 4.1253457000420894,
+            "Stim-holdout-random": 4.730085199902533,
+            "Stim-holdout-revisit": 4.740545000007842
+          }
+        }
+      }
+    },
+    {
+      "campaign": "frozen-3",
+      "folder": "controlled-p0-frozen-3",
+      "order_offset": 2,
+      "source_sha256": {
+        "experiments/tcad/controlled/sequence_variants.py": "2875ea25ae2d8ee7e624a9ec5ec0f8bb150cbe6f66bc545ec05bb9d93c519fda",
+        "experiments/tcad/controlled/study.py": "1245b0891d1706c88d5bc8298ede2d85e3e9d8662b62393b4480d298548335ca",
+        "research/tcad-incremental-2026-12-20/results/phase3/workload-manifest.json": "e117a6b6c0f8decf91510967647c628dd4190075baea11e30135afafd55f4097"
+      },
+      "environment": "3.11.17;stim=1.16.0;numpy=2.4.6;pymatching=2.4.0;quits=1.2.0;joblib=1.6.0;ldpc=2.4.1",
+      "python": "3.11.17 (main, Oct  9 2026, 15:19:27) [MSC v.1944 64 bit (AMD64)]",
+      "methods": {
+        "static_isolation": {
+          "total_s": 71.27814599988051,
+          "min_s": 3.9958965000114404,
+          "max_s": 23.649508300004527,
+          "rebuilds": 1008,
+          "requests": 320,
+          "correct": 320,
+          "sequence_times": {
+            "Quits-development-random": 9.70886340001016,
+            "Quits-development-revisit": 8.810654299973976,
+            "Quits-holdout-random": 23.649508300004527,
+            "Quits-holdout-revisit": 11.052559799980372,
+            "Stim-development-random": 3.9958965000114404,
+            "Stim-development-revisit": 4.2213510999281425,
+            "Stim-holdout-random": 4.807518300018273,
+            "Stim-holdout-revisit": 5.031794299953617
+          }
+        },
+        "finite_isolation": {
+          "total_s": 82.93319119990338,
+          "min_s": 4.026035399961984,
+          "max_s": 22.602258499944583,
+          "rebuilds": 1008,
+          "requests": 320,
+          "correct": 320,
+          "sequence_times": {
+            "Quits-development-random": 9.799716099834768,
+            "Quits-development-revisit": 10.878734500001883,
+            "Quits-holdout-random": 21.634910399996443,
+            "Quits-holdout-revisit": 22.602258499944583,
+            "Stim-development-random": 4.026035399961984,
+            "Stim-development-revisit": 4.26297440007329,
+            "Stim-holdout-random": 4.794808599981479,
+            "Stim-holdout-revisit": 4.933753300108947
+          }
+        },
+        "joint_isolation": {
+          "total_s": 65.00734870016458,
+          "min_s": 4.01451940019615,
+          "max_s": 15.862989099958213,
+          "rebuilds": 1008,
+          "requests": 320,
+          "correct": 320,
+          "sequence_times": {
+            "Quits-development-random": 10.333709500002442,
+            "Quits-development-revisit": 10.03506290007499,
+            "Quits-holdout-random": 15.862989099958213,
+            "Quits-holdout-revisit": 10.861165899957996,
+            "Stim-development-random": 4.01451940019615,
+            "Stim-development-revisit": 4.158935299928999,
+            "Stim-holdout-random": 4.647215300065,
+            "Stim-holdout-revisit": 5.093751299980795
+          }
+        }
+      }
+    }
+  ],
+  "excluded_or_context_only": [
+    {
+      "campaign": "repetition-2",
+      "reason": "seed or ordering mismatch"
+    },
+    {
+      "campaign": "repetition-1",
+      "reason": "earlier repetition used a different protocol-source hash; reported as separate context, excluded from frozen pooled ratio"
+    }
+  ],
+  "pooled_frozen_paired_ratios_to_static": {
+    "finite_isolation": {
+      "n_sequences": 24,
+      "geometric_mean": 1.0524448900368102,
+      "min": 0.7495067874784329,
+      "max": 2.044979525918034,
+      "values": [
+        1.1354854194877035,
+        1.0574220993534964,
+        0.9875769020520418,
+        0.9930977747659424,
+        1.082301085613677,
+        1.060371479389035,
+        1.0062182709760124,
+        0.7495067874784329,
+        1.123562892020588,
+        1.105442575240339,
+        1.0995245344212525,
+        1.0483976248187419,
+        0.9934171796924341,
+        0.9840482495332137,
+        1.006906371981304,
+        1.0234096770189387,
+        1.0093577070849007,
+        1.2347249284351125,
+        0.9148143853795176,
+        2.044979525918034,
+        1.0075424626114458,
+        1.0098601843722157,
+        0.9973562867068555,
+        0.9805156979796305
+      ]
+    },
+    "joint_isolation": {
+      "n_sequences": 24,
+      "geometric_mean": 0.99587640041718,
+      "min": 0.6707534422588894,
+      "max": 1.1591934053733193,
+      "values": [
+        0.9263798345348202,
+        1.030069469397232,
+        1.0310483035464932,
+        0.9410808462423567,
+        1.0138198404181964,
+        1.1591934053733193,
+        1.0244976191626944,
+        0.9382532259533867,
+        1.0891608536265918,
+        0.9282533537656676,
+        1.0876694409234555,
+        0.9844090640742864,
+        1.0018936195199446,
+        0.9987582782657011,
+        1.0370213459673798,
+        0.9958812021648107,
+        1.0643583161332386,
+        1.1389690888342574,
+        0.6707534422588894,
+        0.9826832965859442,
+        1.0046605061429035,
+        0.9852142599557269,
+        0.9666557691620925,
+        1.012313102709256
+      ]
+    }
+  },
+  "frozen_source_workload_hashes_identical": true
+}

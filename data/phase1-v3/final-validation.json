@@ -1,0 +1,80 @@
+{
+  "status": "phase_1_native_artifact_identity_repairs_passed",
+  "protocol": "research/tcad-incremental-2026-12-20/protocol-v3.md",
+  "independent_audit": "research/tcad-incremental-2026-12-20/phase1-revision-independent-audit.md",
+  "targeted_tests": {
+    "command": "PYTHONHASHSEED=0 PYTHONIOENCODING=utf-8 ../.harness/envs/qldpc-submission-audit/Scripts/python.exe -m pytest experiments/tcad -q",
+    "passed": 36,
+    "failed": 0
+  },
+  "main_trajectories": {
+    "campaigns": 5,
+    "paired_design_points": 18,
+    "end_to_end_runs": 36,
+    "acceptance_checks_passed": 14,
+    "acceptance_checks_total": 14,
+    "verification_checks": 705,
+    "raw_files": 183,
+    "native_stim_equality_for_circuit_and_dem": true,
+    "complete_inconsistent_runs": 0,
+    "precision_inconsistent_runs": 0,
+    "unresolved_hidden_inconsistent_runs": 0,
+    "missing_noise_stale_reuses": 5
+  },
+  "artifact_identity_verification": {
+    "script": "research/tcad-incremental-2026-12-20/scripts/verify_artifact_identity.py",
+    "status": "passed",
+    "checks": 95,
+    "raw_files": 39,
+    "pauli_inversion_identities": 6,
+    "unique_pauli_inversion_identities": 6,
+    "axis_transition_pairs": 4,
+    "axis_transition_end_to_end_runs": 8,
+    "axis_x_reference_output": true,
+    "axis_z_reference_output": false,
+    "axis_change_measurement_status": "built",
+    "repeat_and_revisit_status": "reused",
+    "tagged_dem_native_roundtrip": true,
+    "repeat_tags_change_identity": true,
+    "unrepresented_fallback_pairs": 3,
+    "unrepresented_fallback_end_to_end_runs": 6,
+    "unrepresented_fallback_inconsistent_runs": 0,
+    "unrepresented_nodes_per_run": 1,
+    "dynamic_conservative_nodes_per_run": 2,
+    "serializable_downstream_run_isolated_nodes_per_run": 1,
+    "unrelated_branch_shared_cache_entries": 1
+  },
+  "combined_verification": {
+    "independent_checks": 800,
+    "raw_files": 222,
+    "frozen_source_files": 18,
+    "frozen_historical_files": 43,
+    "total_paired_end_to_end_runs": 50
+  },
+  "full_project_regression": {
+    "command": "PYTHONHASHSEED=0 PYTHONIOENCODING=utf-8 ../.harness/envs/qldpc-submission-audit/Scripts/python.exe -m pytest experiments -q",
+    "passed": 254,
+    "failed": 2,
+    "warnings": 2,
+    "duration_seconds": 141.47,
+    "new_regressions": 0,
+    "failures": [
+      "experiments/test_artifact_hygiene.py::test_ci_uses_the_shared_comparator_rather_than_a_private_one",
+      "experiments/test_silent_error.py::test_stale_dem_does_not_move_aggregate_rate"
+    ]
+  },
+  "cache_format_version": 3,
+  "cache_key_version": 3,
+  "paper_modified": false,
+  "historical_batches_preserved": [
+    "results/phase1",
+    "results/phase1-v2",
+    "results/independent-audit",
+    "results/independent-revision-audit"
+  ],
+  "phase_2_requirements": [
+    "Direct no-cache Stim/PyMatching baseline with separate archive-cost accounting",
+    "Independent source-review, runtime-trace and configuration-intervention dependency ground truth",
+    "Formal comparisons use the version-3 verified executor"
+  ]
+}

@@ -1,0 +1,8 @@
+inconsistent_runs,method,runs,scientific_mismatches,total_wall_s
+0,direct_native,888,0,178.3102114998328
+0,full_rerun_materialized,142,0,67.48144240005058
+0,whole_configuration,142,0,60.91176969988737
+66,joblib_memory,142,1,12.039956900000107
+0,declared_dag,142,0,40.75787740020314
+0,dynamic_trace,142,0,65.41030930014676
+0,ours,888,0,307.61749580013566

@@ -1,0 +1,327 @@
+{
+  "project": "qecc_routing bivariate-bicycle circuit-level simulator",
+  "source": "third_party\\qecc_routing-4ef18121c39492414b85ff36b3a61c83f9ebf95f\\src_py\\bivariate-bicycle\\general.py",
+  "source_sha256": "371ce3cf46afbc54442bde12913c374ffd9327d3857166472111f0eaab2ff2a9",
+  "method": "original upstream Simulation class, with its million-iteration top-level loop excluded",
+  "environment": {
+    "python": "3.11.17 (main, Oct  9 2026, 15:19:27) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "stim": "1.16.0",
+    "numpy": "2.4.6"
+  },
+  "seed": 20261220,
+  "shots": 128,
+  "rounds": [
+    10,
+    20
+  ],
+  "routing_interval": 5,
+  "idle_error_levels": [
+    0.0002,
+    0.0005,
+    0.001
+  ],
+  "static_global_read_lines": [
+    491,
+    414,
+    422
+  ],
+  "records": [
+    {
+      "rounds": 10,
+      "idle_error": 0.0002,
+      "incomplete_key_reused": true,
+      "incomplete_matches_direct": true,
+      "recovered_matches_direct": true,
+      "reused": {
+        "circuit": "c4b121dd2e1729971ca6152b4e860cd59385d42bb7f77f8de7995a5bc98fa30c",
+        "dem": "ce285ab63102f3a70477365bc5b314a294b08376c531dd51a8609c70e7315683",
+        "detectors": "0d13fbb5129fe49190bd5679222f30812b181145cb1ca06852abe1c147dda64f",
+        "observables": "e134daeb98887d9ce13971ea974e9d620dadb18261cc051ba6d8c007f58ccd51",
+        "num_qubits": 360,
+        "num_detectors": 401,
+        "num_observables": 8,
+        "elapsed_s": 0.5938506000093184
+      },
+      "direct": {
+        "circuit": "c4b121dd2e1729971ca6152b4e860cd59385d42bb7f77f8de7995a5bc98fa30c",
+        "dem": "ce285ab63102f3a70477365bc5b314a294b08376c531dd51a8609c70e7315683",
+        "detectors": "0d13fbb5129fe49190bd5679222f30812b181145cb1ca06852abe1c147dda64f",
+        "observables": "e134daeb98887d9ce13971ea974e9d620dadb18261cc051ba6d8c007f58ccd51",
+        "num_qubits": 360,
+        "num_detectors": 401,
+        "num_observables": 8,
+        "elapsed_s": 0.5857074999948964
+      },
+      "recovered": {
+        "circuit": "c4b121dd2e1729971ca6152b4e860cd59385d42bb7f77f8de7995a5bc98fa30c",
+        "dem": "ce285ab63102f3a70477365bc5b314a294b08376c531dd51a8609c70e7315683",
+        "detectors": "0d13fbb5129fe49190bd5679222f30812b181145cb1ca06852abe1c147dda64f",
+        "observables": "e134daeb98887d9ce13971ea974e9d620dadb18261cc051ba6d8c007f58ccd51",
+        "num_qubits": 360,
+        "num_detectors": 401,
+        "num_observables": 8,
+        "elapsed_s": 0.5857074999948964
+      }
+    },
+    {
+      "rounds": 10,
+      "idle_error": 0.0005,
+      "incomplete_key_reused": true,
+      "incomplete_matches_direct": false,
+      "recovered_matches_direct": true,
+      "reused": {
+        "circuit": "c4b121dd2e1729971ca6152b4e860cd59385d42bb7f77f8de7995a5bc98fa30c",
+        "dem": "ce285ab63102f3a70477365bc5b314a294b08376c531dd51a8609c70e7315683",
+        "detectors": "0d13fbb5129fe49190bd5679222f30812b181145cb1ca06852abe1c147dda64f",
+        "observables": "e134daeb98887d9ce13971ea974e9d620dadb18261cc051ba6d8c007f58ccd51",
+        "num_qubits": 360,
+        "num_detectors": 401,
+        "num_observables": 8,
+        "elapsed_s": 0.5938506000093184
+      },
+      "direct": {
+        "circuit": "61bef3108c9ac12456186bf07074c02cd418afb24d1f685693819e98cabad9d8",
+        "dem": "bdc5edbc988d19569baf7958e040daf73f6fede948dc637b52de04c2c7b66631",
+        "detectors": "cb131587d83042f5b2abd9b6085798b237b373b8c457cdbf4f00e64b3f482a50",
+        "observables": "197338c3fbaa6c4ab27c38f798d21e9cece52f38bddf7db210ef65ca5e7b0bf7",
+        "num_qubits": 360,
+        "num_detectors": 401,
+        "num_observables": 8,
+        "elapsed_s": 0.57222269999329
+      },
+      "recovered": {
+        "circuit": "61bef3108c9ac12456186bf07074c02cd418afb24d1f685693819e98cabad9d8",
+        "dem": "bdc5edbc988d19569baf7958e040daf73f6fede948dc637b52de04c2c7b66631",
+        "detectors": "cb131587d83042f5b2abd9b6085798b237b373b8c457cdbf4f00e64b3f482a50",
+        "observables": "197338c3fbaa6c4ab27c38f798d21e9cece52f38bddf7db210ef65ca5e7b0bf7",
+        "num_qubits": 360,
+        "num_detectors": 401,
+        "num_observables": 8,
+        "elapsed_s": 0.57222269999329
+      }
+    },
+    {
+      "rounds": 10,
+      "idle_error": 0.001,
+      "incomplete_key_reused": true,
+      "incomplete_matches_direct": false,
+      "recovered_matches_direct": true,
+      "reused": {
+        "circuit": "c4b121dd2e1729971ca6152b4e860cd59385d42bb7f77f8de7995a5bc98fa30c",
+        "dem": "ce285ab63102f3a70477365bc5b314a294b08376c531dd51a8609c70e7315683",
+        "detectors": "0d13fbb5129fe49190bd5679222f30812b181145cb1ca06852abe1c147dda64f",
+        "observables": "e134daeb98887d9ce13971ea974e9d620dadb18261cc051ba6d8c007f58ccd51",
+        "num_qubits": 360,
+        "num_detectors": 401,
+        "num_observables": 8,
+        "elapsed_s": 0.5938506000093184
+      },
+      "direct": {
+        "circuit": "6fd181e096a6ced1eb30d0bfd11839fd61334eafdf52fa05895006cb421fd2a9",
+        "dem": "6a59b6dcee550f4ea91586952bfa9b83182ef3510b50dc4f4f64d0216de14b00",
+        "detectors": "212289e5caf98ae6dd05e265f0afb0178fb46dde8378cb9d72e0adbb46809487",
+        "observables": "68ecc0d506df42a1cf49173adb95c96409937bd2cb65d7fdf0863c67a0b885b6",
+        "num_qubits": 360,
+        "num_detectors": 401,
+        "num_observables": 8,
+        "elapsed_s": 0.6087160999886692
+      },
+      "recovered": {
+        "circuit": "6fd181e096a6ced1eb30d0bfd11839fd61334eafdf52fa05895006cb421fd2a9",
+        "dem": "6a59b6dcee550f4ea91586952bfa9b83182ef3510b50dc4f4f64d0216de14b00",
+        "detectors": "212289e5caf98ae6dd05e265f0afb0178fb46dde8378cb9d72e0adbb46809487",
+        "observables": "68ecc0d506df42a1cf49173adb95c96409937bd2cb65d7fdf0863c67a0b885b6",
+        "num_qubits": 360,
+        "num_detectors": 401,
+        "num_observables": 8,
+        "elapsed_s": 0.6087160999886692
+      }
+    },
+    {
+      "rounds": 10,
+      "idle_error": 0.0002,
+      "incomplete_key_reused": true,
+      "incomplete_matches_direct": true,
+      "recovered_matches_direct": true,
+      "reused": {
+        "circuit": "c4b121dd2e1729971ca6152b4e860cd59385d42bb7f77f8de7995a5bc98fa30c",
+        "dem": "ce285ab63102f3a70477365bc5b314a294b08376c531dd51a8609c70e7315683",
+        "detectors": "0d13fbb5129fe49190bd5679222f30812b181145cb1ca06852abe1c147dda64f",
+        "observables": "e134daeb98887d9ce13971ea974e9d620dadb18261cc051ba6d8c007f58ccd51",
+        "num_qubits": 360,
+        "num_detectors": 401,
+        "num_observables": 8,
+        "elapsed_s": 0.5938506000093184
+      },
+      "direct": {
+        "circuit": "c4b121dd2e1729971ca6152b4e860cd59385d42bb7f77f8de7995a5bc98fa30c",
+        "dem": "ce285ab63102f3a70477365bc5b314a294b08376c531dd51a8609c70e7315683",
+        "detectors": "0d13fbb5129fe49190bd5679222f30812b181145cb1ca06852abe1c147dda64f",
+        "observables": "e134daeb98887d9ce13971ea974e9d620dadb18261cc051ba6d8c007f58ccd51",
+        "num_qubits": 360,
+        "num_detectors": 401,
+        "num_observables": 8,
+        "elapsed_s": 0.6146788999903947
+      },
+      "recovered": {
+        "circuit": "c4b121dd2e1729971ca6152b4e860cd59385d42bb7f77f8de7995a5bc98fa30c",
+        "dem": "ce285ab63102f3a70477365bc5b314a294b08376c531dd51a8609c70e7315683",
+        "detectors": "0d13fbb5129fe49190bd5679222f30812b181145cb1ca06852abe1c147dda64f",
+        "observables": "e134daeb98887d9ce13971ea974e9d620dadb18261cc051ba6d8c007f58ccd51",
+        "num_qubits": 360,
+        "num_detectors": 401,
+        "num_observables": 8,
+        "elapsed_s": 0.5857074999948964
+      }
+    },
+    {
+      "rounds": 20,
+      "idle_error": 0.0002,
+      "incomplete_key_reused": true,
+      "incomplete_matches_direct": true,
+      "recovered_matches_direct": true,
+      "reused": {
+        "circuit": "aeadcec5075666a7999e5158e12fa50e06941d6cd8ad0593b2bf7a4174ddc3a9",
+        "dem": "68da792a2978587ac1ef2edff5ba5e4450510ad44422bad9edbdadef7263fcac",
+        "detectors": "2ed63ea6e1ad0b5cd2f1265ade1b936ff25ce4dea6bbd74fff5e5bad7421bebd",
+        "observables": "f092f4eec35d1069d79017c88001f8900eeb339dd6fabe3418107a0bec825683",
+        "num_qubits": 360,
+        "num_detectors": 759,
+        "num_observables": 8,
+        "elapsed_s": 1.0816030999994837
+      },
+      "direct": {
+        "circuit": "aeadcec5075666a7999e5158e12fa50e06941d6cd8ad0593b2bf7a4174ddc3a9",
+        "dem": "68da792a2978587ac1ef2edff5ba5e4450510ad44422bad9edbdadef7263fcac",
+        "detectors": "2ed63ea6e1ad0b5cd2f1265ade1b936ff25ce4dea6bbd74fff5e5bad7421bebd",
+        "observables": "f092f4eec35d1069d79017c88001f8900eeb339dd6fabe3418107a0bec825683",
+        "num_qubits": 360,
+        "num_detectors": 759,
+        "num_observables": 8,
+        "elapsed_s": 1.0934157999872696
+      },
+      "recovered": {
+        "circuit": "aeadcec5075666a7999e5158e12fa50e06941d6cd8ad0593b2bf7a4174ddc3a9",
+        "dem": "68da792a2978587ac1ef2edff5ba5e4450510ad44422bad9edbdadef7263fcac",
+        "detectors": "2ed63ea6e1ad0b5cd2f1265ade1b936ff25ce4dea6bbd74fff5e5bad7421bebd",
+        "observables": "f092f4eec35d1069d79017c88001f8900eeb339dd6fabe3418107a0bec825683",
+        "num_qubits": 360,
+        "num_detectors": 759,
+        "num_observables": 8,
+        "elapsed_s": 1.0934157999872696
+      }
+    },
+    {
+      "rounds": 20,
+      "idle_error": 0.0005,
+      "incomplete_key_reused": true,
+      "incomplete_matches_direct": false,
+      "recovered_matches_direct": true,
+      "reused": {
+        "circuit": "aeadcec5075666a7999e5158e12fa50e06941d6cd8ad0593b2bf7a4174ddc3a9",
+        "dem": "68da792a2978587ac1ef2edff5ba5e4450510ad44422bad9edbdadef7263fcac",
+        "detectors": "2ed63ea6e1ad0b5cd2f1265ade1b936ff25ce4dea6bbd74fff5e5bad7421bebd",
+        "observables": "f092f4eec35d1069d79017c88001f8900eeb339dd6fabe3418107a0bec825683",
+        "num_qubits": 360,
+        "num_detectors": 759,
+        "num_observables": 8,
+        "elapsed_s": 1.0816030999994837
+      },
+      "direct": {
+        "circuit": "9a66c14fdf8e62d9d5469b6e8a49b675fe294b59abb0e28928a365678a96724a",
+        "dem": "482b86511d7ae71343337a5b13098f308a2d70933ad1e904ffb8deea549d7169",
+        "detectors": "299da8368d316c34ea35d2e9f2865dae2b39043454d824c30ac6b0333c76aaaa",
+        "observables": "3bcf7939ba95ffe5526a04e8d29dc2dec71279f9fd5989ba86071af547e0e5f8",
+        "num_qubits": 360,
+        "num_detectors": 759,
+        "num_observables": 8,
+        "elapsed_s": 1.0865898000192828
+      },
+      "recovered": {
+        "circuit": "9a66c14fdf8e62d9d5469b6e8a49b675fe294b59abb0e28928a365678a96724a",
+        "dem": "482b86511d7ae71343337a5b13098f308a2d70933ad1e904ffb8deea549d7169",
+        "detectors": "299da8368d316c34ea35d2e9f2865dae2b39043454d824c30ac6b0333c76aaaa",
+        "observables": "3bcf7939ba95ffe5526a04e8d29dc2dec71279f9fd5989ba86071af547e0e5f8",
+        "num_qubits": 360,
+        "num_detectors": 759,
+        "num_observables": 8,
+        "elapsed_s": 1.0865898000192828
+      }
+    },
+    {
+      "rounds": 20,
+      "idle_error": 0.001,
+      "incomplete_key_reused": true,
+      "incomplete_matches_direct": false,
+      "recovered_matches_direct": true,
+      "reused": {
+        "circuit": "aeadcec5075666a7999e5158e12fa50e06941d6cd8ad0593b2bf7a4174ddc3a9",
+        "dem": "68da792a2978587ac1ef2edff5ba5e4450510ad44422bad9edbdadef7263fcac",
+        "detectors": "2ed63ea6e1ad0b5cd2f1265ade1b936ff25ce4dea6bbd74fff5e5bad7421bebd",
+        "observables": "f092f4eec35d1069d79017c88001f8900eeb339dd6fabe3418107a0bec825683",
+        "num_qubits": 360,
+        "num_detectors": 759,
+        "num_observables": 8,
+        "elapsed_s": 1.0816030999994837
+      },
+      "direct": {
+        "circuit": "1178b6823c746d5f42e80dfdd3a167b68a6cf1a38e4868949aa3b61a9e1a65bb",
+        "dem": "6dcd6cb904d6861b20f78947ea470cda80006f0f0317bdc147f33a2e76d94b87",
+        "detectors": "4e4a9acced1714f4dbb659ce56d80f4c5295a8df6fb2f82e4c24313a3dbecf85",
+        "observables": "5dbb358c241f7e27c5c948a8a4f280cf99c73fef19d20c992baf0487a07e1ce8",
+        "num_qubits": 360,
+        "num_detectors": 759,
+        "num_observables": 8,
+        "elapsed_s": 1.1257445999945048
+      },
+      "recovered": {
+        "circuit": "1178b6823c746d5f42e80dfdd3a167b68a6cf1a38e4868949aa3b61a9e1a65bb",
+        "dem": "6dcd6cb904d6861b20f78947ea470cda80006f0f0317bdc147f33a2e76d94b87",
+        "detectors": "4e4a9acced1714f4dbb659ce56d80f4c5295a8df6fb2f82e4c24313a3dbecf85",
+        "observables": "5dbb358c241f7e27c5c948a8a4f280cf99c73fef19d20c992baf0487a07e1ce8",
+        "num_qubits": 360,
+        "num_detectors": 759,
+        "num_observables": 8,
+        "elapsed_s": 1.1257445999945048
+      }
+    },
+    {
+      "rounds": 20,
+      "idle_error": 0.0002,
+      "incomplete_key_reused": true,
+      "incomplete_matches_direct": true,
+      "recovered_matches_direct": true,
+      "reused": {
+        "circuit": "aeadcec5075666a7999e5158e12fa50e06941d6cd8ad0593b2bf7a4174ddc3a9",
+        "dem": "68da792a2978587ac1ef2edff5ba5e4450510ad44422bad9edbdadef7263fcac",
+        "detectors": "2ed63ea6e1ad0b5cd2f1265ade1b936ff25ce4dea6bbd74fff5e5bad7421bebd",
+        "observables": "f092f4eec35d1069d79017c88001f8900eeb339dd6fabe3418107a0bec825683",
+        "num_qubits": 360,
+        "num_detectors": 759,
+        "num_observables": 8,
+        "elapsed_s": 1.0816030999994837
+      },
+      "direct": {
+        "circuit": "aeadcec5075666a7999e5158e12fa50e06941d6cd8ad0593b2bf7a4174ddc3a9",
+        "dem": "68da792a2978587ac1ef2edff5ba5e4450510ad44422bad9edbdadef7263fcac",
+        "detectors": "2ed63ea6e1ad0b5cd2f1265ade1b936ff25ce4dea6bbd74fff5e5bad7421bebd",
+        "observables": "f092f4eec35d1069d79017c88001f8900eeb339dd6fabe3418107a0bec825683",
+        "num_qubits": 360,
+        "num_detectors": 759,
+        "num_observables": 8,
+        "elapsed_s": 1.0533512000110932
+      },
+      "recovered": {
+        "circuit": "aeadcec5075666a7999e5158e12fa50e06941d6cd8ad0593b2bf7a4174ddc3a9",
+        "dem": "68da792a2978587ac1ef2edff5ba5e4450510ad44422bad9edbdadef7263fcac",
+        "detectors": "2ed63ea6e1ad0b5cd2f1265ade1b936ff25ce4dea6bbd74fff5e5bad7421bebd",
+        "observables": "f092f4eec35d1069d79017c88001f8900eeb339dd6fabe3418107a0bec825683",
+        "num_qubits": 360,
+        "num_detectors": 759,
+        "num_observables": 8,
+        "elapsed_s": 1.0934157999872696
+      }
+    }
+  ]
+}

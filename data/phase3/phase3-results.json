@@ -1,0 +1,5549 @@
+{
+  "metadata": {
+    "protocol": "research/tcad-incremental-2026-12-20/phase3-protocol.md",
+    "protocol_sha256": "489cc8b975f2014304dc1f45cddd2b20ebea7ee918a5afa14dd3b42a9e16c554",
+    "environment": {
+      "python": "3.11.17 (main, Oct  9 2026, 15:19:27) [MSC v.1944 64 bit (AMD64)]",
+      "platform": "Windows-10-10.0.26300-SP0",
+      "packages": {
+        "numpy": "2.4.6",
+        "scipy": "1.17.1",
+        "stim": "1.16.0",
+        "pymatching": "2.4.0",
+        "quits": "1.2.0"
+      }
+    },
+    "source_files": [
+      {
+        "path": "experiments/tcad/conftest.py",
+        "sha256": "af71d4612a7dc9ab0e219f364484fa15be05932ac66eb19dfdda42eb8ac13271"
+      },
+      {
+        "path": "experiments/tcad/run_phase1.py",
+        "sha256": "7c0f6fffb1c43533f6e36841a98962e82441b36dec5639540e7ad1d4203e56de"
+      },
+      {
+        "path": "experiments/tcad/run_phase2.py",
+        "sha256": "1f971e70d969b2a0f2c31a116e76a7d0a139730921a7ccdb5e239533773994cc"
+      },
+      {
+        "path": "experiments/tcad/run_phase3.py",
+        "sha256": "6686dedb9896b6d011a68ec3a0877ab29071454fccbc2546bd37b7536bcee75c"
+      },
+      {
+        "path": "experiments/tcad/test_artifact_identity.py",
+        "sha256": "1ca76f72b8a5a39ff747edb3049578dd7129191f6fca49ebfcc9054c51284f47"
+      },
+      {
+        "path": "experiments/tcad/test_design.py",
+        "sha256": "92b58e80a178f17ddbe490f6a7a85e9ba0e71506fd11d5ba08b0d1f40b697123"
+      },
+      {
+        "path": "experiments/tcad/test_engine.py",
+        "sha256": "9a9d9e07a12d10d844b7996b5abad374be0ca7a807e2b429d84a5d68ef6ae077"
+      },
+      {
+        "path": "experiments/tcad/test_phase2_baselines.py",
+        "sha256": "31bcb8e389eccd985f8fb6ec6a2bd71eaaa42f1228a56e9ad161f26940d78ee0"
+      },
+      {
+        "path": "experiments/tcad/test_quits_workflow.py",
+        "sha256": "be1385c970688378b675d6697cde198be5060413b81fe1b65b128a0c87fa8d96"
+      },
+      {
+        "path": "experiments/tcad/test_serialization.py",
+        "sha256": "8bcb6235759adcb1a13dfa195de5ac1c8457fa89727d3f6c718820923af3bf2d"
+      },
+      {
+        "path": "experiments/tcad/test_stim_memory.py",
+        "sha256": "11d55d4ddc097282b378caf78b3b7aca838c25ecd0eb96b6830258c36424c966"
+      },
+      {
+        "path": "research/tcad-incremental-2026-12-20/scripts/verify_phase3.py",
+        "sha256": "a7a32ba26c5813e642ebc88644863cb5cc6bc4b53f6537c09d44f8377052c1c1"
+      },
+      {
+        "path": "src/tcad_incremental/__init__.py",
+        "sha256": "1182da729dcee3ef4d977c4037b71768068dd5234dee7f2906597cfbc752e2f4"
+      },
+      {
+        "path": "src/tcad_incremental/baselines/__init__.py",
+        "sha256": "c8ced59bc708004f73af8332b34733ca8a5e100710ab32b2a1262910a7b86505"
+      },
+      {
+        "path": "src/tcad_incremental/baselines/dem_segments.py",
+        "sha256": "075c4fcde4a6ba580c808333fe6503ae42082e1f95cf503e77236cd7f323baa4"
+      },
+      {
+        "path": "src/tcad_incremental/baselines/dynamic.py",
+        "sha256": "38da3ab55bb3914b1cac13eca22d82f03d07b2ef0854c68bd2ab941c33f86f0e"
+      },
+      {
+        "path": "src/tcad_incremental/baselines/joblib_memory.py",
+        "sha256": "deeb10e7f4b0114ce85a76521ac3699fbc201954842d4ab4989a4831614efa04"
+      },
+      {
+        "path": "src/tcad_incremental/baselines/native.py",
+        "sha256": "d392e6143f74900513678e3c5166071b5422b39a502468018f34a739817f2365"
+      },
+      {
+        "path": "src/tcad_incremental/baselines/sinter_native.py",
+        "sha256": "b3d6fde63beb54edaac21434a656c17b30c7554d05cde4b27fd95e8902247735"
+      },
+      {
+        "path": "src/tcad_incremental/design.py",
+        "sha256": "27dea3b9ccacd3ce8d60eded321ea70d89d81f368cf2af51c615db1d70ee968b"
+      },
+      {
+        "path": "src/tcad_incremental/engine.py",
+        "sha256": "eeef30a29981b9603e9538e32b7382ff6f7b3ac741d161f84e8c594da0cb1d11"
+      },
+      {
+        "path": "src/tcad_incremental/errors.py",
+        "sha256": "5cd8c4b1f826c0e2a25b271108a9605df7b6b3bad9a2527e8f22377ed2b59036"
+      },
+      {
+        "path": "src/tcad_incremental/evidence.py",
+        "sha256": "4bb8b2a936334b349ec21586a04fa20d6698bf268417a24aeec081af8faa7973"
+      },
+      {
+        "path": "src/tcad_incremental/metrics.py",
+        "sha256": "62d445b0b3738cc501070008190e8117b270fc8a62d6e7de9297711e15c81287"
+      },
+      {
+        "path": "src/tcad_incremental/serialization.py",
+        "sha256": "524935d43b633af9ab6d3b394fad7ba1303fefbb9ec374aab320d5bab9102aff"
+      },
+      {
+        "path": "src/tcad_incremental/stim_codec.py",
+        "sha256": "461d6156a4cbb79dbaf2da5090cd151a81a01aa242b2c2e8c4b314c46cdb11ed"
+      },
+      {
+        "path": "src/tcad_incremental/store.py",
+        "sha256": "42fc424496237bc6fd57fab322331887efb6eb9fbca3917b0f595c0cd1248b90"
+      },
+      {
+        "path": "src/tcad_incremental/workflows/__init__.py",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "src/tcad_incremental/workflows/quits_memory.py",
+        "sha256": "0cad73ded0ba8f28171481868a0e7f89200b5db635e6d6456c9b0b8b6a29600f"
+      },
+      {
+        "path": "src/tcad_incremental/workflows/stim_memory.py",
+        "sha256": "9e951122d5ab74b3a827e78b92c21f629149f5584cd6951d2f17056aa8dc7022"
+      }
+    ],
+    "split_rule": "Stim distance 5 and Quits QLP held out by physical structure"
+  },
+  "design": {
+    "designs": [
+      {
+        "id": "stim-a5d7731e0cab6d34",
+        "project": "Stim",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "distance": 3,
+          "rounds": 2,
+          "physical_error_rate": 0.0001,
+          "decompose_errors": true,
+          "shots": 256,
+          "sampler_seed": 7
+        },
+        "legal_reason": "Stim rotated surface-code generator legal domain"
+      },
+      {
+        "id": "stim-7bfe837d5c18387f",
+        "project": "Stim",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "distance": 3,
+          "rounds": 2,
+          "physical_error_rate": 0.0001,
+          "decompose_errors": true,
+          "shots": 1024,
+          "sampler_seed": 7
+        },
+        "legal_reason": "Stim rotated surface-code generator legal domain"
+      },
+      {
+        "id": "stim-841acccad1cf2333",
+        "project": "Stim",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "distance": 3,
+          "rounds": 2,
+          "physical_error_rate": 0.001,
+          "decompose_errors": true,
+          "shots": 256,
+          "sampler_seed": 7
+        },
+        "legal_reason": "Stim rotated surface-code generator legal domain"
+      },
+      {
+        "id": "stim-bc899b071ea05be2",
+        "project": "Stim",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "distance": 3,
+          "rounds": 2,
+          "physical_error_rate": 0.001,
+          "decompose_errors": true,
+          "shots": 1024,
+          "sampler_seed": 7
+        },
+        "legal_reason": "Stim rotated surface-code generator legal domain"
+      },
+      {
+        "id": "stim-7a24114930509f3d",
+        "project": "Stim",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "distance": 3,
+          "rounds": 2,
+          "physical_error_rate": 0.0123456789,
+          "decompose_errors": true,
+          "shots": 256,
+          "sampler_seed": 7
+        },
+        "legal_reason": "Stim rotated surface-code generator legal domain"
+      },
+      {
+        "id": "stim-f10013c6f24d089e",
+        "project": "Stim",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "distance": 3,
+          "rounds": 2,
+          "physical_error_rate": 0.0123456789,
+          "decompose_errors": true,
+          "shots": 1024,
+          "sampler_seed": 7
+        },
+        "legal_reason": "Stim rotated surface-code generator legal domain"
+      },
+      {
+        "id": "stim-64983ee341c87217",
+        "project": "Stim",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "distance": 3,
+          "rounds": 2,
+          "physical_error_rate": 0.05,
+          "decompose_errors": true,
+          "shots": 256,
+          "sampler_seed": 7
+        },
+        "legal_reason": "Stim rotated surface-code generator legal domain"
+      },
+      {
+        "id": "stim-0a0b3e1b5a07d427",
+        "project": "Stim",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "distance": 3,
+          "rounds": 2,
+          "physical_error_rate": 0.05,
+          "decompose_errors": true,
+          "shots": 1024,
+          "sampler_seed": 7
+        },
+        "legal_reason": "Stim rotated surface-code generator legal domain"
+      },
+      {
+        "id": "stim-bd1e8d93056ac936",
+        "project": "Stim",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "distance": 3,
+          "rounds": 3,
+          "physical_error_rate": 0.0001,
+          "decompose_errors": true,
+          "shots": 256,
+          "sampler_seed": 7
+        },
+        "legal_reason": "Stim rotated surface-code generator legal domain"
+      },
+      {
+        "id": "stim-46106a3bdb743249",
+        "project": "Stim",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "distance": 3,
+          "rounds": 3,
+          "physical_error_rate": 0.0001,
+          "decompose_errors": true,
+          "shots": 1024,
+          "sampler_seed": 7
+        },
+        "legal_reason": "Stim rotated surface-code generator legal domain"
+      },
+      {
+        "id": "stim-fb46b5824c3cf69c",
+        "project": "Stim",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "distance": 3,
+          "rounds": 3,
+          "physical_error_rate": 0.001,
+          "decompose_errors": true,
+          "shots": 256,
+          "sampler_seed": 7
+        },
+        "legal_reason": "Stim rotated surface-code generator legal domain"
+      },
+      {
+        "id": "stim-ef2874faba608eba",
+        "project": "Stim",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "distance": 3,
+          "rounds": 3,
+          "physical_error_rate": 0.001,
+          "decompose_errors": true,
+          "shots": 1024,
+          "sampler_seed": 7
+        },
+        "legal_reason": "Stim rotated surface-code generator legal domain"
+      },
+      {
+        "id": "stim-d7387f443c3b3f2e",
+        "project": "Stim",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "distance": 3,
+          "rounds": 3,
+          "physical_error_rate": 0.0123456789,
+          "decompose_errors": true,
+          "shots": 256,
+          "sampler_seed": 7
+        },
+        "legal_reason": "Stim rotated surface-code generator legal domain"
+      },
+      {
+        "id": "stim-db5f8caf024a4e03",
+        "project": "Stim",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "distance": 3,
+          "rounds": 3,
+          "physical_error_rate": 0.0123456789,
+          "decompose_errors": true,
+          "shots": 1024,
+          "sampler_seed": 7
+        },
+        "legal_reason": "Stim rotated surface-code generator legal domain"
+      },
+      {
+        "id": "stim-84c56ddd22a97165",
+        "project": "Stim",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "distance": 3,
+          "rounds": 3,
+          "physical_error_rate": 0.05,
+          "decompose_errors": true,
+          "shots": 256,
+          "sampler_seed": 7
+        },
+        "legal_reason": "Stim rotated surface-code generator legal domain"
+      },
+      {
+        "id": "stim-01c976b8be115bc2",
+        "project": "Stim",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "distance": 3,
+          "rounds": 3,
+          "physical_error_rate": 0.05,
+          "decompose_errors": true,
+          "shots": 1024,
+          "sampler_seed": 7
+        },
+        "legal_reason": "Stim rotated surface-code generator legal domain"
+      },
+      {
+        "id": "stim-0254f4037eae879d",
+        "project": "Stim",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "distance": 3,
+          "rounds": 5,
+          "physical_error_rate": 0.0001,
+          "decompose_errors": true,
+          "shots": 256,
+          "sampler_seed": 7
+        },
+        "legal_reason": "Stim rotated surface-code generator legal domain"
+      },
+      {
+        "id": "stim-10e9ba58147893b0",
+        "project": "Stim",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "distance": 3,
+          "rounds": 5,
+          "physical_error_rate": 0.0001,
+          "decompose_errors": true,
+          "shots": 1024,
+          "sampler_seed": 7
+        },
+        "legal_reason": "Stim rotated surface-code generator legal domain"
+      },
+      {
+        "id": "stim-a9c3553113dedb70",
+        "project": "Stim",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "distance": 3,
+          "rounds": 5,
+          "physical_error_rate": 0.001,
+          "decompose_errors": true,
+          "shots": 256,
+          "sampler_seed": 7
+        },
+        "legal_reason": "Stim rotated surface-code generator legal domain"
+      },
+      {
+        "id": "stim-ad108635b9439352",
+        "project": "Stim",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "distance": 3,
+          "rounds": 5,
+          "physical_error_rate": 0.001,
+          "decompose_errors": true,
+          "shots": 1024,
+          "sampler_seed": 7
+        },
+        "legal_reason": "Stim rotated surface-code generator legal domain"
+      },
+      {
+        "id": "stim-16a34e5082b08d84",
+        "project": "Stim",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "distance": 3,
+          "rounds": 5,
+          "physical_error_rate": 0.0123456789,
+          "decompose_errors": true,
+          "shots": 256,
+          "sampler_seed": 7
+        },
+        "legal_reason": "Stim rotated surface-code generator legal domain"
+      },
+      {
+        "id": "stim-2c782eac6d65c6c0",
+        "project": "Stim",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "distance": 3,
+          "rounds": 5,
+          "physical_error_rate": 0.0123456789,
+          "decompose_errors": true,
+          "shots": 1024,
+          "sampler_seed": 7
+        },
+        "legal_reason": "Stim rotated surface-code generator legal domain"
+      },
+      {
+        "id": "stim-d54166ed2ab02f16",
+        "project": "Stim",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "distance": 3,
+          "rounds": 5,
+          "physical_error_rate": 0.05,
+          "decompose_errors": true,
+          "shots": 256,
+          "sampler_seed": 7
+        },
+        "legal_reason": "Stim rotated surface-code generator legal domain"
+      },
+      {
+        "id": "stim-892991da9952a4ce",
+        "project": "Stim",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "distance": 3,
+          "rounds": 5,
+          "physical_error_rate": 0.05,
+          "decompose_errors": true,
+          "shots": 1024,
+          "sampler_seed": 7
+        },
+        "legal_reason": "Stim rotated surface-code generator legal domain"
+      },
+      {
+        "id": "stim-e0348c9db59f28b4",
+        "project": "Stim",
+        "source": "constraint_factorial",
+        "split": "holdout",
+        "configuration": {
+          "distance": 5,
+          "rounds": 2,
+          "physical_error_rate": 0.0001,
+          "decompose_errors": true,
+          "shots": 256,
+          "sampler_seed": 7
+        },
+        "legal_reason": "Stim rotated surface-code generator legal domain"
+      },
+      {
+        "id": "stim-c2428ead2d999cc0",
+        "project": "Stim",
+        "source": "constraint_factorial",
+        "split": "holdout",
+        "configuration": {
+          "distance": 5,
+          "rounds": 2,
+          "physical_error_rate": 0.0001,
+          "decompose_errors": true,
+          "shots": 1024,
+          "sampler_seed": 7
+        },
+        "legal_reason": "Stim rotated surface-code generator legal domain"
+      },
+      {
+        "id": "stim-1af2069871a2c924",
+        "project": "Stim",
+        "source": "constraint_factorial",
+        "split": "holdout",
+        "configuration": {
+          "distance": 5,
+          "rounds": 2,
+          "physical_error_rate": 0.001,
+          "decompose_errors": true,
+          "shots": 256,
+          "sampler_seed": 7
+        },
+        "legal_reason": "Stim rotated surface-code generator legal domain"
+      },
+      {
+        "id": "stim-4c5ecac178222134",
+        "project": "Stim",
+        "source": "constraint_factorial",
+        "split": "holdout",
+        "configuration": {
+          "distance": 5,
+          "rounds": 2,
+          "physical_error_rate": 0.001,
+          "decompose_errors": true,
+          "shots": 1024,
+          "sampler_seed": 7
+        },
+        "legal_reason": "Stim rotated surface-code generator legal domain"
+      },
+      {
+        "id": "stim-b77de7c924d49dc4",
+        "project": "Stim",
+        "source": "constraint_factorial",
+        "split": "holdout",
+        "configuration": {
+          "distance": 5,
+          "rounds": 2,
+          "physical_error_rate": 0.0123456789,
+          "decompose_errors": true,
+          "shots": 256,
+          "sampler_seed": 7
+        },
+        "legal_reason": "Stim rotated surface-code generator legal domain"
+      },
+      {
+        "id": "stim-1ca0b0315eab0518",
+        "project": "Stim",
+        "source": "constraint_factorial",
+        "split": "holdout",
+        "configuration": {
+          "distance": 5,
+          "rounds": 2,
+          "physical_error_rate": 0.0123456789,
+          "decompose_errors": true,
+          "shots": 1024,
+          "sampler_seed": 7
+        },
+        "legal_reason": "Stim rotated surface-code generator legal domain"
+      },
+      {
+        "id": "stim-c4b625c7fa7e45d5",
+        "project": "Stim",
+        "source": "constraint_factorial",
+        "split": "holdout",
+        "configuration": {
+          "distance": 5,
+          "rounds": 2,
+          "physical_error_rate": 0.05,
+          "decompose_errors": true,
+          "shots": 256,
+          "sampler_seed": 7
+        },
+        "legal_reason": "Stim rotated surface-code generator legal domain"
+      },
+      {
+        "id": "stim-b0c62f027e476c4f",
+        "project": "Stim",
+        "source": "constraint_factorial",
+        "split": "holdout",
+        "configuration": {
+          "distance": 5,
+          "rounds": 2,
+          "physical_error_rate": 0.05,
+          "decompose_errors": true,
+          "shots": 1024,
+          "sampler_seed": 7
+        },
+        "legal_reason": "Stim rotated surface-code generator legal domain"
+      },
+      {
+        "id": "stim-4483532fd03ec1e0",
+        "project": "Stim",
+        "source": "constraint_factorial",
+        "split": "holdout",
+        "configuration": {
+          "distance": 5,
+          "rounds": 3,
+          "physical_error_rate": 0.0001,
+          "decompose_errors": true,
+          "shots": 256,
+          "sampler_seed": 7
+        },
+        "legal_reason": "Stim rotated surface-code generator legal domain"
+      },
+      {
+        "id": "stim-dce624ff081fd69f",
+        "project": "Stim",
+        "source": "constraint_factorial",
+        "split": "holdout",
+        "configuration": {
+          "distance": 5,
+          "rounds": 3,
+          "physical_error_rate": 0.0001,
+          "decompose_errors": true,
+          "shots": 1024,
+          "sampler_seed": 7
+        },
+        "legal_reason": "Stim rotated surface-code generator legal domain"
+      },
+      {
+        "id": "stim-8f217331afcf5edb",
+        "project": "Stim",
+        "source": "constraint_factorial",
+        "split": "holdout",
+        "configuration": {
+          "distance": 5,
+          "rounds": 3,
+          "physical_error_rate": 0.001,
+          "decompose_errors": true,
+          "shots": 256,
+          "sampler_seed": 7
+        },
+        "legal_reason": "Stim rotated surface-code generator legal domain"
+      },
+      {
+        "id": "stim-657386e90096da5c",
+        "project": "Stim",
+        "source": "constraint_factorial",
+        "split": "holdout",
+        "configuration": {
+          "distance": 5,
+          "rounds": 3,
+          "physical_error_rate": 0.001,
+          "decompose_errors": true,
+          "shots": 1024,
+          "sampler_seed": 7
+        },
+        "legal_reason": "Stim rotated surface-code generator legal domain"
+      },
+      {
+        "id": "stim-79adc226c7831f72",
+        "project": "Stim",
+        "source": "constraint_factorial",
+        "split": "holdout",
+        "configuration": {
+          "distance": 5,
+          "rounds": 3,
+          "physical_error_rate": 0.0123456789,
+          "decompose_errors": true,
+          "shots": 256,
+          "sampler_seed": 7
+        },
+        "legal_reason": "Stim rotated surface-code generator legal domain"
+      },
+      {
+        "id": "stim-d7e48cf75ae34204",
+        "project": "Stim",
+        "source": "constraint_factorial",
+        "split": "holdout",
+        "configuration": {
+          "distance": 5,
+          "rounds": 3,
+          "physical_error_rate": 0.0123456789,
+          "decompose_errors": true,
+          "shots": 1024,
+          "sampler_seed": 7
+        },
+        "legal_reason": "Stim rotated surface-code generator legal domain"
+      },
+      {
+        "id": "stim-d8c3d77daa3cdd11",
+        "project": "Stim",
+        "source": "constraint_factorial",
+        "split": "holdout",
+        "configuration": {
+          "distance": 5,
+          "rounds": 3,
+          "physical_error_rate": 0.05,
+          "decompose_errors": true,
+          "shots": 256,
+          "sampler_seed": 7
+        },
+        "legal_reason": "Stim rotated surface-code generator legal domain"
+      },
+      {
+        "id": "stim-f11ff89f4a549d71",
+        "project": "Stim",
+        "source": "constraint_factorial",
+        "split": "holdout",
+        "configuration": {
+          "distance": 5,
+          "rounds": 3,
+          "physical_error_rate": 0.05,
+          "decompose_errors": true,
+          "shots": 1024,
+          "sampler_seed": 7
+        },
+        "legal_reason": "Stim rotated surface-code generator legal domain"
+      },
+      {
+        "id": "stim-42bcfb4807f8eb3d",
+        "project": "Stim",
+        "source": "constraint_factorial",
+        "split": "holdout",
+        "configuration": {
+          "distance": 5,
+          "rounds": 5,
+          "physical_error_rate": 0.0001,
+          "decompose_errors": true,
+          "shots": 256,
+          "sampler_seed": 7
+        },
+        "legal_reason": "Stim rotated surface-code generator legal domain"
+      },
+      {
+        "id": "stim-8e44e58915de238f",
+        "project": "Stim",
+        "source": "constraint_factorial",
+        "split": "holdout",
+        "configuration": {
+          "distance": 5,
+          "rounds": 5,
+          "physical_error_rate": 0.0001,
+          "decompose_errors": true,
+          "shots": 1024,
+          "sampler_seed": 7
+        },
+        "legal_reason": "Stim rotated surface-code generator legal domain"
+      },
+      {
+        "id": "stim-adcb450f86b31f2d",
+        "project": "Stim",
+        "source": "constraint_factorial",
+        "split": "holdout",
+        "configuration": {
+          "distance": 5,
+          "rounds": 5,
+          "physical_error_rate": 0.001,
+          "decompose_errors": true,
+          "shots": 256,
+          "sampler_seed": 7
+        },
+        "legal_reason": "Stim rotated surface-code generator legal domain"
+      },
+      {
+        "id": "stim-f9f2fc81824b415f",
+        "project": "Stim",
+        "source": "constraint_factorial",
+        "split": "holdout",
+        "configuration": {
+          "distance": 5,
+          "rounds": 5,
+          "physical_error_rate": 0.001,
+          "decompose_errors": true,
+          "shots": 1024,
+          "sampler_seed": 7
+        },
+        "legal_reason": "Stim rotated surface-code generator legal domain"
+      },
+      {
+        "id": "stim-2b49b1c7b56a3599",
+        "project": "Stim",
+        "source": "constraint_factorial",
+        "split": "holdout",
+        "configuration": {
+          "distance": 5,
+          "rounds": 5,
+          "physical_error_rate": 0.0123456789,
+          "decompose_errors": true,
+          "shots": 256,
+          "sampler_seed": 7
+        },
+        "legal_reason": "Stim rotated surface-code generator legal domain"
+      },
+      {
+        "id": "stim-5c312b90e764c757",
+        "project": "Stim",
+        "source": "constraint_factorial",
+        "split": "holdout",
+        "configuration": {
+          "distance": 5,
+          "rounds": 5,
+          "physical_error_rate": 0.0123456789,
+          "decompose_errors": true,
+          "shots": 1024,
+          "sampler_seed": 7
+        },
+        "legal_reason": "Stim rotated surface-code generator legal domain"
+      },
+      {
+        "id": "stim-386fa19f643f9940",
+        "project": "Stim",
+        "source": "constraint_factorial",
+        "split": "holdout",
+        "configuration": {
+          "distance": 5,
+          "rounds": 5,
+          "physical_error_rate": 0.05,
+          "decompose_errors": true,
+          "shots": 256,
+          "sampler_seed": 7
+        },
+        "legal_reason": "Stim rotated surface-code generator legal domain"
+      },
+      {
+        "id": "stim-026a253aac120fe7",
+        "project": "Stim",
+        "source": "constraint_factorial",
+        "split": "holdout",
+        "configuration": {
+          "distance": 5,
+          "rounds": 5,
+          "physical_error_rate": 0.05,
+          "decompose_errors": true,
+          "shots": 1024,
+          "sampler_seed": 7
+        },
+        "legal_reason": "Stim rotated surface-code generator legal domain"
+      },
+      {
+        "id": "stim-ca670bfa9df455cb",
+        "project": "Stim",
+        "source": "sobol_log_physical_error_rate",
+        "split": "development",
+        "configuration": {
+          "distance": 3,
+          "rounds": 2,
+          "physical_error_rate": 0.024475273383526498,
+          "decompose_errors": true,
+          "shots": 256,
+          "sampler_seed": 7
+        },
+        "legal_reason": "Space-filling continuous noise sample within Stim legal probability domain"
+      },
+      {
+        "id": "stim-77b0843a3d4691e4",
+        "project": "Stim",
+        "source": "sobol_log_physical_error_rate",
+        "split": "holdout",
+        "configuration": {
+          "distance": 5,
+          "rounds": 3,
+          "physical_error_rate": 0.0005173095810989808,
+          "decompose_errors": true,
+          "shots": 1024,
+          "sampler_seed": 7
+        },
+        "legal_reason": "Space-filling continuous noise sample within Stim legal probability domain"
+      },
+      {
+        "id": "stim-9534381f61012ac6",
+        "project": "Stim",
+        "source": "sobol_log_physical_error_rate",
+        "split": "development",
+        "configuration": {
+          "distance": 3,
+          "rounds": 5,
+          "physical_error_rate": 0.00024920171423256356,
+          "decompose_errors": true,
+          "shots": 256,
+          "sampler_seed": 7
+        },
+        "legal_reason": "Space-filling continuous noise sample within Stim legal probability domain"
+      },
+      {
+        "id": "stim-28c4a7620af0b36d",
+        "project": "Stim",
+        "source": "sobol_log_physical_error_rate",
+        "split": "holdout",
+        "configuration": {
+          "distance": 5,
+          "rounds": 2,
+          "physical_error_rate": 0.002508751375284465,
+          "decompose_errors": true,
+          "shots": 1024,
+          "sampler_seed": 7
+        },
+        "legal_reason": "Space-filling continuous noise sample within Stim legal probability domain"
+      },
+      {
+        "id": "stim-fa56ea040b1508b4",
+        "project": "Stim",
+        "source": "sobol_log_physical_error_rate",
+        "split": "development",
+        "configuration": {
+          "distance": 3,
+          "rounds": 3,
+          "physical_error_rate": 0.008354953187920589,
+          "decompose_errors": true,
+          "shots": 256,
+          "sampler_seed": 7
+        },
+        "legal_reason": "Space-filling continuous noise sample within Stim legal probability domain"
+      },
+      {
+        "id": "stim-958881f24984029f",
+        "project": "Stim",
+        "source": "sobol_log_physical_error_rate",
+        "split": "holdout",
+        "configuration": {
+          "distance": 5,
+          "rounds": 5,
+          "physical_error_rate": 0.0001766068527307084,
+          "decompose_errors": true,
+          "shots": 1024,
+          "sampler_seed": 7
+        },
+        "legal_reason": "Space-filling continuous noise sample within Stim legal probability domain"
+      },
+      {
+        "id": "stim-1057d77c5697fec8",
+        "project": "Stim",
+        "source": "sobol_log_physical_error_rate",
+        "split": "development",
+        "configuration": {
+          "distance": 3,
+          "rounds": 2,
+          "physical_error_rate": 0.0015633812163675757,
+          "decompose_errors": true,
+          "shots": 256,
+          "sampler_seed": 7
+        },
+        "legal_reason": "Space-filling continuous noise sample within Stim legal probability domain"
+      },
+      {
+        "id": "stim-1b04724a2d678f18",
+        "project": "Stim",
+        "source": "sobol_log_physical_error_rate",
+        "split": "holdout",
+        "configuration": {
+          "distance": 5,
+          "rounds": 3,
+          "physical_error_rate": 0.01574031046481856,
+          "decompose_errors": true,
+          "shots": 1024,
+          "sampler_seed": 7
+        },
+        "legal_reason": "Space-filling continuous noise sample within Stim legal probability domain"
+      },
+      {
+        "id": "stim-85cb3e11f74c7c4d",
+        "project": "Stim",
+        "source": "native_subject3",
+        "split": "development",
+        "configuration": {
+          "distance": 3,
+          "rounds": 3,
+          "physical_error_rate": 0.001,
+          "decompose_errors": true,
+          "shots": 2000,
+          "sampler_seed": 7
+        },
+        "legal_reason": "Existing native Stim subject workload"
+      },
+      {
+        "id": "stim-361981309cc1e8d0",
+        "project": "Stim",
+        "source": "native_subject3",
+        "split": "development",
+        "configuration": {
+          "distance": 3,
+          "rounds": 3,
+          "physical_error_rate": 0.003,
+          "decompose_errors": true,
+          "shots": 2000,
+          "sampler_seed": 7
+        },
+        "legal_reason": "Existing native Stim subject workload"
+      },
+      {
+        "id": "stim-e6f1a3f75d6a05c9",
+        "project": "Stim",
+        "source": "native_subject3",
+        "split": "development",
+        "configuration": {
+          "distance": 3,
+          "rounds": 3,
+          "physical_error_rate": 0.01,
+          "decompose_errors": true,
+          "shots": 2000,
+          "sampler_seed": 7
+        },
+        "legal_reason": "Existing native Stim subject workload"
+      },
+      {
+        "id": "stim-03f25e7f7ca486b6",
+        "project": "Stim",
+        "source": "native_subject3",
+        "split": "holdout",
+        "configuration": {
+          "distance": 5,
+          "rounds": 3,
+          "physical_error_rate": 0.001,
+          "decompose_errors": true,
+          "shots": 2000,
+          "sampler_seed": 7
+        },
+        "legal_reason": "Existing native Stim subject workload"
+      },
+      {
+        "id": "stim-9159692e2de27d4f",
+        "project": "Stim",
+        "source": "native_subject3",
+        "split": "holdout",
+        "configuration": {
+          "distance": 5,
+          "rounds": 3,
+          "physical_error_rate": 0.003,
+          "decompose_errors": true,
+          "shots": 2000,
+          "sampler_seed": 7
+        },
+        "legal_reason": "Existing native Stim subject workload"
+      },
+      {
+        "id": "stim-d138c5daf43031a8",
+        "project": "Stim",
+        "source": "native_subject3",
+        "split": "holdout",
+        "configuration": {
+          "distance": 5,
+          "rounds": 3,
+          "physical_error_rate": 0.01,
+          "decompose_errors": true,
+          "shots": 2000,
+          "sampler_seed": 7
+        },
+        "legal_reason": "Existing native Stim subject workload"
+      },
+      {
+        "id": "quits-3d57e08528c2ae76",
+        "project": "Quits",
+        "source": "constraint_factorial|native_quits",
+        "split": "development",
+        "configuration": {
+          "code": "BB",
+          "extractor": "zxcoloration",
+          "noise": "SD6",
+          "rounds": 2,
+          "decompose_errors": false,
+          "shots": 64,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-d87c4341f739a4c7",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "code": "BB",
+          "extractor": "zxcoloration",
+          "noise": "SD6",
+          "rounds": 2,
+          "decompose_errors": false,
+          "shots": 256,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-535b13cf8552e9d7",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "code": "BB",
+          "extractor": "zxcoloration",
+          "noise": "SD6",
+          "rounds": 3,
+          "decompose_errors": false,
+          "shots": 64,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-407acf5c3309ae32",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "code": "BB",
+          "extractor": "zxcoloration",
+          "noise": "SD6",
+          "rounds": 3,
+          "decompose_errors": false,
+          "shots": 256,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-c98f784f207ac785",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "code": "BB",
+          "extractor": "zxcoloration",
+          "noise": "SI1000",
+          "rounds": 2,
+          "decompose_errors": false,
+          "shots": 64,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-41ee38e57110fd35",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "code": "BB",
+          "extractor": "zxcoloration",
+          "noise": "SI1000",
+          "rounds": 2,
+          "decompose_errors": false,
+          "shots": 256,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-3b0e7f02f0decc63",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "code": "BB",
+          "extractor": "zxcoloration",
+          "noise": "SI1000",
+          "rounds": 3,
+          "decompose_errors": false,
+          "shots": 64,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-a3cc0d4becbf67f9",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "code": "BB",
+          "extractor": "zxcoloration",
+          "noise": "SI1000",
+          "rounds": 3,
+          "decompose_errors": false,
+          "shots": 256,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-161afc9797edd7dc",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "code": "BB",
+          "extractor": "custom",
+          "noise": "SD6",
+          "rounds": 2,
+          "decompose_errors": false,
+          "shots": 64,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-5fd23ae8dc5184d0",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "code": "BB",
+          "extractor": "custom",
+          "noise": "SD6",
+          "rounds": 2,
+          "decompose_errors": false,
+          "shots": 256,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-cee3aeb74f5fd4d9",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "code": "BB",
+          "extractor": "custom",
+          "noise": "SD6",
+          "rounds": 3,
+          "decompose_errors": false,
+          "shots": 64,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-b158d0340a3c61ee",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "code": "BB",
+          "extractor": "custom",
+          "noise": "SD6",
+          "rounds": 3,
+          "decompose_errors": false,
+          "shots": 256,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-64d31460261c74e6",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "code": "BB",
+          "extractor": "custom",
+          "noise": "SI1000",
+          "rounds": 2,
+          "decompose_errors": false,
+          "shots": 64,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-0ac4c5da6e1cf198",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "code": "BB",
+          "extractor": "custom",
+          "noise": "SI1000",
+          "rounds": 2,
+          "decompose_errors": false,
+          "shots": 256,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-b9c31ee33491240d",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "code": "BB",
+          "extractor": "custom",
+          "noise": "SI1000",
+          "rounds": 3,
+          "decompose_errors": false,
+          "shots": 64,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-87c10dea23435a1c",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "code": "BB",
+          "extractor": "custom",
+          "noise": "SI1000",
+          "rounds": 3,
+          "decompose_errors": false,
+          "shots": 256,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-0730c5e80e4575c3",
+        "project": "Quits",
+        "source": "constraint_factorial|native_quits",
+        "split": "development",
+        "configuration": {
+          "code": "HGP",
+          "extractor": "zxcoloration",
+          "noise": "SD6",
+          "rounds": 2,
+          "decompose_errors": true,
+          "shots": 64,
+          "sampler_seed": 7,
+          "decoder": "PyMatching",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-88e5452225e6ac86",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "code": "HGP",
+          "extractor": "zxcoloration",
+          "noise": "SD6",
+          "rounds": 2,
+          "decompose_errors": true,
+          "shots": 256,
+          "sampler_seed": 7,
+          "decoder": "PyMatching",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-b58e45fc2b94ce68",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "code": "HGP",
+          "extractor": "zxcoloration",
+          "noise": "SD6",
+          "rounds": 3,
+          "decompose_errors": true,
+          "shots": 64,
+          "sampler_seed": 7,
+          "decoder": "PyMatching",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-7858f4201478c4e8",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "code": "HGP",
+          "extractor": "zxcoloration",
+          "noise": "SD6",
+          "rounds": 3,
+          "decompose_errors": true,
+          "shots": 256,
+          "sampler_seed": 7,
+          "decoder": "PyMatching",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-7610700abe69f484",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "code": "HGP",
+          "extractor": "zxcoloration",
+          "noise": "SI1000",
+          "rounds": 2,
+          "decompose_errors": true,
+          "shots": 64,
+          "sampler_seed": 7,
+          "decoder": "PyMatching",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-9fdcd3795f1cc058",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "code": "HGP",
+          "extractor": "zxcoloration",
+          "noise": "SI1000",
+          "rounds": 2,
+          "decompose_errors": true,
+          "shots": 256,
+          "sampler_seed": 7,
+          "decoder": "PyMatching",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-daee6fb152232f6e",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "code": "HGP",
+          "extractor": "zxcoloration",
+          "noise": "SI1000",
+          "rounds": 3,
+          "decompose_errors": true,
+          "shots": 64,
+          "sampler_seed": 7,
+          "decoder": "PyMatching",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-3b67f3b86e83094f",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "code": "HGP",
+          "extractor": "zxcoloration",
+          "noise": "SI1000",
+          "rounds": 3,
+          "decompose_errors": true,
+          "shots": 256,
+          "sampler_seed": 7,
+          "decoder": "PyMatching",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-8aa69266edd28037",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "code": "HGP",
+          "extractor": "zxcoloration",
+          "noise": "SD6",
+          "rounds": 2,
+          "decompose_errors": false,
+          "shots": 64,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-64714a5d0f665b62",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "code": "HGP",
+          "extractor": "zxcoloration",
+          "noise": "SD6",
+          "rounds": 2,
+          "decompose_errors": false,
+          "shots": 256,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-b9d72fae3f3c1560",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "code": "HGP",
+          "extractor": "zxcoloration",
+          "noise": "SD6",
+          "rounds": 3,
+          "decompose_errors": false,
+          "shots": 64,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-61f411bf9ff60e08",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "code": "HGP",
+          "extractor": "zxcoloration",
+          "noise": "SD6",
+          "rounds": 3,
+          "decompose_errors": false,
+          "shots": 256,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-1cc29223ec970dea",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "code": "HGP",
+          "extractor": "zxcoloration",
+          "noise": "SI1000",
+          "rounds": 2,
+          "decompose_errors": false,
+          "shots": 64,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-d1fac9145a2b58be",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "code": "HGP",
+          "extractor": "zxcoloration",
+          "noise": "SI1000",
+          "rounds": 2,
+          "decompose_errors": false,
+          "shots": 256,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-2900993284d9f2e6",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "code": "HGP",
+          "extractor": "zxcoloration",
+          "noise": "SI1000",
+          "rounds": 3,
+          "decompose_errors": false,
+          "shots": 64,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-f9b2e87b9226f7c4",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "code": "HGP",
+          "extractor": "zxcoloration",
+          "noise": "SI1000",
+          "rounds": 3,
+          "decompose_errors": false,
+          "shots": 256,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-935f4ff732e630eb",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "code": "HGP",
+          "extractor": "cardinal",
+          "noise": "SD6",
+          "rounds": 2,
+          "decompose_errors": true,
+          "shots": 64,
+          "sampler_seed": 7,
+          "decoder": "PyMatching",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-22f1d2f1ee8096e5",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "code": "HGP",
+          "extractor": "cardinal",
+          "noise": "SD6",
+          "rounds": 2,
+          "decompose_errors": true,
+          "shots": 256,
+          "sampler_seed": 7,
+          "decoder": "PyMatching",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-3314ed562103630f",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "code": "HGP",
+          "extractor": "cardinal",
+          "noise": "SD6",
+          "rounds": 3,
+          "decompose_errors": true,
+          "shots": 64,
+          "sampler_seed": 7,
+          "decoder": "PyMatching",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-4c78222089308d8d",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "code": "HGP",
+          "extractor": "cardinal",
+          "noise": "SD6",
+          "rounds": 3,
+          "decompose_errors": true,
+          "shots": 256,
+          "sampler_seed": 7,
+          "decoder": "PyMatching",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-55ade6b742020b75",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "code": "HGP",
+          "extractor": "cardinal",
+          "noise": "SI1000",
+          "rounds": 2,
+          "decompose_errors": true,
+          "shots": 64,
+          "sampler_seed": 7,
+          "decoder": "PyMatching",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-1838bc13ea439469",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "code": "HGP",
+          "extractor": "cardinal",
+          "noise": "SI1000",
+          "rounds": 2,
+          "decompose_errors": true,
+          "shots": 256,
+          "sampler_seed": 7,
+          "decoder": "PyMatching",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-c0cf500b35f18fdf",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "code": "HGP",
+          "extractor": "cardinal",
+          "noise": "SI1000",
+          "rounds": 3,
+          "decompose_errors": true,
+          "shots": 64,
+          "sampler_seed": 7,
+          "decoder": "PyMatching",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-9172cb194d64acb8",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "code": "HGP",
+          "extractor": "cardinal",
+          "noise": "SI1000",
+          "rounds": 3,
+          "decompose_errors": true,
+          "shots": 256,
+          "sampler_seed": 7,
+          "decoder": "PyMatching",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-1b7b6e2db64fdc48",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "code": "HGP",
+          "extractor": "cardinal",
+          "noise": "SD6",
+          "rounds": 2,
+          "decompose_errors": false,
+          "shots": 64,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-a67b4b9a00e4df5e",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "code": "HGP",
+          "extractor": "cardinal",
+          "noise": "SD6",
+          "rounds": 2,
+          "decompose_errors": false,
+          "shots": 256,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-82a5fa7937469639",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "code": "HGP",
+          "extractor": "cardinal",
+          "noise": "SD6",
+          "rounds": 3,
+          "decompose_errors": false,
+          "shots": 64,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-b90c3a5f66ed5fe4",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "code": "HGP",
+          "extractor": "cardinal",
+          "noise": "SD6",
+          "rounds": 3,
+          "decompose_errors": false,
+          "shots": 256,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-f07412479e89e732",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "code": "HGP",
+          "extractor": "cardinal",
+          "noise": "SI1000",
+          "rounds": 2,
+          "decompose_errors": false,
+          "shots": 64,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-6cdef9831355c418",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "code": "HGP",
+          "extractor": "cardinal",
+          "noise": "SI1000",
+          "rounds": 2,
+          "decompose_errors": false,
+          "shots": 256,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-95f3d3d373da0e29",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "code": "HGP",
+          "extractor": "cardinal",
+          "noise": "SI1000",
+          "rounds": 3,
+          "decompose_errors": false,
+          "shots": 64,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-05d3715b98881b07",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "development",
+        "configuration": {
+          "code": "HGP",
+          "extractor": "cardinal",
+          "noise": "SI1000",
+          "rounds": 3,
+          "decompose_errors": false,
+          "shots": 256,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-68b445f3cc338666",
+        "project": "Quits",
+        "source": "constraint_factorial|native_quits",
+        "split": "holdout",
+        "configuration": {
+          "code": "QLP",
+          "extractor": "zxcoloration",
+          "noise": "SD6",
+          "rounds": 2,
+          "decompose_errors": true,
+          "shots": 64,
+          "sampler_seed": 7,
+          "decoder": "PyMatching",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-15df5fa812716122",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "holdout",
+        "configuration": {
+          "code": "QLP",
+          "extractor": "zxcoloration",
+          "noise": "SD6",
+          "rounds": 2,
+          "decompose_errors": true,
+          "shots": 256,
+          "sampler_seed": 7,
+          "decoder": "PyMatching",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-3298ebf2455e6fb5",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "holdout",
+        "configuration": {
+          "code": "QLP",
+          "extractor": "zxcoloration",
+          "noise": "SD6",
+          "rounds": 3,
+          "decompose_errors": true,
+          "shots": 64,
+          "sampler_seed": 7,
+          "decoder": "PyMatching",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-8e2d01b4d8e40e56",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "holdout",
+        "configuration": {
+          "code": "QLP",
+          "extractor": "zxcoloration",
+          "noise": "SD6",
+          "rounds": 3,
+          "decompose_errors": true,
+          "shots": 256,
+          "sampler_seed": 7,
+          "decoder": "PyMatching",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-b5a554271ae51e0e",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "holdout",
+        "configuration": {
+          "code": "QLP",
+          "extractor": "zxcoloration",
+          "noise": "SI1000",
+          "rounds": 2,
+          "decompose_errors": true,
+          "shots": 64,
+          "sampler_seed": 7,
+          "decoder": "PyMatching",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-967c1134444d7b67",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "holdout",
+        "configuration": {
+          "code": "QLP",
+          "extractor": "zxcoloration",
+          "noise": "SI1000",
+          "rounds": 2,
+          "decompose_errors": true,
+          "shots": 256,
+          "sampler_seed": 7,
+          "decoder": "PyMatching",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-b93dcf193beee68a",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "holdout",
+        "configuration": {
+          "code": "QLP",
+          "extractor": "zxcoloration",
+          "noise": "SI1000",
+          "rounds": 3,
+          "decompose_errors": true,
+          "shots": 64,
+          "sampler_seed": 7,
+          "decoder": "PyMatching",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-27444707e4a176b3",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "holdout",
+        "configuration": {
+          "code": "QLP",
+          "extractor": "zxcoloration",
+          "noise": "SI1000",
+          "rounds": 3,
+          "decompose_errors": true,
+          "shots": 256,
+          "sampler_seed": 7,
+          "decoder": "PyMatching",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-8413faeae5057047",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "holdout",
+        "configuration": {
+          "code": "QLP",
+          "extractor": "zxcoloration",
+          "noise": "SD6",
+          "rounds": 2,
+          "decompose_errors": false,
+          "shots": 64,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-71155ce05930908b",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "holdout",
+        "configuration": {
+          "code": "QLP",
+          "extractor": "zxcoloration",
+          "noise": "SD6",
+          "rounds": 2,
+          "decompose_errors": false,
+          "shots": 256,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-e64d343c53434497",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "holdout",
+        "configuration": {
+          "code": "QLP",
+          "extractor": "zxcoloration",
+          "noise": "SD6",
+          "rounds": 3,
+          "decompose_errors": false,
+          "shots": 64,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-c2b97cd8d43e2b6b",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "holdout",
+        "configuration": {
+          "code": "QLP",
+          "extractor": "zxcoloration",
+          "noise": "SD6",
+          "rounds": 3,
+          "decompose_errors": false,
+          "shots": 256,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-bfc4684f269dd30e",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "holdout",
+        "configuration": {
+          "code": "QLP",
+          "extractor": "zxcoloration",
+          "noise": "SI1000",
+          "rounds": 2,
+          "decompose_errors": false,
+          "shots": 64,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-cc645f3a8f2d0603",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "holdout",
+        "configuration": {
+          "code": "QLP",
+          "extractor": "zxcoloration",
+          "noise": "SI1000",
+          "rounds": 2,
+          "decompose_errors": false,
+          "shots": 256,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-28b972007b90361d",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "holdout",
+        "configuration": {
+          "code": "QLP",
+          "extractor": "zxcoloration",
+          "noise": "SI1000",
+          "rounds": 3,
+          "decompose_errors": false,
+          "shots": 64,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-a404609909394d7d",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "holdout",
+        "configuration": {
+          "code": "QLP",
+          "extractor": "zxcoloration",
+          "noise": "SI1000",
+          "rounds": 3,
+          "decompose_errors": false,
+          "shots": 256,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-75fc7f6c005cc3c0",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "holdout",
+        "configuration": {
+          "code": "QLP",
+          "extractor": "cardinal",
+          "noise": "SD6",
+          "rounds": 2,
+          "decompose_errors": true,
+          "shots": 64,
+          "sampler_seed": 7,
+          "decoder": "PyMatching",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-938fb80b1c1ba298",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "holdout",
+        "configuration": {
+          "code": "QLP",
+          "extractor": "cardinal",
+          "noise": "SD6",
+          "rounds": 2,
+          "decompose_errors": true,
+          "shots": 256,
+          "sampler_seed": 7,
+          "decoder": "PyMatching",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-83ebf289eb2f51e2",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "holdout",
+        "configuration": {
+          "code": "QLP",
+          "extractor": "cardinal",
+          "noise": "SD6",
+          "rounds": 3,
+          "decompose_errors": true,
+          "shots": 64,
+          "sampler_seed": 7,
+          "decoder": "PyMatching",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-7fd9ccfc4d6a9fc2",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "holdout",
+        "configuration": {
+          "code": "QLP",
+          "extractor": "cardinal",
+          "noise": "SD6",
+          "rounds": 3,
+          "decompose_errors": true,
+          "shots": 256,
+          "sampler_seed": 7,
+          "decoder": "PyMatching",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-7334c186cf33ca9d",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "holdout",
+        "configuration": {
+          "code": "QLP",
+          "extractor": "cardinal",
+          "noise": "SI1000",
+          "rounds": 2,
+          "decompose_errors": true,
+          "shots": 64,
+          "sampler_seed": 7,
+          "decoder": "PyMatching",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-56ae8fd421d7dfca",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "holdout",
+        "configuration": {
+          "code": "QLP",
+          "extractor": "cardinal",
+          "noise": "SI1000",
+          "rounds": 2,
+          "decompose_errors": true,
+          "shots": 256,
+          "sampler_seed": 7,
+          "decoder": "PyMatching",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-c543f4e9137dc0ba",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "holdout",
+        "configuration": {
+          "code": "QLP",
+          "extractor": "cardinal",
+          "noise": "SI1000",
+          "rounds": 3,
+          "decompose_errors": true,
+          "shots": 64,
+          "sampler_seed": 7,
+          "decoder": "PyMatching",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-4202c0ad159679d4",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "holdout",
+        "configuration": {
+          "code": "QLP",
+          "extractor": "cardinal",
+          "noise": "SI1000",
+          "rounds": 3,
+          "decompose_errors": true,
+          "shots": 256,
+          "sampler_seed": 7,
+          "decoder": "PyMatching",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-b5790691911e5f54",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "holdout",
+        "configuration": {
+          "code": "QLP",
+          "extractor": "cardinal",
+          "noise": "SD6",
+          "rounds": 2,
+          "decompose_errors": false,
+          "shots": 64,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-dba46711e0d82873",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "holdout",
+        "configuration": {
+          "code": "QLP",
+          "extractor": "cardinal",
+          "noise": "SD6",
+          "rounds": 2,
+          "decompose_errors": false,
+          "shots": 256,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-a95f4f8569f7c261",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "holdout",
+        "configuration": {
+          "code": "QLP",
+          "extractor": "cardinal",
+          "noise": "SD6",
+          "rounds": 3,
+          "decompose_errors": false,
+          "shots": 64,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-1d28be06227ba1b5",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "holdout",
+        "configuration": {
+          "code": "QLP",
+          "extractor": "cardinal",
+          "noise": "SD6",
+          "rounds": 3,
+          "decompose_errors": false,
+          "shots": 256,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-7d6a28ce9007169e",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "holdout",
+        "configuration": {
+          "code": "QLP",
+          "extractor": "cardinal",
+          "noise": "SI1000",
+          "rounds": 2,
+          "decompose_errors": false,
+          "shots": 64,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-e75e901f56f0a357",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "holdout",
+        "configuration": {
+          "code": "QLP",
+          "extractor": "cardinal",
+          "noise": "SI1000",
+          "rounds": 2,
+          "decompose_errors": false,
+          "shots": 256,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-a735d71cf972231a",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "holdout",
+        "configuration": {
+          "code": "QLP",
+          "extractor": "cardinal",
+          "noise": "SI1000",
+          "rounds": 3,
+          "decompose_errors": false,
+          "shots": 64,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      },
+      {
+        "id": "quits-83b7c9d8e6eb2d45",
+        "project": "Quits",
+        "source": "constraint_factorial",
+        "split": "holdout",
+        "configuration": {
+          "code": "QLP",
+          "extractor": "cardinal",
+          "noise": "SI1000",
+          "rounds": 3,
+          "decompose_errors": false,
+          "shots": 256,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        },
+        "legal_reason": "Quits code/extractor/decoder compatibility; BB uses nondecomposed BP-OSD DEM"
+      }
+    ],
+    "orders": {
+      "original": [
+        "stim-a5d7731e0cab6d34",
+        "stim-7bfe837d5c18387f",
+        "stim-841acccad1cf2333",
+        "stim-bc899b071ea05be2",
+        "stim-7a24114930509f3d",
+        "stim-f10013c6f24d089e",
+        "stim-64983ee341c87217",
+        "stim-0a0b3e1b5a07d427",
+        "stim-bd1e8d93056ac936",
+        "stim-46106a3bdb743249",
+        "stim-fb46b5824c3cf69c",
+        "stim-ef2874faba608eba",
+        "stim-d7387f443c3b3f2e",
+        "stim-db5f8caf024a4e03",
+        "stim-84c56ddd22a97165",
+        "stim-01c976b8be115bc2",
+        "stim-0254f4037eae879d",
+        "stim-10e9ba58147893b0",
+        "stim-a9c3553113dedb70",
+        "stim-ad108635b9439352",
+        "stim-16a34e5082b08d84",
+        "stim-2c782eac6d65c6c0",
+        "stim-d54166ed2ab02f16",
+        "stim-892991da9952a4ce",
+        "stim-e0348c9db59f28b4",
+        "stim-c2428ead2d999cc0",
+        "stim-1af2069871a2c924",
+        "stim-4c5ecac178222134",
+        "stim-b77de7c924d49dc4",
+        "stim-1ca0b0315eab0518",
+        "stim-c4b625c7fa7e45d5",
+        "stim-b0c62f027e476c4f",
+        "stim-4483532fd03ec1e0",
+        "stim-dce624ff081fd69f",
+        "stim-8f217331afcf5edb",
+        "stim-657386e90096da5c",
+        "stim-79adc226c7831f72",
+        "stim-d7e48cf75ae34204",
+        "stim-d8c3d77daa3cdd11",
+        "stim-f11ff89f4a549d71",
+        "stim-42bcfb4807f8eb3d",
+        "stim-8e44e58915de238f",
+        "stim-adcb450f86b31f2d",
+        "stim-f9f2fc81824b415f",
+        "stim-2b49b1c7b56a3599",
+        "stim-5c312b90e764c757",
+        "stim-386fa19f643f9940",
+        "stim-026a253aac120fe7",
+        "stim-ca670bfa9df455cb",
+        "stim-77b0843a3d4691e4",
+        "stim-9534381f61012ac6",
+        "stim-28c4a7620af0b36d",
+        "stim-fa56ea040b1508b4",
+        "stim-958881f24984029f",
+        "stim-1057d77c5697fec8",
+        "stim-1b04724a2d678f18",
+        "stim-85cb3e11f74c7c4d",
+        "stim-361981309cc1e8d0",
+        "stim-e6f1a3f75d6a05c9",
+        "stim-03f25e7f7ca486b6",
+        "stim-9159692e2de27d4f",
+        "stim-d138c5daf43031a8",
+        "quits-3d57e08528c2ae76",
+        "quits-d87c4341f739a4c7",
+        "quits-535b13cf8552e9d7",
+        "quits-407acf5c3309ae32",
+        "quits-c98f784f207ac785",
+        "quits-41ee38e57110fd35",
+        "quits-3b0e7f02f0decc63",
+        "quits-a3cc0d4becbf67f9",
+        "quits-161afc9797edd7dc",
+        "quits-5fd23ae8dc5184d0",
+        "quits-cee3aeb74f5fd4d9",
+        "quits-b158d0340a3c61ee",
+        "quits-64d31460261c74e6",
+        "quits-0ac4c5da6e1cf198",
+        "quits-b9c31ee33491240d",
+        "quits-87c10dea23435a1c",
+        "quits-0730c5e80e4575c3",
+        "quits-88e5452225e6ac86",
+        "quits-b58e45fc2b94ce68",
+        "quits-7858f4201478c4e8",
+        "quits-7610700abe69f484",
+        "quits-9fdcd3795f1cc058",
+        "quits-daee6fb152232f6e",
+        "quits-3b67f3b86e83094f",
+        "quits-8aa69266edd28037",
+        "quits-64714a5d0f665b62",
+        "quits-b9d72fae3f3c1560",
+        "quits-61f411bf9ff60e08",
+        "quits-1cc29223ec970dea",
+        "quits-d1fac9145a2b58be",
+        "quits-2900993284d9f2e6",
+        "quits-f9b2e87b9226f7c4",
+        "quits-935f4ff732e630eb",
+        "quits-22f1d2f1ee8096e5",
+        "quits-3314ed562103630f",
+        "quits-4c78222089308d8d",
+        "quits-55ade6b742020b75",
+        "quits-1838bc13ea439469",
+        "quits-c0cf500b35f18fdf",
+        "quits-9172cb194d64acb8",
+        "quits-1b7b6e2db64fdc48",
+        "quits-a67b4b9a00e4df5e",
+        "quits-82a5fa7937469639",
+        "quits-b90c3a5f66ed5fe4",
+        "quits-f07412479e89e732",
+        "quits-6cdef9831355c418",
+        "quits-95f3d3d373da0e29",
+        "quits-05d3715b98881b07",
+        "quits-68b445f3cc338666",
+        "quits-15df5fa812716122",
+        "quits-3298ebf2455e6fb5",
+        "quits-8e2d01b4d8e40e56",
+        "quits-b5a554271ae51e0e",
+        "quits-967c1134444d7b67",
+        "quits-b93dcf193beee68a",
+        "quits-27444707e4a176b3",
+        "quits-8413faeae5057047",
+        "quits-71155ce05930908b",
+        "quits-e64d343c53434497",
+        "quits-c2b97cd8d43e2b6b",
+        "quits-bfc4684f269dd30e",
+        "quits-cc645f3a8f2d0603",
+        "quits-28b972007b90361d",
+        "quits-a404609909394d7d",
+        "quits-75fc7f6c005cc3c0",
+        "quits-938fb80b1c1ba298",
+        "quits-83ebf289eb2f51e2",
+        "quits-7fd9ccfc4d6a9fc2",
+        "quits-7334c186cf33ca9d",
+        "quits-56ae8fd421d7dfca",
+        "quits-c543f4e9137dc0ba",
+        "quits-4202c0ad159679d4",
+        "quits-b5790691911e5f54",
+        "quits-dba46711e0d82873",
+        "quits-a95f4f8569f7c261",
+        "quits-1d28be06227ba1b5",
+        "quits-7d6a28ce9007169e",
+        "quits-e75e901f56f0a357",
+        "quits-a735d71cf972231a",
+        "quits-83b7c9d8e6eb2d45"
+      ],
+      "random": [
+        "quits-7334c186cf33ca9d",
+        "quits-87c10dea23435a1c",
+        "quits-55ade6b742020b75",
+        "stim-fa56ea040b1508b4",
+        "quits-7858f4201478c4e8",
+        "stim-85cb3e11f74c7c4d",
+        "quits-a735d71cf972231a",
+        "quits-8aa69266edd28037",
+        "stim-958881f24984029f",
+        "stim-a5d7731e0cab6d34",
+        "quits-61f411bf9ff60e08",
+        "quits-e75e901f56f0a357",
+        "quits-c98f784f207ac785",
+        "quits-15df5fa812716122",
+        "quits-a3cc0d4becbf67f9",
+        "quits-407acf5c3309ae32",
+        "stim-ca670bfa9df455cb",
+        "stim-2b49b1c7b56a3599",
+        "quits-22f1d2f1ee8096e5",
+        "stim-d7e48cf75ae34204",
+        "stim-f11ff89f4a549d71",
+        "quits-b9c31ee33491240d",
+        "quits-05d3715b98881b07",
+        "stim-f9f2fc81824b415f",
+        "stim-28c4a7620af0b36d",
+        "stim-1af2069871a2c924",
+        "quits-71155ce05930908b",
+        "quits-7610700abe69f484",
+        "quits-b158d0340a3c61ee",
+        "quits-4c78222089308d8d",
+        "quits-e64d343c53434497",
+        "stim-79adc226c7831f72",
+        "quits-7fd9ccfc4d6a9fc2",
+        "stim-adcb450f86b31f2d",
+        "stim-8f217331afcf5edb",
+        "quits-938fb80b1c1ba298",
+        "stim-77b0843a3d4691e4",
+        "stim-4c5ecac178222134",
+        "quits-64714a5d0f665b62",
+        "stim-42bcfb4807f8eb3d",
+        "quits-6cdef9831355c418",
+        "stim-e6f1a3f75d6a05c9",
+        "stim-b77de7c924d49dc4",
+        "quits-535b13cf8552e9d7",
+        "stim-0a0b3e1b5a07d427",
+        "quits-f9b2e87b9226f7c4",
+        "quits-c0cf500b35f18fdf",
+        "quits-935f4ff732e630eb",
+        "stim-ef2874faba608eba",
+        "quits-88e5452225e6ac86",
+        "quits-82a5fa7937469639",
+        "quits-a95f4f8569f7c261",
+        "quits-f07412479e89e732",
+        "quits-7d6a28ce9007169e",
+        "stim-892991da9952a4ce",
+        "quits-d1fac9145a2b58be",
+        "stim-d138c5daf43031a8",
+        "quits-3b67f3b86e83094f",
+        "quits-8413faeae5057047",
+        "stim-fb46b5824c3cf69c",
+        "stim-1057d77c5697fec8",
+        "stim-386fa19f643f9940",
+        "stim-841acccad1cf2333",
+        "stim-a9c3553113dedb70",
+        "quits-cee3aeb74f5fd4d9",
+        "quits-bfc4684f269dd30e",
+        "stim-db5f8caf024a4e03",
+        "quits-5fd23ae8dc5184d0",
+        "stim-16a34e5082b08d84",
+        "quits-3b0e7f02f0decc63",
+        "stim-9534381f61012ac6",
+        "quits-83ebf289eb2f51e2",
+        "quits-41ee38e57110fd35",
+        "quits-3298ebf2455e6fb5",
+        "stim-1b04724a2d678f18",
+        "quits-8e2d01b4d8e40e56",
+        "quits-68b445f3cc338666",
+        "quits-b58e45fc2b94ce68",
+        "quits-9fdcd3795f1cc058",
+        "stim-657386e90096da5c",
+        "quits-27444707e4a176b3",
+        "quits-83b7c9d8e6eb2d45",
+        "quits-a67b4b9a00e4df5e",
+        "stim-d8c3d77daa3cdd11",
+        "stim-84c56ddd22a97165",
+        "stim-d7387f443c3b3f2e",
+        "quits-1b7b6e2db64fdc48",
+        "stim-c4b625c7fa7e45d5",
+        "quits-dba46711e0d82873",
+        "quits-b5790691911e5f54",
+        "quits-b93dcf193beee68a",
+        "stim-7bfe837d5c18387f",
+        "stim-03f25e7f7ca486b6",
+        "stim-ad108635b9439352",
+        "quits-c543f4e9137dc0ba",
+        "quits-b90c3a5f66ed5fe4",
+        "stim-dce624ff081fd69f",
+        "stim-026a253aac120fe7",
+        "stim-7a24114930509f3d",
+        "quits-3314ed562103630f",
+        "quits-95f3d3d373da0e29",
+        "stim-10e9ba58147893b0",
+        "quits-b9d72fae3f3c1560",
+        "quits-daee6fb152232f6e",
+        "quits-56ae8fd421d7dfca",
+        "stim-c2428ead2d999cc0",
+        "stim-bd1e8d93056ac936",
+        "quits-d87c4341f739a4c7",
+        "quits-28b972007b90361d",
+        "stim-f10013c6f24d089e",
+        "quits-4202c0ad159679d4",
+        "stim-0254f4037eae879d",
+        "quits-a404609909394d7d",
+        "quits-967c1134444d7b67",
+        "quits-cc645f3a8f2d0603",
+        "quits-b5a554271ae51e0e",
+        "quits-75fc7f6c005cc3c0",
+        "quits-2900993284d9f2e6",
+        "stim-01c976b8be115bc2",
+        "stim-b0c62f027e476c4f",
+        "stim-46106a3bdb743249",
+        "quits-3d57e08528c2ae76",
+        "stim-2c782eac6d65c6c0",
+        "stim-1ca0b0315eab0518",
+        "stim-4483532fd03ec1e0",
+        "quits-9172cb194d64acb8",
+        "quits-161afc9797edd7dc",
+        "quits-c2b97cd8d43e2b6b",
+        "stim-5c312b90e764c757",
+        "stim-9159692e2de27d4f",
+        "quits-0730c5e80e4575c3",
+        "stim-64983ee341c87217",
+        "stim-8e44e58915de238f",
+        "stim-bc899b071ea05be2",
+        "quits-1cc29223ec970dea",
+        "stim-361981309cc1e8d0",
+        "quits-0ac4c5da6e1cf198",
+        "quits-1838bc13ea439469",
+        "quits-64d31460261c74e6",
+        "stim-e0348c9db59f28b4",
+        "quits-1d28be06227ba1b5",
+        "stim-d54166ed2ab02f16"
+      ],
+      "code_grouped": [
+        "quits-0ac4c5da6e1cf198",
+        "quits-161afc9797edd7dc",
+        "quits-3b0e7f02f0decc63",
+        "quits-3d57e08528c2ae76",
+        "quits-407acf5c3309ae32",
+        "quits-41ee38e57110fd35",
+        "quits-535b13cf8552e9d7",
+        "quits-5fd23ae8dc5184d0",
+        "quits-64d31460261c74e6",
+        "quits-87c10dea23435a1c",
+        "quits-a3cc0d4becbf67f9",
+        "quits-b158d0340a3c61ee",
+        "quits-b9c31ee33491240d",
+        "quits-c98f784f207ac785",
+        "quits-cee3aeb74f5fd4d9",
+        "quits-d87c4341f739a4c7",
+        "quits-05d3715b98881b07",
+        "quits-0730c5e80e4575c3",
+        "quits-1838bc13ea439469",
+        "quits-1b7b6e2db64fdc48",
+        "quits-1cc29223ec970dea",
+        "quits-22f1d2f1ee8096e5",
+        "quits-2900993284d9f2e6",
+        "quits-3314ed562103630f",
+        "quits-3b67f3b86e83094f",
+        "quits-4c78222089308d8d",
+        "quits-55ade6b742020b75",
+        "quits-61f411bf9ff60e08",
+        "quits-64714a5d0f665b62",
+        "quits-6cdef9831355c418",
+        "quits-7610700abe69f484",
+        "quits-7858f4201478c4e8",
+        "quits-82a5fa7937469639",
+        "quits-88e5452225e6ac86",
+        "quits-8aa69266edd28037",
+        "quits-9172cb194d64acb8",
+        "quits-935f4ff732e630eb",
+        "quits-95f3d3d373da0e29",
+        "quits-9fdcd3795f1cc058",
+        "quits-a67b4b9a00e4df5e",
+        "quits-b58e45fc2b94ce68",
+        "quits-b90c3a5f66ed5fe4",
+        "quits-b9d72fae3f3c1560",
+        "quits-c0cf500b35f18fdf",
+        "quits-d1fac9145a2b58be",
+        "quits-daee6fb152232f6e",
+        "quits-f07412479e89e732",
+        "quits-f9b2e87b9226f7c4",
+        "quits-15df5fa812716122",
+        "quits-1d28be06227ba1b5",
+        "quits-27444707e4a176b3",
+        "quits-28b972007b90361d",
+        "quits-3298ebf2455e6fb5",
+        "quits-4202c0ad159679d4",
+        "quits-56ae8fd421d7dfca",
+        "quits-68b445f3cc338666",
+        "quits-71155ce05930908b",
+        "quits-7334c186cf33ca9d",
+        "quits-75fc7f6c005cc3c0",
+        "quits-7d6a28ce9007169e",
+        "quits-7fd9ccfc4d6a9fc2",
+        "quits-83b7c9d8e6eb2d45",
+        "quits-83ebf289eb2f51e2",
+        "quits-8413faeae5057047",
+        "quits-8e2d01b4d8e40e56",
+        "quits-938fb80b1c1ba298",
+        "quits-967c1134444d7b67",
+        "quits-a404609909394d7d",
+        "quits-a735d71cf972231a",
+        "quits-a95f4f8569f7c261",
+        "quits-b5790691911e5f54",
+        "quits-b5a554271ae51e0e",
+        "quits-b93dcf193beee68a",
+        "quits-bfc4684f269dd30e",
+        "quits-c2b97cd8d43e2b6b",
+        "quits-c543f4e9137dc0ba",
+        "quits-cc645f3a8f2d0603",
+        "quits-dba46711e0d82873",
+        "quits-e64d343c53434497",
+        "quits-e75e901f56f0a357",
+        "stim-01c976b8be115bc2",
+        "stim-0254f4037eae879d",
+        "stim-0a0b3e1b5a07d427",
+        "stim-1057d77c5697fec8",
+        "stim-10e9ba58147893b0",
+        "stim-16a34e5082b08d84",
+        "stim-2c782eac6d65c6c0",
+        "stim-361981309cc1e8d0",
+        "stim-46106a3bdb743249",
+        "stim-64983ee341c87217",
+        "stim-7a24114930509f3d",
+        "stim-7bfe837d5c18387f",
+        "stim-841acccad1cf2333",
+        "stim-84c56ddd22a97165",
+        "stim-85cb3e11f74c7c4d",
+        "stim-892991da9952a4ce",
+        "stim-9534381f61012ac6",
+        "stim-a5d7731e0cab6d34",
+        "stim-a9c3553113dedb70",
+        "stim-ad108635b9439352",
+        "stim-bc899b071ea05be2",
+        "stim-bd1e8d93056ac936",
+        "stim-ca670bfa9df455cb",
+        "stim-d54166ed2ab02f16",
+        "stim-d7387f443c3b3f2e",
+        "stim-db5f8caf024a4e03",
+        "stim-e6f1a3f75d6a05c9",
+        "stim-ef2874faba608eba",
+        "stim-f10013c6f24d089e",
+        "stim-fa56ea040b1508b4",
+        "stim-fb46b5824c3cf69c",
+        "stim-026a253aac120fe7",
+        "stim-03f25e7f7ca486b6",
+        "stim-1af2069871a2c924",
+        "stim-1b04724a2d678f18",
+        "stim-1ca0b0315eab0518",
+        "stim-28c4a7620af0b36d",
+        "stim-2b49b1c7b56a3599",
+        "stim-386fa19f643f9940",
+        "stim-42bcfb4807f8eb3d",
+        "stim-4483532fd03ec1e0",
+        "stim-4c5ecac178222134",
+        "stim-5c312b90e764c757",
+        "stim-657386e90096da5c",
+        "stim-77b0843a3d4691e4",
+        "stim-79adc226c7831f72",
+        "stim-8e44e58915de238f",
+        "stim-8f217331afcf5edb",
+        "stim-9159692e2de27d4f",
+        "stim-958881f24984029f",
+        "stim-adcb450f86b31f2d",
+        "stim-b0c62f027e476c4f",
+        "stim-b77de7c924d49dc4",
+        "stim-c2428ead2d999cc0",
+        "stim-c4b625c7fa7e45d5",
+        "stim-d138c5daf43031a8",
+        "stim-d7e48cf75ae34204",
+        "stim-d8c3d77daa3cdd11",
+        "stim-dce624ff081fd69f",
+        "stim-e0348c9db59f28b4",
+        "stim-f11ff89f4a549d71",
+        "stim-f9f2fc81824b415f"
+      ],
+      "noise_grouped": [
+        "stim-0254f4037eae879d",
+        "stim-10e9ba58147893b0",
+        "stim-42bcfb4807f8eb3d",
+        "stim-4483532fd03ec1e0",
+        "stim-46106a3bdb743249",
+        "stim-7bfe837d5c18387f",
+        "stim-8e44e58915de238f",
+        "stim-a5d7731e0cab6d34",
+        "stim-bd1e8d93056ac936",
+        "stim-c2428ead2d999cc0",
+        "stim-dce624ff081fd69f",
+        "stim-e0348c9db59f28b4",
+        "stim-958881f24984029f",
+        "stim-9534381f61012ac6",
+        "stim-77b0843a3d4691e4",
+        "stim-03f25e7f7ca486b6",
+        "stim-1af2069871a2c924",
+        "stim-4c5ecac178222134",
+        "stim-657386e90096da5c",
+        "stim-841acccad1cf2333",
+        "stim-85cb3e11f74c7c4d",
+        "stim-8f217331afcf5edb",
+        "stim-a9c3553113dedb70",
+        "stim-ad108635b9439352",
+        "stim-adcb450f86b31f2d",
+        "stim-bc899b071ea05be2",
+        "stim-ef2874faba608eba",
+        "stim-f9f2fc81824b415f",
+        "stim-fb46b5824c3cf69c",
+        "stim-1057d77c5697fec8",
+        "stim-28c4a7620af0b36d",
+        "stim-361981309cc1e8d0",
+        "stim-9159692e2de27d4f",
+        "stim-fa56ea040b1508b4",
+        "stim-d138c5daf43031a8",
+        "stim-e6f1a3f75d6a05c9",
+        "stim-16a34e5082b08d84",
+        "stim-1ca0b0315eab0518",
+        "stim-2b49b1c7b56a3599",
+        "stim-2c782eac6d65c6c0",
+        "stim-5c312b90e764c757",
+        "stim-79adc226c7831f72",
+        "stim-7a24114930509f3d",
+        "stim-b77de7c924d49dc4",
+        "stim-d7387f443c3b3f2e",
+        "stim-d7e48cf75ae34204",
+        "stim-db5f8caf024a4e03",
+        "stim-f10013c6f24d089e",
+        "stim-1b04724a2d678f18",
+        "stim-ca670bfa9df455cb",
+        "stim-01c976b8be115bc2",
+        "stim-026a253aac120fe7",
+        "stim-0a0b3e1b5a07d427",
+        "stim-386fa19f643f9940",
+        "stim-64983ee341c87217",
+        "stim-84c56ddd22a97165",
+        "stim-892991da9952a4ce",
+        "stim-b0c62f027e476c4f",
+        "stim-c4b625c7fa7e45d5",
+        "stim-d54166ed2ab02f16",
+        "stim-d8c3d77daa3cdd11",
+        "stim-f11ff89f4a549d71",
+        "quits-0730c5e80e4575c3",
+        "quits-15df5fa812716122",
+        "quits-161afc9797edd7dc",
+        "quits-1b7b6e2db64fdc48",
+        "quits-1d28be06227ba1b5",
+        "quits-22f1d2f1ee8096e5",
+        "quits-3298ebf2455e6fb5",
+        "quits-3314ed562103630f",
+        "quits-3d57e08528c2ae76",
+        "quits-407acf5c3309ae32",
+        "quits-4c78222089308d8d",
+        "quits-535b13cf8552e9d7",
+        "quits-5fd23ae8dc5184d0",
+        "quits-61f411bf9ff60e08",
+        "quits-64714a5d0f665b62",
+        "quits-68b445f3cc338666",
+        "quits-71155ce05930908b",
+        "quits-75fc7f6c005cc3c0",
+        "quits-7858f4201478c4e8",
+        "quits-7fd9ccfc4d6a9fc2",
+        "quits-82a5fa7937469639",
+        "quits-83ebf289eb2f51e2",
+        "quits-8413faeae5057047",
+        "quits-88e5452225e6ac86",
+        "quits-8aa69266edd28037",
+        "quits-8e2d01b4d8e40e56",
+        "quits-935f4ff732e630eb",
+        "quits-938fb80b1c1ba298",
+        "quits-a67b4b9a00e4df5e",
+        "quits-a95f4f8569f7c261",
+        "quits-b158d0340a3c61ee",
+        "quits-b5790691911e5f54",
+        "quits-b58e45fc2b94ce68",
+        "quits-b90c3a5f66ed5fe4",
+        "quits-b9d72fae3f3c1560",
+        "quits-c2b97cd8d43e2b6b",
+        "quits-cee3aeb74f5fd4d9",
+        "quits-d87c4341f739a4c7",
+        "quits-dba46711e0d82873",
+        "quits-e64d343c53434497",
+        "quits-05d3715b98881b07",
+        "quits-0ac4c5da6e1cf198",
+        "quits-1838bc13ea439469",
+        "quits-1cc29223ec970dea",
+        "quits-27444707e4a176b3",
+        "quits-28b972007b90361d",
+        "quits-2900993284d9f2e6",
+        "quits-3b0e7f02f0decc63",
+        "quits-3b67f3b86e83094f",
+        "quits-41ee38e57110fd35",
+        "quits-4202c0ad159679d4",
+        "quits-55ade6b742020b75",
+        "quits-56ae8fd421d7dfca",
+        "quits-64d31460261c74e6",
+        "quits-6cdef9831355c418",
+        "quits-7334c186cf33ca9d",
+        "quits-7610700abe69f484",
+        "quits-7d6a28ce9007169e",
+        "quits-83b7c9d8e6eb2d45",
+        "quits-87c10dea23435a1c",
+        "quits-9172cb194d64acb8",
+        "quits-95f3d3d373da0e29",
+        "quits-967c1134444d7b67",
+        "quits-9fdcd3795f1cc058",
+        "quits-a3cc0d4becbf67f9",
+        "quits-a404609909394d7d",
+        "quits-a735d71cf972231a",
+        "quits-b5a554271ae51e0e",
+        "quits-b93dcf193beee68a",
+        "quits-b9c31ee33491240d",
+        "quits-bfc4684f269dd30e",
+        "quits-c0cf500b35f18fdf",
+        "quits-c543f4e9137dc0ba",
+        "quits-c98f784f207ac785",
+        "quits-cc645f3a8f2d0603",
+        "quits-d1fac9145a2b58be",
+        "quits-daee6fb152232f6e",
+        "quits-e75e901f56f0a357",
+        "quits-f07412479e89e732",
+        "quits-f9b2e87b9226f7c4"
+      ],
+      "decoder_grouped": [
+        "quits-05d3715b98881b07",
+        "quits-0ac4c5da6e1cf198",
+        "quits-161afc9797edd7dc",
+        "quits-1b7b6e2db64fdc48",
+        "quits-1cc29223ec970dea",
+        "quits-1d28be06227ba1b5",
+        "quits-28b972007b90361d",
+        "quits-2900993284d9f2e6",
+        "quits-3b0e7f02f0decc63",
+        "quits-3d57e08528c2ae76",
+        "quits-407acf5c3309ae32",
+        "quits-41ee38e57110fd35",
+        "quits-535b13cf8552e9d7",
+        "quits-5fd23ae8dc5184d0",
+        "quits-61f411bf9ff60e08",
+        "quits-64714a5d0f665b62",
+        "quits-64d31460261c74e6",
+        "quits-6cdef9831355c418",
+        "quits-71155ce05930908b",
+        "quits-7d6a28ce9007169e",
+        "quits-82a5fa7937469639",
+        "quits-83b7c9d8e6eb2d45",
+        "quits-8413faeae5057047",
+        "quits-87c10dea23435a1c",
+        "quits-8aa69266edd28037",
+        "quits-95f3d3d373da0e29",
+        "quits-a3cc0d4becbf67f9",
+        "quits-a404609909394d7d",
+        "quits-a67b4b9a00e4df5e",
+        "quits-a735d71cf972231a",
+        "quits-a95f4f8569f7c261",
+        "quits-b158d0340a3c61ee",
+        "quits-b5790691911e5f54",
+        "quits-b90c3a5f66ed5fe4",
+        "quits-b9c31ee33491240d",
+        "quits-b9d72fae3f3c1560",
+        "quits-bfc4684f269dd30e",
+        "quits-c2b97cd8d43e2b6b",
+        "quits-c98f784f207ac785",
+        "quits-cc645f3a8f2d0603",
+        "quits-cee3aeb74f5fd4d9",
+        "quits-d1fac9145a2b58be",
+        "quits-d87c4341f739a4c7",
+        "quits-dba46711e0d82873",
+        "quits-e64d343c53434497",
+        "quits-e75e901f56f0a357",
+        "quits-f07412479e89e732",
+        "quits-f9b2e87b9226f7c4",
+        "quits-0730c5e80e4575c3",
+        "quits-15df5fa812716122",
+        "quits-1838bc13ea439469",
+        "quits-22f1d2f1ee8096e5",
+        "quits-27444707e4a176b3",
+        "quits-3298ebf2455e6fb5",
+        "quits-3314ed562103630f",
+        "quits-3b67f3b86e83094f",
+        "quits-4202c0ad159679d4",
+        "quits-4c78222089308d8d",
+        "quits-55ade6b742020b75",
+        "quits-56ae8fd421d7dfca",
+        "quits-68b445f3cc338666",
+        "quits-7334c186cf33ca9d",
+        "quits-75fc7f6c005cc3c0",
+        "quits-7610700abe69f484",
+        "quits-7858f4201478c4e8",
+        "quits-7fd9ccfc4d6a9fc2",
+        "quits-83ebf289eb2f51e2",
+        "quits-88e5452225e6ac86",
+        "quits-8e2d01b4d8e40e56",
+        "quits-9172cb194d64acb8",
+        "quits-935f4ff732e630eb",
+        "quits-938fb80b1c1ba298",
+        "quits-967c1134444d7b67",
+        "quits-9fdcd3795f1cc058",
+        "quits-b58e45fc2b94ce68",
+        "quits-b5a554271ae51e0e",
+        "quits-b93dcf193beee68a",
+        "quits-c0cf500b35f18fdf",
+        "quits-c543f4e9137dc0ba",
+        "quits-daee6fb152232f6e",
+        "stim-01c976b8be115bc2",
+        "stim-0254f4037eae879d",
+        "stim-026a253aac120fe7",
+        "stim-03f25e7f7ca486b6",
+        "stim-0a0b3e1b5a07d427",
+        "stim-1057d77c5697fec8",
+        "stim-10e9ba58147893b0",
+        "stim-16a34e5082b08d84",
+        "stim-1af2069871a2c924",
+        "stim-1b04724a2d678f18",
+        "stim-1ca0b0315eab0518",
+        "stim-28c4a7620af0b36d",
+        "stim-2b49b1c7b56a3599",
+        "stim-2c782eac6d65c6c0",
+        "stim-361981309cc1e8d0",
+        "stim-386fa19f643f9940",
+        "stim-42bcfb4807f8eb3d",
+        "stim-4483532fd03ec1e0",
+        "stim-46106a3bdb743249",
+        "stim-4c5ecac178222134",
+        "stim-5c312b90e764c757",
+        "stim-64983ee341c87217",
+        "stim-657386e90096da5c",
+        "stim-77b0843a3d4691e4",
+        "stim-79adc226c7831f72",
+        "stim-7a24114930509f3d",
+        "stim-7bfe837d5c18387f",
+        "stim-841acccad1cf2333",
+        "stim-84c56ddd22a97165",
+        "stim-85cb3e11f74c7c4d",
+        "stim-892991da9952a4ce",
+        "stim-8e44e58915de238f",
+        "stim-8f217331afcf5edb",
+        "stim-9159692e2de27d4f",
+        "stim-9534381f61012ac6",
+        "stim-958881f24984029f",
+        "stim-a5d7731e0cab6d34",
+        "stim-a9c3553113dedb70",
+        "stim-ad108635b9439352",
+        "stim-adcb450f86b31f2d",
+        "stim-b0c62f027e476c4f",
+        "stim-b77de7c924d49dc4",
+        "stim-bc899b071ea05be2",
+        "stim-bd1e8d93056ac936",
+        "stim-c2428ead2d999cc0",
+        "stim-c4b625c7fa7e45d5",
+        "stim-ca670bfa9df455cb",
+        "stim-d138c5daf43031a8",
+        "stim-d54166ed2ab02f16",
+        "stim-d7387f443c3b3f2e",
+        "stim-d7e48cf75ae34204",
+        "stim-d8c3d77daa3cdd11",
+        "stim-db5f8caf024a4e03",
+        "stim-dce624ff081fd69f",
+        "stim-e0348c9db59f28b4",
+        "stim-e6f1a3f75d6a05c9",
+        "stim-ef2874faba608eba",
+        "stim-f10013c6f24d089e",
+        "stim-f11ff89f4a549d71",
+        "stim-f9f2fc81824b415f",
+        "stim-fa56ea040b1508b4",
+        "stim-fb46b5824c3cf69c"
+      ],
+      "revisit": [
+        "stim-a5d7731e0cab6d34",
+        "stim-7bfe837d5c18387f",
+        "stim-841acccad1cf2333",
+        "stim-bc899b071ea05be2",
+        "stim-7a24114930509f3d",
+        "stim-f10013c6f24d089e",
+        "stim-64983ee341c87217",
+        "stim-0a0b3e1b5a07d427",
+        "stim-bd1e8d93056ac936",
+        "stim-46106a3bdb743249",
+        "stim-fb46b5824c3cf69c",
+        "stim-ef2874faba608eba",
+        "stim-d7387f443c3b3f2e",
+        "stim-db5f8caf024a4e03",
+        "stim-84c56ddd22a97165",
+        "stim-01c976b8be115bc2",
+        "stim-0254f4037eae879d",
+        "stim-10e9ba58147893b0",
+        "stim-a9c3553113dedb70",
+        "stim-ad108635b9439352",
+        "stim-16a34e5082b08d84",
+        "stim-2c782eac6d65c6c0",
+        "stim-d54166ed2ab02f16",
+        "stim-892991da9952a4ce",
+        "stim-e0348c9db59f28b4",
+        "stim-c2428ead2d999cc0",
+        "stim-1af2069871a2c924",
+        "stim-4c5ecac178222134",
+        "stim-b77de7c924d49dc4",
+        "stim-1ca0b0315eab0518",
+        "stim-c4b625c7fa7e45d5",
+        "stim-b0c62f027e476c4f",
+        "stim-4483532fd03ec1e0",
+        "stim-dce624ff081fd69f",
+        "stim-8f217331afcf5edb",
+        "stim-657386e90096da5c",
+        "stim-79adc226c7831f72",
+        "stim-d7e48cf75ae34204",
+        "stim-d8c3d77daa3cdd11",
+        "stim-f11ff89f4a549d71",
+        "stim-42bcfb4807f8eb3d",
+        "stim-8e44e58915de238f",
+        "stim-adcb450f86b31f2d",
+        "stim-f9f2fc81824b415f",
+        "stim-2b49b1c7b56a3599",
+        "stim-5c312b90e764c757",
+        "stim-386fa19f643f9940",
+        "stim-026a253aac120fe7",
+        "stim-ca670bfa9df455cb",
+        "stim-77b0843a3d4691e4",
+        "stim-9534381f61012ac6",
+        "stim-28c4a7620af0b36d",
+        "stim-fa56ea040b1508b4",
+        "stim-958881f24984029f",
+        "stim-1057d77c5697fec8",
+        "stim-1b04724a2d678f18",
+        "stim-85cb3e11f74c7c4d",
+        "stim-361981309cc1e8d0",
+        "stim-e6f1a3f75d6a05c9",
+        "stim-03f25e7f7ca486b6",
+        "stim-9159692e2de27d4f",
+        "stim-d138c5daf43031a8",
+        "quits-3d57e08528c2ae76",
+        "quits-d87c4341f739a4c7",
+        "quits-535b13cf8552e9d7",
+        "quits-407acf5c3309ae32",
+        "quits-c98f784f207ac785",
+        "quits-41ee38e57110fd35",
+        "quits-3b0e7f02f0decc63",
+        "quits-a3cc0d4becbf67f9",
+        "quits-161afc9797edd7dc",
+        "quits-5fd23ae8dc5184d0",
+        "quits-cee3aeb74f5fd4d9",
+        "quits-b158d0340a3c61ee",
+        "quits-64d31460261c74e6",
+        "quits-0ac4c5da6e1cf198",
+        "quits-b9c31ee33491240d",
+        "quits-87c10dea23435a1c",
+        "quits-0730c5e80e4575c3",
+        "quits-88e5452225e6ac86",
+        "quits-b58e45fc2b94ce68",
+        "quits-7858f4201478c4e8",
+        "quits-7610700abe69f484",
+        "quits-9fdcd3795f1cc058",
+        "quits-daee6fb152232f6e",
+        "quits-3b67f3b86e83094f",
+        "quits-8aa69266edd28037",
+        "quits-64714a5d0f665b62",
+        "quits-b9d72fae3f3c1560",
+        "quits-61f411bf9ff60e08",
+        "quits-1cc29223ec970dea",
+        "quits-d1fac9145a2b58be",
+        "quits-2900993284d9f2e6",
+        "quits-f9b2e87b9226f7c4",
+        "quits-935f4ff732e630eb",
+        "quits-22f1d2f1ee8096e5",
+        "quits-3314ed562103630f",
+        "quits-4c78222089308d8d",
+        "quits-55ade6b742020b75",
+        "quits-1838bc13ea439469",
+        "quits-c0cf500b35f18fdf",
+        "quits-9172cb194d64acb8",
+        "quits-1b7b6e2db64fdc48",
+        "quits-a67b4b9a00e4df5e",
+        "quits-82a5fa7937469639",
+        "quits-b90c3a5f66ed5fe4",
+        "quits-f07412479e89e732",
+        "quits-6cdef9831355c418",
+        "quits-95f3d3d373da0e29",
+        "quits-05d3715b98881b07",
+        "quits-68b445f3cc338666",
+        "quits-15df5fa812716122",
+        "quits-3298ebf2455e6fb5",
+        "quits-8e2d01b4d8e40e56",
+        "quits-b5a554271ae51e0e",
+        "quits-967c1134444d7b67",
+        "quits-b93dcf193beee68a",
+        "quits-27444707e4a176b3",
+        "quits-8413faeae5057047",
+        "quits-71155ce05930908b",
+        "quits-e64d343c53434497",
+        "quits-c2b97cd8d43e2b6b",
+        "quits-bfc4684f269dd30e",
+        "quits-cc645f3a8f2d0603",
+        "quits-28b972007b90361d",
+        "quits-a404609909394d7d",
+        "quits-75fc7f6c005cc3c0",
+        "quits-938fb80b1c1ba298",
+        "quits-83ebf289eb2f51e2",
+        "quits-7fd9ccfc4d6a9fc2",
+        "quits-7334c186cf33ca9d",
+        "quits-56ae8fd421d7dfca",
+        "quits-c543f4e9137dc0ba",
+        "quits-4202c0ad159679d4",
+        "quits-b5790691911e5f54",
+        "quits-dba46711e0d82873",
+        "quits-a95f4f8569f7c261",
+        "quits-1d28be06227ba1b5",
+        "quits-7d6a28ce9007169e",
+        "quits-e75e901f56f0a357",
+        "quits-a735d71cf972231a",
+        "quits-83b7c9d8e6eb2d45",
+        "stim-a5d7731e0cab6d34",
+        "stim-7a24114930509f3d",
+        "stim-bd1e8d93056ac936",
+        "stim-d7387f443c3b3f2e",
+        "stim-0254f4037eae879d",
+        "stim-16a34e5082b08d84",
+        "stim-e0348c9db59f28b4",
+        "stim-b77de7c924d49dc4",
+        "stim-4483532fd03ec1e0",
+        "stim-79adc226c7831f72",
+        "stim-42bcfb4807f8eb3d",
+        "stim-2b49b1c7b56a3599",
+        "stim-ca670bfa9df455cb",
+        "stim-fa56ea040b1508b4",
+        "stim-85cb3e11f74c7c4d",
+        "stim-9159692e2de27d4f",
+        "quits-535b13cf8552e9d7",
+        "quits-3b0e7f02f0decc63",
+        "quits-cee3aeb74f5fd4d9",
+        "quits-b9c31ee33491240d",
+        "quits-b58e45fc2b94ce68",
+        "quits-daee6fb152232f6e",
+        "quits-b9d72fae3f3c1560",
+        "quits-2900993284d9f2e6",
+        "quits-3314ed562103630f",
+        "quits-c0cf500b35f18fdf",
+        "quits-82a5fa7937469639",
+        "quits-95f3d3d373da0e29",
+        "quits-3298ebf2455e6fb5",
+        "quits-b93dcf193beee68a",
+        "quits-e64d343c53434497",
+        "quits-28b972007b90361d",
+        "quits-83ebf289eb2f51e2",
+        "quits-c543f4e9137dc0ba",
+        "quits-a95f4f8569f7c261",
+        "quits-a735d71cf972231a"
+      ]
+    },
+    "faults": [
+      {
+        "project": "Stim",
+        "producer": "circuit",
+        "coordinates": [
+          "distance"
+        ],
+        "fault_type": "missing_direct_dependency",
+        "split": "development"
+      },
+      {
+        "project": "Stim",
+        "producer": "circuit",
+        "coordinates": [
+          "rounds"
+        ],
+        "fault_type": "missing_direct_dependency",
+        "split": "development"
+      },
+      {
+        "project": "Stim",
+        "producer": "circuit",
+        "coordinates": [
+          "physical_error_rate"
+        ],
+        "fault_type": "missing_direct_dependency",
+        "split": "development"
+      },
+      {
+        "project": "Stim",
+        "producer": "circuit",
+        "coordinates": [
+          "distance",
+          "rounds"
+        ],
+        "fault_type": "multiple_omissions",
+        "split": "holdout"
+      },
+      {
+        "project": "Stim",
+        "producer": "circuit",
+        "coordinates": [
+          "distance",
+          "physical_error_rate"
+        ],
+        "fault_type": "multiple_omissions",
+        "split": "holdout"
+      },
+      {
+        "project": "Stim",
+        "producer": "circuit",
+        "coordinates": [
+          "rounds",
+          "physical_error_rate"
+        ],
+        "fault_type": "multiple_omissions",
+        "split": "holdout"
+      },
+      {
+        "project": "Stim",
+        "producer": "dem",
+        "coordinates": [
+          "decompose_errors"
+        ],
+        "fault_type": "missing_direct_dependency",
+        "split": "holdout"
+      },
+      {
+        "project": "Stim",
+        "producer": "samples",
+        "coordinates": [
+          "shots"
+        ],
+        "fault_type": "missing_direct_dependency",
+        "split": "holdout"
+      },
+      {
+        "project": "Stim",
+        "producer": "samples",
+        "coordinates": [
+          "sampler_seed"
+        ],
+        "fault_type": "missing_direct_dependency",
+        "split": "holdout"
+      },
+      {
+        "project": "Stim",
+        "producer": "samples",
+        "coordinates": [
+          "shots",
+          "sampler_seed"
+        ],
+        "fault_type": "multiple_omissions",
+        "split": "holdout"
+      },
+      {
+        "project": "Stim",
+        "producer": "circuit",
+        "coordinates": [],
+        "fault_type": "stale_circuit",
+        "split": "holdout"
+      },
+      {
+        "project": "Stim",
+        "producer": "dem",
+        "coordinates": [],
+        "fault_type": "stale_dem",
+        "split": "holdout"
+      },
+      {
+        "project": "Stim",
+        "producer": "circuit",
+        "coordinates": [],
+        "fault_type": "version_mismatch",
+        "split": "holdout"
+      },
+      {
+        "project": "Quits",
+        "producer": "code",
+        "coordinates": [
+          "code"
+        ],
+        "fault_type": "missing_direct_dependency",
+        "split": "development"
+      },
+      {
+        "project": "Quits",
+        "producer": "circuit",
+        "coordinates": [
+          "code"
+        ],
+        "fault_type": "missing_direct_dependency",
+        "split": "development"
+      },
+      {
+        "project": "Quits",
+        "producer": "circuit",
+        "coordinates": [
+          "extractor"
+        ],
+        "fault_type": "missing_direct_dependency",
+        "split": "development"
+      },
+      {
+        "project": "Quits",
+        "producer": "circuit",
+        "coordinates": [
+          "noise"
+        ],
+        "fault_type": "missing_direct_dependency",
+        "split": "development"
+      },
+      {
+        "project": "Quits",
+        "producer": "circuit",
+        "coordinates": [
+          "rounds"
+        ],
+        "fault_type": "missing_direct_dependency",
+        "split": "development"
+      },
+      {
+        "project": "Quits",
+        "producer": "circuit",
+        "coordinates": [
+          "code",
+          "extractor"
+        ],
+        "fault_type": "multiple_omissions",
+        "split": "holdout"
+      },
+      {
+        "project": "Quits",
+        "producer": "circuit",
+        "coordinates": [
+          "code",
+          "noise"
+        ],
+        "fault_type": "multiple_omissions",
+        "split": "holdout"
+      },
+      {
+        "project": "Quits",
+        "producer": "circuit",
+        "coordinates": [
+          "code",
+          "rounds"
+        ],
+        "fault_type": "multiple_omissions",
+        "split": "holdout"
+      },
+      {
+        "project": "Quits",
+        "producer": "circuit",
+        "coordinates": [
+          "extractor",
+          "noise"
+        ],
+        "fault_type": "multiple_omissions",
+        "split": "holdout"
+      },
+      {
+        "project": "Quits",
+        "producer": "circuit",
+        "coordinates": [
+          "extractor",
+          "rounds"
+        ],
+        "fault_type": "multiple_omissions",
+        "split": "holdout"
+      },
+      {
+        "project": "Quits",
+        "producer": "circuit",
+        "coordinates": [
+          "noise",
+          "rounds"
+        ],
+        "fault_type": "multiple_omissions",
+        "split": "holdout"
+      },
+      {
+        "project": "Quits",
+        "producer": "dem",
+        "coordinates": [
+          "decompose_errors"
+        ],
+        "fault_type": "missing_direct_dependency",
+        "split": "holdout"
+      },
+      {
+        "project": "Quits",
+        "producer": "samples",
+        "coordinates": [
+          "shots"
+        ],
+        "fault_type": "missing_direct_dependency",
+        "split": "holdout"
+      },
+      {
+        "project": "Quits",
+        "producer": "samples",
+        "coordinates": [
+          "sampler_seed"
+        ],
+        "fault_type": "missing_direct_dependency",
+        "split": "holdout"
+      },
+      {
+        "project": "Quits",
+        "producer": "samples",
+        "coordinates": [
+          "shots",
+          "sampler_seed"
+        ],
+        "fault_type": "multiple_omissions",
+        "split": "holdout"
+      },
+      {
+        "project": "Quits",
+        "producer": "predictions",
+        "coordinates": [
+          "decoder"
+        ],
+        "fault_type": "missing_direct_dependency",
+        "split": "holdout"
+      },
+      {
+        "project": "Quits",
+        "producer": "predictions",
+        "coordinates": [
+          "decoder_seed"
+        ],
+        "fault_type": "missing_direct_dependency",
+        "split": "holdout"
+      },
+      {
+        "project": "Quits",
+        "producer": "predictions",
+        "coordinates": [
+          "decoder",
+          "decoder_seed"
+        ],
+        "fault_type": "multiple_omissions",
+        "split": "holdout"
+      },
+      {
+        "project": "Quits",
+        "producer": "circuit",
+        "coordinates": [],
+        "fault_type": "stale_circuit",
+        "split": "holdout"
+      },
+      {
+        "project": "Quits",
+        "producer": "dem",
+        "coordinates": [],
+        "fault_type": "stale_dem",
+        "split": "holdout"
+      },
+      {
+        "project": "Quits",
+        "producer": "circuit",
+        "coordinates": [],
+        "fault_type": "version_mismatch",
+        "split": "holdout"
+      }
+    ],
+    "counts": {
+      "designs": 142,
+      "development": 79,
+      "holdout": 63,
+      "stim": 62,
+      "quits": 80,
+      "faults": 34
+    }
+  },
+  "precheck": [
+    {
+      "project": "Stim",
+      "case": "d3-r2",
+      "status": "passed",
+      "wall_s": 0.002857399987988174,
+      "shots": 4
+    },
+    {
+      "project": "Stim",
+      "case": "d3-r3",
+      "status": "passed",
+      "wall_s": 0.0018262999947182834,
+      "shots": 4
+    },
+    {
+      "project": "Stim",
+      "case": "d3-r5",
+      "status": "passed",
+      "wall_s": 0.0033358999935444444,
+      "shots": 4
+    },
+    {
+      "project": "Stim",
+      "case": "d5-r2",
+      "status": "passed",
+      "wall_s": 0.0034679999807849526,
+      "shots": 4
+    },
+    {
+      "project": "Stim",
+      "case": "d5-r3",
+      "status": "passed",
+      "wall_s": 0.005455700011225417,
+      "shots": 4
+    },
+    {
+      "project": "Stim",
+      "case": "d5-r5",
+      "status": "passed",
+      "wall_s": 0.01075360001414083,
+      "shots": 4
+    },
+    {
+      "project": "Quits",
+      "case": "BB-zxcoloration-BP-OSD",
+      "status": "passed",
+      "wall_s": 0.3298605000018142,
+      "shots": 4
+    },
+    {
+      "project": "Quits",
+      "case": "BB-custom-BP-OSD",
+      "status": "passed",
+      "wall_s": 0.08316190002369694,
+      "shots": 4
+    },
+    {
+      "project": "Quits",
+      "case": "HGP-zxcoloration-PyMatching",
+      "status": "passed",
+      "wall_s": 0.0141079000022728,
+      "shots": 4
+    },
+    {
+      "project": "Quits",
+      "case": "HGP-zxcoloration-BP-OSD",
+      "status": "passed",
+      "wall_s": 0.017272099998081103,
+      "shots": 4
+    },
+    {
+      "project": "Quits",
+      "case": "HGP-cardinal-PyMatching",
+      "status": "passed",
+      "wall_s": 0.016769100009696558,
+      "shots": 4
+    },
+    {
+      "project": "Quits",
+      "case": "HGP-cardinal-BP-OSD",
+      "status": "passed",
+      "wall_s": 0.017520900000818074,
+      "shots": 4
+    },
+    {
+      "project": "Quits",
+      "case": "QLP-zxcoloration-PyMatching",
+      "status": "passed",
+      "wall_s": 0.43464350001886487,
+      "shots": 4
+    },
+    {
+      "project": "Quits",
+      "case": "QLP-zxcoloration-BP-OSD",
+      "status": "passed",
+      "wall_s": 0.4213039000169374,
+      "shots": 4
+    },
+    {
+      "project": "Quits",
+      "case": "QLP-cardinal-PyMatching",
+      "status": "passed",
+      "wall_s": 0.583506099996157,
+      "shots": 4
+    },
+    {
+      "project": "Quits",
+      "case": "QLP-cardinal-BP-OSD",
+      "status": "passed",
+      "wall_s": 0.5865003000071738,
+      "shots": 4
+    }
+  ],
+  "ground_truth": {
+    "g1": {
+      "label_type": "G1 manual Read Dependency",
+      "rows": [
+        {
+          "project": "Stim",
+          "producer": "circuit",
+          "coordinate": "distance",
+          "dependency_type": "Read Dependency",
+          "source_evidence": "src/tcad_incremental/workflows/stim_memory.py::circuit",
+          "independence": "Analyst interface review before runtime labels"
+        },
+        {
+          "project": "Stim",
+          "producer": "circuit",
+          "coordinate": "rounds",
+          "dependency_type": "Read Dependency",
+          "source_evidence": "src/tcad_incremental/workflows/stim_memory.py::circuit",
+          "independence": "Analyst interface review before runtime labels"
+        },
+        {
+          "project": "Stim",
+          "producer": "circuit",
+          "coordinate": "physical_error_rate",
+          "dependency_type": "Read Dependency",
+          "source_evidence": "src/tcad_incremental/workflows/stim_memory.py::circuit",
+          "independence": "Analyst interface review before runtime labels"
+        },
+        {
+          "project": "Stim",
+          "producer": "dem",
+          "coordinate": "decompose_errors",
+          "dependency_type": "Read Dependency",
+          "source_evidence": "src/tcad_incremental/workflows/stim_memory.py::dem",
+          "independence": "Analyst interface review before runtime labels"
+        },
+        {
+          "project": "Stim",
+          "producer": "samples",
+          "coordinate": "shots",
+          "dependency_type": "Read Dependency",
+          "source_evidence": "src/tcad_incremental/workflows/stim_memory.py::samples",
+          "independence": "Analyst interface review before runtime labels"
+        },
+        {
+          "project": "Stim",
+          "producer": "samples",
+          "coordinate": "sampler_seed",
+          "dependency_type": "Read Dependency",
+          "source_evidence": "src/tcad_incremental/workflows/stim_memory.py::samples",
+          "independence": "Analyst interface review before runtime labels"
+        },
+        {
+          "project": "Quits",
+          "producer": "code",
+          "coordinate": "code",
+          "dependency_type": "Read Dependency",
+          "source_evidence": "src/tcad_incremental/workflows/quits_memory.py::code",
+          "independence": "Analyst interface review before runtime labels"
+        },
+        {
+          "project": "Quits",
+          "producer": "circuit",
+          "coordinate": "code",
+          "dependency_type": "Read Dependency",
+          "source_evidence": "src/tcad_incremental/workflows/quits_memory.py::circuit; third_party/quits-0f36b8c5a9b81d6b7be0cef2c81c61b5850c0452/src/quits/qldpc_code/base.py:115-119",
+          "independence": "Analyst interface review before runtime labels"
+        },
+        {
+          "project": "Quits",
+          "producer": "circuit",
+          "coordinate": "extractor",
+          "dependency_type": "Read Dependency",
+          "source_evidence": "src/tcad_incremental/workflows/quits_memory.py::circuit; third_party/quits-0f36b8c5a9b81d6b7be0cef2c81c61b5850c0452/src/quits/qldpc_code/base.py:115-119",
+          "independence": "Analyst interface review before runtime labels"
+        },
+        {
+          "project": "Quits",
+          "producer": "circuit",
+          "coordinate": "noise",
+          "dependency_type": "Read Dependency",
+          "source_evidence": "src/tcad_incremental/workflows/quits_memory.py::circuit; third_party/quits-0f36b8c5a9b81d6b7be0cef2c81c61b5850c0452/src/quits/qldpc_code/base.py:115-119",
+          "independence": "Analyst interface review before runtime labels"
+        },
+        {
+          "project": "Quits",
+          "producer": "circuit",
+          "coordinate": "rounds",
+          "dependency_type": "Read Dependency",
+          "source_evidence": "src/tcad_incremental/workflows/quits_memory.py::circuit; third_party/quits-0f36b8c5a9b81d6b7be0cef2c81c61b5850c0452/src/quits/qldpc_code/base.py:115-119",
+          "independence": "Analyst interface review before runtime labels"
+        },
+        {
+          "project": "Quits",
+          "producer": "dem",
+          "coordinate": "decompose_errors",
+          "dependency_type": "Read Dependency",
+          "source_evidence": "src/tcad_incremental/workflows/quits_memory.py::dem",
+          "independence": "Analyst interface review before runtime labels"
+        },
+        {
+          "project": "Quits",
+          "producer": "samples",
+          "coordinate": "shots",
+          "dependency_type": "Read Dependency",
+          "source_evidence": "src/tcad_incremental/workflows/quits_memory.py::samples",
+          "independence": "Analyst interface review before runtime labels"
+        },
+        {
+          "project": "Quits",
+          "producer": "samples",
+          "coordinate": "sampler_seed",
+          "dependency_type": "Read Dependency",
+          "source_evidence": "src/tcad_incremental/workflows/quits_memory.py::samples",
+          "independence": "Analyst interface review before runtime labels"
+        },
+        {
+          "project": "Quits",
+          "producer": "predictions",
+          "coordinate": "decoder",
+          "dependency_type": "Read Dependency",
+          "source_evidence": "src/tcad_incremental/workflows/quits_memory.py::predictions",
+          "independence": "Analyst interface review before runtime labels"
+        },
+        {
+          "project": "Quits",
+          "producer": "predictions",
+          "coordinate": "decoder_seed",
+          "dependency_type": "Read Dependency",
+          "source_evidence": "src/tcad_incremental/workflows/quits_memory.py::predictions",
+          "independence": "Analyst interface review before runtime labels"
+        }
+      ]
+    },
+    "g2": [
+      {
+        "name": "stim-base",
+        "project": "Stim",
+        "split": "development",
+        "configuration": {
+          "distance": 3,
+          "rounds": 3,
+          "physical_error_rate": 0.001,
+          "decompose_errors": true,
+          "shots": 16,
+          "sampler_seed": 7
+        },
+        "rows": [
+          {
+            "producer": "circuit",
+            "configuration_reads": [
+              "distance",
+              "physical_error_rate",
+              "rounds"
+            ],
+            "predecessor_reads": [],
+            "global_snapshots": []
+          },
+          {
+            "producer": "dem",
+            "configuration_reads": [
+              "decompose_errors"
+            ],
+            "predecessor_reads": [
+              "circuit"
+            ],
+            "global_snapshots": []
+          },
+          {
+            "producer": "samples",
+            "configuration_reads": [
+              "sampler_seed",
+              "shots"
+            ],
+            "predecessor_reads": [
+              "circuit"
+            ],
+            "global_snapshots": []
+          },
+          {
+            "producer": "predictions",
+            "configuration_reads": [],
+            "predecessor_reads": [
+              "dem",
+              "samples"
+            ],
+            "global_snapshots": []
+          },
+          {
+            "producer": "logical_failure",
+            "configuration_reads": [],
+            "predecessor_reads": [
+              "predictions",
+              "samples"
+            ],
+            "global_snapshots": []
+          }
+        ]
+      },
+      {
+        "name": "quits-bb",
+        "project": "Quits",
+        "split": "development",
+        "configuration": {
+          "code": "BB",
+          "extractor": "zxcoloration",
+          "noise": "SD6",
+          "rounds": 2,
+          "decompose_errors": false,
+          "shots": 8,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        },
+        "rows": [
+          {
+            "producer": "code",
+            "configuration_reads": [
+              "code"
+            ],
+            "predecessor_reads": [],
+            "global_snapshots": []
+          },
+          {
+            "producer": "circuit",
+            "configuration_reads": [
+              "code",
+              "extractor",
+              "noise",
+              "rounds"
+            ],
+            "predecessor_reads": [],
+            "global_snapshots": [
+              "NOISE_PARAMETERS"
+            ]
+          },
+          {
+            "producer": "dem",
+            "configuration_reads": [
+              "decompose_errors"
+            ],
+            "predecessor_reads": [
+              "circuit"
+            ],
+            "global_snapshots": []
+          },
+          {
+            "producer": "samples",
+            "configuration_reads": [
+              "sampler_seed",
+              "shots"
+            ],
+            "predecessor_reads": [
+              "circuit"
+            ],
+            "global_snapshots": []
+          },
+          {
+            "producer": "predictions",
+            "configuration_reads": [
+              "decoder",
+              "decoder_seed"
+            ],
+            "predecessor_reads": [
+              "dem",
+              "samples"
+            ],
+            "global_snapshots": []
+          },
+          {
+            "producer": "logical_failure",
+            "configuration_reads": [],
+            "predecessor_reads": [
+              "predictions",
+              "samples"
+            ],
+            "global_snapshots": []
+          }
+        ]
+      },
+      {
+        "name": "quits-hgp",
+        "project": "Quits",
+        "split": "development",
+        "configuration": {
+          "code": "HGP",
+          "extractor": "zxcoloration",
+          "noise": "SD6",
+          "rounds": 2,
+          "decompose_errors": true,
+          "shots": 8,
+          "sampler_seed": 7,
+          "decoder": "PyMatching",
+          "decoder_seed": 13
+        },
+        "rows": [
+          {
+            "producer": "code",
+            "configuration_reads": [
+              "code"
+            ],
+            "predecessor_reads": [],
+            "global_snapshots": []
+          },
+          {
+            "producer": "circuit",
+            "configuration_reads": [
+              "code",
+              "extractor",
+              "noise",
+              "rounds"
+            ],
+            "predecessor_reads": [],
+            "global_snapshots": [
+              "NOISE_PARAMETERS"
+            ]
+          },
+          {
+            "producer": "dem",
+            "configuration_reads": [
+              "decompose_errors"
+            ],
+            "predecessor_reads": [
+              "circuit"
+            ],
+            "global_snapshots": []
+          },
+          {
+            "producer": "samples",
+            "configuration_reads": [
+              "sampler_seed",
+              "shots"
+            ],
+            "predecessor_reads": [
+              "circuit"
+            ],
+            "global_snapshots": []
+          },
+          {
+            "producer": "predictions",
+            "configuration_reads": [
+              "decoder"
+            ],
+            "predecessor_reads": [
+              "dem",
+              "samples"
+            ],
+            "global_snapshots": []
+          },
+          {
+            "producer": "logical_failure",
+            "configuration_reads": [],
+            "predecessor_reads": [
+              "predictions",
+              "samples"
+            ],
+            "global_snapshots": []
+          }
+        ]
+      },
+      {
+        "name": "quits-qlp",
+        "project": "Quits",
+        "split": "holdout",
+        "configuration": {
+          "code": "QLP",
+          "extractor": "zxcoloration",
+          "noise": "SD6",
+          "rounds": 2,
+          "decompose_errors": true,
+          "shots": 8,
+          "sampler_seed": 7,
+          "decoder": "PyMatching",
+          "decoder_seed": 13
+        },
+        "rows": [
+          {
+            "producer": "code",
+            "configuration_reads": [
+              "code"
+            ],
+            "predecessor_reads": [],
+            "global_snapshots": []
+          },
+          {
+            "producer": "circuit",
+            "configuration_reads": [
+              "code",
+              "extractor",
+              "noise",
+              "rounds"
+            ],
+            "predecessor_reads": [],
+            "global_snapshots": [
+              "NOISE_PARAMETERS"
+            ]
+          },
+          {
+            "producer": "dem",
+            "configuration_reads": [
+              "decompose_errors"
+            ],
+            "predecessor_reads": [
+              "circuit"
+            ],
+            "global_snapshots": []
+          },
+          {
+            "producer": "samples",
+            "configuration_reads": [
+              "sampler_seed",
+              "shots"
+            ],
+            "predecessor_reads": [
+              "circuit"
+            ],
+            "global_snapshots": []
+          },
+          {
+            "producer": "predictions",
+            "configuration_reads": [
+              "decoder"
+            ],
+            "predecessor_reads": [
+              "dem",
+              "samples"
+            ],
+            "global_snapshots": []
+          },
+          {
+            "producer": "logical_failure",
+            "configuration_reads": [],
+            "predecessor_reads": [
+              "predictions",
+              "samples"
+            ],
+            "global_snapshots": []
+          }
+        ]
+      }
+    ],
+    "g3": [
+      {
+        "project": "Stim",
+        "anchor": "stim-base",
+        "coordinate": "distance",
+        "variant_configuration": {
+          "distance": 5,
+          "rounds": 3,
+          "physical_error_rate": 0.001,
+          "decompose_errors": true,
+          "shots": 16,
+          "sampler_seed": 7
+        },
+        "status": "executed",
+        "changed_nodes": [
+          "circuit",
+          "dem",
+          "samples",
+          "predictions"
+        ],
+        "unchanged_nodes": [
+          "logical_failure"
+        ],
+        "base_digests": {
+          "circuit": "5426c847917b7379e7432adda621479c36cfb6707c5b5ea0bd4e2287705484ae",
+          "dem": "a4d2cb8c6b498b6d2169bfb205a0f7d4990d4adb863ca8a668dff73bfc1c5918",
+          "samples": "0a0354e2ddf3e3acfe8261abecbf41c9bc136985588efe570d2d72861ebe6484",
+          "predictions": "24a7345f6e65636a8b6f04c6e82389dd04bff84e476fd872c8fa2039d4a6c37f",
+          "logical_failure": "b9e86225a402709497667a3c613ec39191eadaf529a6714410d2edeb38372103"
+        },
+        "variant_digests": {
+          "circuit": "9311efd4f72642fb34bd54356d87eebce64079c49927e028ad35d74980bcfe5d",
+          "dem": "0389493b2ddb6f4c70c87c8f4e4319e2c03e19684b426d16a3d7d37913b6f342",
+          "samples": "21b983bee67b1b47166424d2c04a888174329b4ace9770075d84cae89653441d",
+          "predictions": "43a04e1d6badd84be636971d654747c14e0f8de21259e0dffd3e67f4098fd254",
+          "logical_failure": "b9e86225a402709497667a3c613ec39191eadaf529a6714410d2edeb38372103"
+        },
+        "label_type": "Observed Functional Dependency in the executed perturbation domain"
+      },
+      {
+        "project": "Stim",
+        "anchor": "stim-base",
+        "coordinate": "rounds",
+        "variant_configuration": {
+          "distance": 3,
+          "rounds": 4,
+          "physical_error_rate": 0.001,
+          "decompose_errors": true,
+          "shots": 16,
+          "sampler_seed": 7
+        },
+        "status": "executed",
+        "changed_nodes": [
+          "circuit",
+          "dem",
+          "samples"
+        ],
+        "unchanged_nodes": [
+          "predictions",
+          "logical_failure"
+        ],
+        "base_digests": {
+          "circuit": "5426c847917b7379e7432adda621479c36cfb6707c5b5ea0bd4e2287705484ae",
+          "dem": "a4d2cb8c6b498b6d2169bfb205a0f7d4990d4adb863ca8a668dff73bfc1c5918",
+          "samples": "0a0354e2ddf3e3acfe8261abecbf41c9bc136985588efe570d2d72861ebe6484",
+          "predictions": "24a7345f6e65636a8b6f04c6e82389dd04bff84e476fd872c8fa2039d4a6c37f",
+          "logical_failure": "b9e86225a402709497667a3c613ec39191eadaf529a6714410d2edeb38372103"
+        },
+        "variant_digests": {
+          "circuit": "e812f88118cadadff1854895655a17fe765f4291644e2997852e943099e9bbc9",
+          "dem": "c5d64a0b0465a1303e1d1ebc4d2bab7484110762509c9ceb179a9de2d5b91802",
+          "samples": "84d3bf14b9add80d76876033c54d0e4ced5a056c14edd6e5929b2887b4b646cc",
+          "predictions": "24a7345f6e65636a8b6f04c6e82389dd04bff84e476fd872c8fa2039d4a6c37f",
+          "logical_failure": "b9e86225a402709497667a3c613ec39191eadaf529a6714410d2edeb38372103"
+        },
+        "label_type": "Observed Functional Dependency in the executed perturbation domain"
+      },
+      {
+        "project": "Stim",
+        "anchor": "stim-base",
+        "coordinate": "physical_error_rate",
+        "variant_configuration": {
+          "distance": 3,
+          "rounds": 3,
+          "physical_error_rate": 0.01,
+          "decompose_errors": true,
+          "shots": 16,
+          "sampler_seed": 7
+        },
+        "status": "executed",
+        "changed_nodes": [
+          "circuit",
+          "dem",
+          "samples",
+          "predictions",
+          "logical_failure"
+        ],
+        "unchanged_nodes": [],
+        "base_digests": {
+          "circuit": "5426c847917b7379e7432adda621479c36cfb6707c5b5ea0bd4e2287705484ae",
+          "dem": "a4d2cb8c6b498b6d2169bfb205a0f7d4990d4adb863ca8a668dff73bfc1c5918",
+          "samples": "0a0354e2ddf3e3acfe8261abecbf41c9bc136985588efe570d2d72861ebe6484",
+          "predictions": "24a7345f6e65636a8b6f04c6e82389dd04bff84e476fd872c8fa2039d4a6c37f",
+          "logical_failure": "b9e86225a402709497667a3c613ec39191eadaf529a6714410d2edeb38372103"
+        },
+        "variant_digests": {
+          "circuit": "fd8341a8f81476e7098db766b8614702a29a298c572a4dd064c948f979b5ac83",
+          "dem": "c39b13998287baaec1e236eff55638cc235d4519ac28a5692d92ddf967615cd9",
+          "samples": "2670524e3581e9f4132d4852404546644ce6d98ee00f34f79ef6fc96e25778f9",
+          "predictions": "309f1d88c83fa0eb2b5e67e60aecde3e14522e9533b47d4f4ae0417adac3e604",
+          "logical_failure": "794df9986a386ca62a9b1c95732ce3ccf433384d392998394594fe95b271bfa1"
+        },
+        "label_type": "Observed Functional Dependency in the executed perturbation domain"
+      },
+      {
+        "project": "Stim",
+        "anchor": "stim-base",
+        "coordinate": "decompose_errors",
+        "variant_configuration": {
+          "distance": 3,
+          "rounds": 3,
+          "physical_error_rate": 0.001,
+          "decompose_errors": false,
+          "shots": 16,
+          "sampler_seed": 7
+        },
+        "status": "executed",
+        "changed_nodes": [
+          "dem"
+        ],
+        "unchanged_nodes": [
+          "circuit",
+          "samples",
+          "predictions",
+          "logical_failure"
+        ],
+        "base_digests": {
+          "circuit": "5426c847917b7379e7432adda621479c36cfb6707c5b5ea0bd4e2287705484ae",
+          "dem": "a4d2cb8c6b498b6d2169bfb205a0f7d4990d4adb863ca8a668dff73bfc1c5918",
+          "samples": "0a0354e2ddf3e3acfe8261abecbf41c9bc136985588efe570d2d72861ebe6484",
+          "predictions": "24a7345f6e65636a8b6f04c6e82389dd04bff84e476fd872c8fa2039d4a6c37f",
+          "logical_failure": "b9e86225a402709497667a3c613ec39191eadaf529a6714410d2edeb38372103"
+        },
+        "variant_digests": {
+          "circuit": "5426c847917b7379e7432adda621479c36cfb6707c5b5ea0bd4e2287705484ae",
+          "dem": "6c107da40d403dbfcba52150319b29016d9b1360b432aa638fe0baeb6ab52087",
+          "samples": "0a0354e2ddf3e3acfe8261abecbf41c9bc136985588efe570d2d72861ebe6484",
+          "predictions": "24a7345f6e65636a8b6f04c6e82389dd04bff84e476fd872c8fa2039d4a6c37f",
+          "logical_failure": "b9e86225a402709497667a3c613ec39191eadaf529a6714410d2edeb38372103"
+        },
+        "label_type": "Observed Functional Dependency in the executed perturbation domain"
+      },
+      {
+        "project": "Stim",
+        "anchor": "stim-base",
+        "coordinate": "shots",
+        "variant_configuration": {
+          "distance": 3,
+          "rounds": 3,
+          "physical_error_rate": 0.001,
+          "decompose_errors": true,
+          "shots": 32,
+          "sampler_seed": 7
+        },
+        "status": "executed",
+        "changed_nodes": [
+          "samples",
+          "predictions",
+          "logical_failure"
+        ],
+        "unchanged_nodes": [
+          "circuit",
+          "dem"
+        ],
+        "base_digests": {
+          "circuit": "5426c847917b7379e7432adda621479c36cfb6707c5b5ea0bd4e2287705484ae",
+          "dem": "a4d2cb8c6b498b6d2169bfb205a0f7d4990d4adb863ca8a668dff73bfc1c5918",
+          "samples": "0a0354e2ddf3e3acfe8261abecbf41c9bc136985588efe570d2d72861ebe6484",
+          "predictions": "24a7345f6e65636a8b6f04c6e82389dd04bff84e476fd872c8fa2039d4a6c37f",
+          "logical_failure": "b9e86225a402709497667a3c613ec39191eadaf529a6714410d2edeb38372103"
+        },
+        "variant_digests": {
+          "circuit": "5426c847917b7379e7432adda621479c36cfb6707c5b5ea0bd4e2287705484ae",
+          "dem": "a4d2cb8c6b498b6d2169bfb205a0f7d4990d4adb863ca8a668dff73bfc1c5918",
+          "samples": "f35f9747ab52e0d7963c1159086d359b772a78a6c870f874505ca6118a607a31",
+          "predictions": "ca4512917baab088b73f7df4461451835fc0bebeceb9fe759b34ff23722c8737",
+          "logical_failure": "6b335f972703aaf61c030bcb9e343f35c1cac7cd6cb2f4d29a0788589ccf3576"
+        },
+        "label_type": "Observed Functional Dependency in the executed perturbation domain"
+      },
+      {
+        "project": "Stim",
+        "anchor": "stim-base",
+        "coordinate": "sampler_seed",
+        "variant_configuration": {
+          "distance": 3,
+          "rounds": 3,
+          "physical_error_rate": 0.001,
+          "decompose_errors": true,
+          "shots": 16,
+          "sampler_seed": 8
+        },
+        "status": "executed",
+        "changed_nodes": [],
+        "unchanged_nodes": [
+          "circuit",
+          "dem",
+          "samples",
+          "predictions",
+          "logical_failure"
+        ],
+        "base_digests": {
+          "circuit": "5426c847917b7379e7432adda621479c36cfb6707c5b5ea0bd4e2287705484ae",
+          "dem": "a4d2cb8c6b498b6d2169bfb205a0f7d4990d4adb863ca8a668dff73bfc1c5918",
+          "samples": "0a0354e2ddf3e3acfe8261abecbf41c9bc136985588efe570d2d72861ebe6484",
+          "predictions": "24a7345f6e65636a8b6f04c6e82389dd04bff84e476fd872c8fa2039d4a6c37f",
+          "logical_failure": "b9e86225a402709497667a3c613ec39191eadaf529a6714410d2edeb38372103"
+        },
+        "variant_digests": {
+          "circuit": "5426c847917b7379e7432adda621479c36cfb6707c5b5ea0bd4e2287705484ae",
+          "dem": "a4d2cb8c6b498b6d2169bfb205a0f7d4990d4adb863ca8a668dff73bfc1c5918",
+          "samples": "0a0354e2ddf3e3acfe8261abecbf41c9bc136985588efe570d2d72861ebe6484",
+          "predictions": "24a7345f6e65636a8b6f04c6e82389dd04bff84e476fd872c8fa2039d4a6c37f",
+          "logical_failure": "b9e86225a402709497667a3c613ec39191eadaf529a6714410d2edeb38372103"
+        },
+        "label_type": "Observed Functional Dependency in the executed perturbation domain"
+      },
+      {
+        "project": "Quits",
+        "anchor": "quits-bb",
+        "coordinate": "code",
+        "variant_configuration": {
+          "code": "HGP",
+          "extractor": "zxcoloration",
+          "noise": "SD6",
+          "rounds": 2,
+          "decompose_errors": false,
+          "shots": 8,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        },
+        "status": "executed",
+        "changed_nodes": [
+          "code",
+          "circuit",
+          "dem",
+          "samples",
+          "predictions"
+        ],
+        "unchanged_nodes": [
+          "logical_failure"
+        ],
+        "base_digests": {
+          "code": "0f63e292646f229ee069e29064d7319a3c3a38787a5121938a60431c52d3c0e3",
+          "circuit": "8f28d3f71a62c7fa29492d7d96adc0127caf6f8724d8f00f6b3fb2359da074d5",
+          "dem": "6056e79e816b9b99657b37664fce8d78ddc124f0bc753c20db269165004e2103",
+          "samples": "2f3cae0de728fdfa58208bf544512779fd8f5a7a2f6f053d60d79cd5679391b0",
+          "predictions": "668b9ca217f8dd2cb10f653b8ea5623669271710891c805ec0b9ff6caabb683d",
+          "logical_failure": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+        },
+        "variant_digests": {
+          "code": "5bde18d2abb4f884a1cd59ea30c1b37341dd92f37d6ad129be02168a206908b4",
+          "circuit": "0d094b7c4ba58b10864dad38b981699ce2c6606300688a082673d2107ee40698",
+          "dem": "e604dafb7ea825305a920cfb4cf7512889a79d16d46af0e712cb0a3ad530a1b4",
+          "samples": "73739b0653181853dff77e1f31185c05434bbcb9928caff65dc974993404480f",
+          "predictions": "04c86a874d753bfd13d6819a1e8b572ebb77ccb233ca8a2f8b3cf4bec09c764e",
+          "logical_failure": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+        },
+        "label_type": "Observed Functional Dependency in the executed perturbation domain"
+      },
+      {
+        "project": "Quits",
+        "anchor": "quits-bb",
+        "coordinate": "extractor",
+        "variant_configuration": {
+          "code": "BB",
+          "extractor": "custom",
+          "noise": "SD6",
+          "rounds": 2,
+          "decompose_errors": false,
+          "shots": 8,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        },
+        "status": "executed",
+        "changed_nodes": [
+          "circuit",
+          "dem",
+          "samples",
+          "predictions"
+        ],
+        "unchanged_nodes": [
+          "code",
+          "logical_failure"
+        ],
+        "base_digests": {
+          "code": "0f63e292646f229ee069e29064d7319a3c3a38787a5121938a60431c52d3c0e3",
+          "circuit": "8f28d3f71a62c7fa29492d7d96adc0127caf6f8724d8f00f6b3fb2359da074d5",
+          "dem": "6056e79e816b9b99657b37664fce8d78ddc124f0bc753c20db269165004e2103",
+          "samples": "2f3cae0de728fdfa58208bf544512779fd8f5a7a2f6f053d60d79cd5679391b0",
+          "predictions": "668b9ca217f8dd2cb10f653b8ea5623669271710891c805ec0b9ff6caabb683d",
+          "logical_failure": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+        },
+        "variant_digests": {
+          "code": "0f63e292646f229ee069e29064d7319a3c3a38787a5121938a60431c52d3c0e3",
+          "circuit": "48e2e7677d12d404edab4344ac3cc0c45f9419ad164ea93cd6b12eac9415298a",
+          "dem": "994b1bb64a9a6f111e70fe0dcf405bffc73feb141b6389fa54a460441400d2c4",
+          "samples": "e95fa59811c913ae5cceecee88b942948d95ca42275dc77fea120963e7b99342",
+          "predictions": "92f577148d66a79b6598a325ef21b9e942fbc3a88801951cc731346b1a982675",
+          "logical_failure": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+        },
+        "label_type": "Observed Functional Dependency in the executed perturbation domain"
+      },
+      {
+        "project": "Quits",
+        "anchor": "quits-bb",
+        "coordinate": "noise",
+        "variant_configuration": {
+          "code": "BB",
+          "extractor": "zxcoloration",
+          "noise": "SI1000",
+          "rounds": 2,
+          "decompose_errors": false,
+          "shots": 8,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        },
+        "status": "executed",
+        "changed_nodes": [
+          "circuit",
+          "dem",
+          "samples",
+          "predictions"
+        ],
+        "unchanged_nodes": [
+          "code",
+          "logical_failure"
+        ],
+        "base_digests": {
+          "code": "0f63e292646f229ee069e29064d7319a3c3a38787a5121938a60431c52d3c0e3",
+          "circuit": "8f28d3f71a62c7fa29492d7d96adc0127caf6f8724d8f00f6b3fb2359da074d5",
+          "dem": "6056e79e816b9b99657b37664fce8d78ddc124f0bc753c20db269165004e2103",
+          "samples": "2f3cae0de728fdfa58208bf544512779fd8f5a7a2f6f053d60d79cd5679391b0",
+          "predictions": "668b9ca217f8dd2cb10f653b8ea5623669271710891c805ec0b9ff6caabb683d",
+          "logical_failure": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+        },
+        "variant_digests": {
+          "code": "0f63e292646f229ee069e29064d7319a3c3a38787a5121938a60431c52d3c0e3",
+          "circuit": "a2c36648bc5ace889238df03d5ebfcb1d1d040de70e43eff4d5d378a28ded8f3",
+          "dem": "f1fa3bab47756ada1d6c5137ec9dfcc4328d889c5c074d5c4ea7b8b951bfb5ba",
+          "samples": "842b3688aeccd4502f8bd16ac23da8f516e866f53f2196e163ffdbbde3abe7ef",
+          "predictions": "5f5ea02023618e7d1b5072affc26828024580f39cc029dd1cd4dce1a702191dc",
+          "logical_failure": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+        },
+        "label_type": "Observed Functional Dependency in the executed perturbation domain"
+      },
+      {
+        "project": "Quits",
+        "anchor": "quits-bb",
+        "coordinate": "rounds",
+        "variant_configuration": {
+          "code": "BB",
+          "extractor": "zxcoloration",
+          "noise": "SD6",
+          "rounds": 3,
+          "decompose_errors": false,
+          "shots": 8,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        },
+        "status": "executed",
+        "changed_nodes": [
+          "circuit",
+          "dem",
+          "samples",
+          "predictions"
+        ],
+        "unchanged_nodes": [
+          "code",
+          "logical_failure"
+        ],
+        "base_digests": {
+          "code": "0f63e292646f229ee069e29064d7319a3c3a38787a5121938a60431c52d3c0e3",
+          "circuit": "8f28d3f71a62c7fa29492d7d96adc0127caf6f8724d8f00f6b3fb2359da074d5",
+          "dem": "6056e79e816b9b99657b37664fce8d78ddc124f0bc753c20db269165004e2103",
+          "samples": "2f3cae0de728fdfa58208bf544512779fd8f5a7a2f6f053d60d79cd5679391b0",
+          "predictions": "668b9ca217f8dd2cb10f653b8ea5623669271710891c805ec0b9ff6caabb683d",
+          "logical_failure": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+        },
+        "variant_digests": {
+          "code": "0f63e292646f229ee069e29064d7319a3c3a38787a5121938a60431c52d3c0e3",
+          "circuit": "ce58f584178037098a4dba7e3a649645b8c8540e08abd4e9d316580f09faf25c",
+          "dem": "f3374fa5ef8735fb641e71b1f8f987a98a9c384969ce539995d38a8000a759e7",
+          "samples": "08fd1c6f1ba32d829466f9d6598ee57b0bdbbe27ccea668307ba50161b4303b8",
+          "predictions": "b9238793da516b36bc4f0e727e5716a7659edea13278fb442bfcfd0091073d79",
+          "logical_failure": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+        },
+        "label_type": "Observed Functional Dependency in the executed perturbation domain"
+      },
+      {
+        "project": "Quits",
+        "anchor": "quits-bb",
+        "coordinate": "decoder",
+        "variant_configuration": {
+          "code": "BB",
+          "extractor": "zxcoloration",
+          "noise": "SD6",
+          "rounds": 2,
+          "decompose_errors": false,
+          "shots": 8,
+          "sampler_seed": 7,
+          "decoder": "PyMatching",
+          "decoder_seed": 13
+        },
+        "status": "not_applicable_single_level_domain",
+        "reason": "The frozen BB legal domain contains BP-OSD only; PyMatching is incompatible with its DEM"
+      },
+      {
+        "project": "Quits",
+        "anchor": "quits-bb",
+        "coordinate": "decoder_seed",
+        "variant_configuration": {
+          "code": "BB",
+          "extractor": "zxcoloration",
+          "noise": "SD6",
+          "rounds": 2,
+          "decompose_errors": false,
+          "shots": 8,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 14
+        },
+        "status": "executed",
+        "changed_nodes": [],
+        "unchanged_nodes": [
+          "code",
+          "circuit",
+          "dem",
+          "samples",
+          "predictions",
+          "logical_failure"
+        ],
+        "base_digests": {
+          "code": "0f63e292646f229ee069e29064d7319a3c3a38787a5121938a60431c52d3c0e3",
+          "circuit": "8f28d3f71a62c7fa29492d7d96adc0127caf6f8724d8f00f6b3fb2359da074d5",
+          "dem": "6056e79e816b9b99657b37664fce8d78ddc124f0bc753c20db269165004e2103",
+          "samples": "2f3cae0de728fdfa58208bf544512779fd8f5a7a2f6f053d60d79cd5679391b0",
+          "predictions": "668b9ca217f8dd2cb10f653b8ea5623669271710891c805ec0b9ff6caabb683d",
+          "logical_failure": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+        },
+        "variant_digests": {
+          "code": "0f63e292646f229ee069e29064d7319a3c3a38787a5121938a60431c52d3c0e3",
+          "circuit": "8f28d3f71a62c7fa29492d7d96adc0127caf6f8724d8f00f6b3fb2359da074d5",
+          "dem": "6056e79e816b9b99657b37664fce8d78ddc124f0bc753c20db269165004e2103",
+          "samples": "2f3cae0de728fdfa58208bf544512779fd8f5a7a2f6f053d60d79cd5679391b0",
+          "predictions": "668b9ca217f8dd2cb10f653b8ea5623669271710891c805ec0b9ff6caabb683d",
+          "logical_failure": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+        },
+        "label_type": "Observed Functional Dependency in the executed perturbation domain"
+      },
+      {
+        "project": "Quits",
+        "anchor": "quits-bb",
+        "coordinate": "shots",
+        "variant_configuration": {
+          "code": "BB",
+          "extractor": "zxcoloration",
+          "noise": "SD6",
+          "rounds": 2,
+          "decompose_errors": false,
+          "shots": 16,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        },
+        "status": "executed",
+        "changed_nodes": [
+          "samples",
+          "predictions",
+          "logical_failure"
+        ],
+        "unchanged_nodes": [
+          "code",
+          "circuit",
+          "dem"
+        ],
+        "base_digests": {
+          "code": "0f63e292646f229ee069e29064d7319a3c3a38787a5121938a60431c52d3c0e3",
+          "circuit": "8f28d3f71a62c7fa29492d7d96adc0127caf6f8724d8f00f6b3fb2359da074d5",
+          "dem": "6056e79e816b9b99657b37664fce8d78ddc124f0bc753c20db269165004e2103",
+          "samples": "2f3cae0de728fdfa58208bf544512779fd8f5a7a2f6f053d60d79cd5679391b0",
+          "predictions": "668b9ca217f8dd2cb10f653b8ea5623669271710891c805ec0b9ff6caabb683d",
+          "logical_failure": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+        },
+        "variant_digests": {
+          "code": "0f63e292646f229ee069e29064d7319a3c3a38787a5121938a60431c52d3c0e3",
+          "circuit": "8f28d3f71a62c7fa29492d7d96adc0127caf6f8724d8f00f6b3fb2359da074d5",
+          "dem": "6056e79e816b9b99657b37664fce8d78ddc124f0bc753c20db269165004e2103",
+          "samples": "8af70258f01415710f91d07e9bb1f840e74b47e716f335fb8240fe8b8df854de",
+          "predictions": "e6f1e0167299ddb26fd6cd75187673a3464db7707fa9bd2e3729f1db4a7ca153",
+          "logical_failure": "b9e86225a402709497667a3c613ec39191eadaf529a6714410d2edeb38372103"
+        },
+        "label_type": "Observed Functional Dependency in the executed perturbation domain"
+      },
+      {
+        "project": "Quits",
+        "anchor": "quits-bb",
+        "coordinate": "sampler_seed",
+        "variant_configuration": {
+          "code": "BB",
+          "extractor": "zxcoloration",
+          "noise": "SD6",
+          "rounds": 2,
+          "decompose_errors": false,
+          "shots": 8,
+          "sampler_seed": 8,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        },
+        "status": "executed",
+        "changed_nodes": [
+          "samples",
+          "predictions"
+        ],
+        "unchanged_nodes": [
+          "code",
+          "circuit",
+          "dem",
+          "logical_failure"
+        ],
+        "base_digests": {
+          "code": "0f63e292646f229ee069e29064d7319a3c3a38787a5121938a60431c52d3c0e3",
+          "circuit": "8f28d3f71a62c7fa29492d7d96adc0127caf6f8724d8f00f6b3fb2359da074d5",
+          "dem": "6056e79e816b9b99657b37664fce8d78ddc124f0bc753c20db269165004e2103",
+          "samples": "2f3cae0de728fdfa58208bf544512779fd8f5a7a2f6f053d60d79cd5679391b0",
+          "predictions": "668b9ca217f8dd2cb10f653b8ea5623669271710891c805ec0b9ff6caabb683d",
+          "logical_failure": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+        },
+        "variant_digests": {
+          "code": "0f63e292646f229ee069e29064d7319a3c3a38787a5121938a60431c52d3c0e3",
+          "circuit": "8f28d3f71a62c7fa29492d7d96adc0127caf6f8724d8f00f6b3fb2359da074d5",
+          "dem": "6056e79e816b9b99657b37664fce8d78ddc124f0bc753c20db269165004e2103",
+          "samples": "5a320c57eb7e66c3beefd643d16598bb01a2bbc1d87bc1cdea1feff92a9901e2",
+          "predictions": "eb50eef157cc39d1624265fcfc2bcad31edba1f09fba0f71f3dd7d1744d2d36e",
+          "logical_failure": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+        },
+        "label_type": "Observed Functional Dependency in the executed perturbation domain"
+      },
+      {
+        "project": "Quits",
+        "anchor": "quits-hgp",
+        "coordinate": "code",
+        "variant_configuration": {
+          "code": "QLP",
+          "extractor": "zxcoloration",
+          "noise": "SD6",
+          "rounds": 2,
+          "decompose_errors": true,
+          "shots": 8,
+          "sampler_seed": 7,
+          "decoder": "PyMatching",
+          "decoder_seed": 13
+        },
+        "status": "executed",
+        "changed_nodes": [
+          "code",
+          "circuit",
+          "dem",
+          "samples",
+          "predictions"
+        ],
+        "unchanged_nodes": [
+          "logical_failure"
+        ],
+        "base_digests": {
+          "code": "5bde18d2abb4f884a1cd59ea30c1b37341dd92f37d6ad129be02168a206908b4",
+          "circuit": "0d094b7c4ba58b10864dad38b981699ce2c6606300688a082673d2107ee40698",
+          "dem": "8a9798eb8c21989b59583fa3543a3ffc4835663fceab9cafa492683c2b5e1f18",
+          "samples": "73739b0653181853dff77e1f31185c05434bbcb9928caff65dc974993404480f",
+          "predictions": "04c86a874d753bfd13d6819a1e8b572ebb77ccb233ca8a2f8b3cf4bec09c764e",
+          "logical_failure": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+        },
+        "variant_digests": {
+          "code": "2c4dfa30564b4f883d6a14766a797615d0e1cba59ec811f3dcfc4a5215c8f58e",
+          "circuit": "7bbfd4cbe020c979da107e4481b71c113241b68892482a32cb2c8b213f020a9d",
+          "dem": "ce2e34a731d0caaa7060e8def6987f289082a616eb612003589120ab9956e021",
+          "samples": "4bb6ae5a9ffad181bb559c2a6b538f70e272c06441323836bde10a2e45291314",
+          "predictions": "3211e6aefc4dcb48006be405d9dad0b9d2cd110af662143c2d5ff5f4ff34d023",
+          "logical_failure": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+        },
+        "label_type": "Observed Functional Dependency in the executed perturbation domain"
+      },
+      {
+        "project": "Quits",
+        "anchor": "quits-hgp",
+        "coordinate": "extractor",
+        "variant_configuration": {
+          "code": "HGP",
+          "extractor": "cardinal",
+          "noise": "SD6",
+          "rounds": 2,
+          "decompose_errors": true,
+          "shots": 8,
+          "sampler_seed": 7,
+          "decoder": "PyMatching",
+          "decoder_seed": 13
+        },
+        "status": "executed",
+        "changed_nodes": [
+          "circuit",
+          "dem",
+          "samples"
+        ],
+        "unchanged_nodes": [
+          "code",
+          "predictions",
+          "logical_failure"
+        ],
+        "base_digests": {
+          "code": "5bde18d2abb4f884a1cd59ea30c1b37341dd92f37d6ad129be02168a206908b4",
+          "circuit": "0d094b7c4ba58b10864dad38b981699ce2c6606300688a082673d2107ee40698",
+          "dem": "8a9798eb8c21989b59583fa3543a3ffc4835663fceab9cafa492683c2b5e1f18",
+          "samples": "73739b0653181853dff77e1f31185c05434bbcb9928caff65dc974993404480f",
+          "predictions": "04c86a874d753bfd13d6819a1e8b572ebb77ccb233ca8a2f8b3cf4bec09c764e",
+          "logical_failure": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+        },
+        "variant_digests": {
+          "code": "5bde18d2abb4f884a1cd59ea30c1b37341dd92f37d6ad129be02168a206908b4",
+          "circuit": "c5325060d9a5633e652b5b8309de404baef917341692c239970e7c25889796de",
+          "dem": "938400013c59b2f08fa4cef71f1239aa4cee21abb10c78af3e4239a1cd859e98",
+          "samples": "c658591e039f0e17c4a385338c39997e26550891f82d6fbeb9baf67bae3ab95c",
+          "predictions": "04c86a874d753bfd13d6819a1e8b572ebb77ccb233ca8a2f8b3cf4bec09c764e",
+          "logical_failure": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+        },
+        "label_type": "Observed Functional Dependency in the executed perturbation domain"
+      },
+      {
+        "project": "Quits",
+        "anchor": "quits-hgp",
+        "coordinate": "noise",
+        "variant_configuration": {
+          "code": "HGP",
+          "extractor": "zxcoloration",
+          "noise": "SI1000",
+          "rounds": 2,
+          "decompose_errors": true,
+          "shots": 8,
+          "sampler_seed": 7,
+          "decoder": "PyMatching",
+          "decoder_seed": 13
+        },
+        "status": "executed",
+        "changed_nodes": [
+          "circuit",
+          "dem",
+          "samples"
+        ],
+        "unchanged_nodes": [
+          "code",
+          "predictions",
+          "logical_failure"
+        ],
+        "base_digests": {
+          "code": "5bde18d2abb4f884a1cd59ea30c1b37341dd92f37d6ad129be02168a206908b4",
+          "circuit": "0d094b7c4ba58b10864dad38b981699ce2c6606300688a082673d2107ee40698",
+          "dem": "8a9798eb8c21989b59583fa3543a3ffc4835663fceab9cafa492683c2b5e1f18",
+          "samples": "73739b0653181853dff77e1f31185c05434bbcb9928caff65dc974993404480f",
+          "predictions": "04c86a874d753bfd13d6819a1e8b572ebb77ccb233ca8a2f8b3cf4bec09c764e",
+          "logical_failure": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+        },
+        "variant_digests": {
+          "code": "5bde18d2abb4f884a1cd59ea30c1b37341dd92f37d6ad129be02168a206908b4",
+          "circuit": "033a245a8a2dae45506796fa568032fe0c2cf895b5e747fb0ae4750ff46ca44c",
+          "dem": "c95e8d72c08a19c973cadedc04aeea831c3eebf19ae093e8be005aebd7af7f81",
+          "samples": "2f4960f3bd187d124fcffb7ee0528b9fd13a914023e4eb1f3125e31087144c18",
+          "predictions": "04c86a874d753bfd13d6819a1e8b572ebb77ccb233ca8a2f8b3cf4bec09c764e",
+          "logical_failure": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+        },
+        "label_type": "Observed Functional Dependency in the executed perturbation domain"
+      },
+      {
+        "project": "Quits",
+        "anchor": "quits-hgp",
+        "coordinate": "rounds",
+        "variant_configuration": {
+          "code": "HGP",
+          "extractor": "zxcoloration",
+          "noise": "SD6",
+          "rounds": 3,
+          "decompose_errors": true,
+          "shots": 8,
+          "sampler_seed": 7,
+          "decoder": "PyMatching",
+          "decoder_seed": 13
+        },
+        "status": "executed",
+        "changed_nodes": [
+          "circuit",
+          "dem",
+          "samples"
+        ],
+        "unchanged_nodes": [
+          "code",
+          "predictions",
+          "logical_failure"
+        ],
+        "base_digests": {
+          "code": "5bde18d2abb4f884a1cd59ea30c1b37341dd92f37d6ad129be02168a206908b4",
+          "circuit": "0d094b7c4ba58b10864dad38b981699ce2c6606300688a082673d2107ee40698",
+          "dem": "8a9798eb8c21989b59583fa3543a3ffc4835663fceab9cafa492683c2b5e1f18",
+          "samples": "73739b0653181853dff77e1f31185c05434bbcb9928caff65dc974993404480f",
+          "predictions": "04c86a874d753bfd13d6819a1e8b572ebb77ccb233ca8a2f8b3cf4bec09c764e",
+          "logical_failure": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+        },
+        "variant_digests": {
+          "code": "5bde18d2abb4f884a1cd59ea30c1b37341dd92f37d6ad129be02168a206908b4",
+          "circuit": "052bbb97658411cbe40461ca3dea06a2ce5c3e9eee53317df5c50fba542d1c35",
+          "dem": "191ab33b28b84e297f97c20d68490165024dfd4f44fa3cd603063621b14b1cfc",
+          "samples": "6fdb6c76c9ea4012c705de17915c88654ad13ba378a66e2fa7993359906ed4eb",
+          "predictions": "04c86a874d753bfd13d6819a1e8b572ebb77ccb233ca8a2f8b3cf4bec09c764e",
+          "logical_failure": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+        },
+        "label_type": "Observed Functional Dependency in the executed perturbation domain"
+      },
+      {
+        "project": "Quits",
+        "anchor": "quits-hgp",
+        "coordinate": "decoder",
+        "variant_configuration": {
+          "code": "HGP",
+          "extractor": "zxcoloration",
+          "noise": "SD6",
+          "rounds": 2,
+          "decompose_errors": true,
+          "shots": 8,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        },
+        "status": "executed",
+        "changed_nodes": [],
+        "unchanged_nodes": [
+          "code",
+          "circuit",
+          "dem",
+          "samples",
+          "predictions",
+          "logical_failure"
+        ],
+        "base_digests": {
+          "code": "5bde18d2abb4f884a1cd59ea30c1b37341dd92f37d6ad129be02168a206908b4",
+          "circuit": "0d094b7c4ba58b10864dad38b981699ce2c6606300688a082673d2107ee40698",
+          "dem": "8a9798eb8c21989b59583fa3543a3ffc4835663fceab9cafa492683c2b5e1f18",
+          "samples": "73739b0653181853dff77e1f31185c05434bbcb9928caff65dc974993404480f",
+          "predictions": "04c86a874d753bfd13d6819a1e8b572ebb77ccb233ca8a2f8b3cf4bec09c764e",
+          "logical_failure": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+        },
+        "variant_digests": {
+          "code": "5bde18d2abb4f884a1cd59ea30c1b37341dd92f37d6ad129be02168a206908b4",
+          "circuit": "0d094b7c4ba58b10864dad38b981699ce2c6606300688a082673d2107ee40698",
+          "dem": "8a9798eb8c21989b59583fa3543a3ffc4835663fceab9cafa492683c2b5e1f18",
+          "samples": "73739b0653181853dff77e1f31185c05434bbcb9928caff65dc974993404480f",
+          "predictions": "04c86a874d753bfd13d6819a1e8b572ebb77ccb233ca8a2f8b3cf4bec09c764e",
+          "logical_failure": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+        },
+        "label_type": "Observed Functional Dependency in the executed perturbation domain"
+      },
+      {
+        "project": "Quits",
+        "anchor": "quits-hgp",
+        "coordinate": "decoder_seed",
+        "variant_configuration": {
+          "code": "HGP",
+          "extractor": "zxcoloration",
+          "noise": "SD6",
+          "rounds": 2,
+          "decompose_errors": true,
+          "shots": 8,
+          "sampler_seed": 7,
+          "decoder": "PyMatching",
+          "decoder_seed": 14
+        },
+        "status": "executed",
+        "changed_nodes": [],
+        "unchanged_nodes": [
+          "code",
+          "circuit",
+          "dem",
+          "samples",
+          "predictions",
+          "logical_failure"
+        ],
+        "base_digests": {
+          "code": "5bde18d2abb4f884a1cd59ea30c1b37341dd92f37d6ad129be02168a206908b4",
+          "circuit": "0d094b7c4ba58b10864dad38b981699ce2c6606300688a082673d2107ee40698",
+          "dem": "8a9798eb8c21989b59583fa3543a3ffc4835663fceab9cafa492683c2b5e1f18",
+          "samples": "73739b0653181853dff77e1f31185c05434bbcb9928caff65dc974993404480f",
+          "predictions": "04c86a874d753bfd13d6819a1e8b572ebb77ccb233ca8a2f8b3cf4bec09c764e",
+          "logical_failure": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+        },
+        "variant_digests": {
+          "code": "5bde18d2abb4f884a1cd59ea30c1b37341dd92f37d6ad129be02168a206908b4",
+          "circuit": "0d094b7c4ba58b10864dad38b981699ce2c6606300688a082673d2107ee40698",
+          "dem": "8a9798eb8c21989b59583fa3543a3ffc4835663fceab9cafa492683c2b5e1f18",
+          "samples": "73739b0653181853dff77e1f31185c05434bbcb9928caff65dc974993404480f",
+          "predictions": "04c86a874d753bfd13d6819a1e8b572ebb77ccb233ca8a2f8b3cf4bec09c764e",
+          "logical_failure": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+        },
+        "label_type": "Observed Functional Dependency in the executed perturbation domain"
+      },
+      {
+        "project": "Quits",
+        "anchor": "quits-hgp",
+        "coordinate": "shots",
+        "variant_configuration": {
+          "code": "HGP",
+          "extractor": "zxcoloration",
+          "noise": "SD6",
+          "rounds": 2,
+          "decompose_errors": true,
+          "shots": 16,
+          "sampler_seed": 7,
+          "decoder": "PyMatching",
+          "decoder_seed": 13
+        },
+        "status": "executed",
+        "changed_nodes": [
+          "samples",
+          "predictions",
+          "logical_failure"
+        ],
+        "unchanged_nodes": [
+          "code",
+          "circuit",
+          "dem"
+        ],
+        "base_digests": {
+          "code": "5bde18d2abb4f884a1cd59ea30c1b37341dd92f37d6ad129be02168a206908b4",
+          "circuit": "0d094b7c4ba58b10864dad38b981699ce2c6606300688a082673d2107ee40698",
+          "dem": "8a9798eb8c21989b59583fa3543a3ffc4835663fceab9cafa492683c2b5e1f18",
+          "samples": "73739b0653181853dff77e1f31185c05434bbcb9928caff65dc974993404480f",
+          "predictions": "04c86a874d753bfd13d6819a1e8b572ebb77ccb233ca8a2f8b3cf4bec09c764e",
+          "logical_failure": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+        },
+        "variant_digests": {
+          "code": "5bde18d2abb4f884a1cd59ea30c1b37341dd92f37d6ad129be02168a206908b4",
+          "circuit": "0d094b7c4ba58b10864dad38b981699ce2c6606300688a082673d2107ee40698",
+          "dem": "8a9798eb8c21989b59583fa3543a3ffc4835663fceab9cafa492683c2b5e1f18",
+          "samples": "6f24337535a131762f644b6d04abed0fa3c8b91b2180adabb3c5c21f78c67dab",
+          "predictions": "e0c569e572c9e7ef549b45b7c45dadc997cd388c98b1c614ef1fcbce12cc6f80",
+          "logical_failure": "b9e86225a402709497667a3c613ec39191eadaf529a6714410d2edeb38372103"
+        },
+        "label_type": "Observed Functional Dependency in the executed perturbation domain"
+      },
+      {
+        "project": "Quits",
+        "anchor": "quits-hgp",
+        "coordinate": "sampler_seed",
+        "variant_configuration": {
+          "code": "HGP",
+          "extractor": "zxcoloration",
+          "noise": "SD6",
+          "rounds": 2,
+          "decompose_errors": true,
+          "shots": 8,
+          "sampler_seed": 8,
+          "decoder": "PyMatching",
+          "decoder_seed": 13
+        },
+        "status": "executed",
+        "changed_nodes": [
+          "samples"
+        ],
+        "unchanged_nodes": [
+          "code",
+          "circuit",
+          "dem",
+          "predictions",
+          "logical_failure"
+        ],
+        "base_digests": {
+          "code": "5bde18d2abb4f884a1cd59ea30c1b37341dd92f37d6ad129be02168a206908b4",
+          "circuit": "0d094b7c4ba58b10864dad38b981699ce2c6606300688a082673d2107ee40698",
+          "dem": "8a9798eb8c21989b59583fa3543a3ffc4835663fceab9cafa492683c2b5e1f18",
+          "samples": "73739b0653181853dff77e1f31185c05434bbcb9928caff65dc974993404480f",
+          "predictions": "04c86a874d753bfd13d6819a1e8b572ebb77ccb233ca8a2f8b3cf4bec09c764e",
+          "logical_failure": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+        },
+        "variant_digests": {
+          "code": "5bde18d2abb4f884a1cd59ea30c1b37341dd92f37d6ad129be02168a206908b4",
+          "circuit": "0d094b7c4ba58b10864dad38b981699ce2c6606300688a082673d2107ee40698",
+          "dem": "8a9798eb8c21989b59583fa3543a3ffc4835663fceab9cafa492683c2b5e1f18",
+          "samples": "a9bbc30a74f8a3a5ffd55d6259a93a9340cbf03feac56cd02bcf1c35d45a2e7e",
+          "predictions": "04c86a874d753bfd13d6819a1e8b572ebb77ccb233ca8a2f8b3cf4bec09c764e",
+          "logical_failure": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+        },
+        "label_type": "Observed Functional Dependency in the executed perturbation domain"
+      },
+      {
+        "project": "Quits",
+        "anchor": "quits-qlp",
+        "coordinate": "code",
+        "variant_configuration": {
+          "code": "HGP",
+          "extractor": "zxcoloration",
+          "noise": "SD6",
+          "rounds": 2,
+          "decompose_errors": true,
+          "shots": 8,
+          "sampler_seed": 7,
+          "decoder": "PyMatching",
+          "decoder_seed": 13
+        },
+        "status": "executed",
+        "changed_nodes": [
+          "code",
+          "circuit",
+          "dem",
+          "samples",
+          "predictions"
+        ],
+        "unchanged_nodes": [
+          "logical_failure"
+        ],
+        "base_digests": {
+          "code": "2c4dfa30564b4f883d6a14766a797615d0e1cba59ec811f3dcfc4a5215c8f58e",
+          "circuit": "7bbfd4cbe020c979da107e4481b71c113241b68892482a32cb2c8b213f020a9d",
+          "dem": "ce2e34a731d0caaa7060e8def6987f289082a616eb612003589120ab9956e021",
+          "samples": "4bb6ae5a9ffad181bb559c2a6b538f70e272c06441323836bde10a2e45291314",
+          "predictions": "3211e6aefc4dcb48006be405d9dad0b9d2cd110af662143c2d5ff5f4ff34d023",
+          "logical_failure": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+        },
+        "variant_digests": {
+          "code": "5bde18d2abb4f884a1cd59ea30c1b37341dd92f37d6ad129be02168a206908b4",
+          "circuit": "0d094b7c4ba58b10864dad38b981699ce2c6606300688a082673d2107ee40698",
+          "dem": "8a9798eb8c21989b59583fa3543a3ffc4835663fceab9cafa492683c2b5e1f18",
+          "samples": "73739b0653181853dff77e1f31185c05434bbcb9928caff65dc974993404480f",
+          "predictions": "04c86a874d753bfd13d6819a1e8b572ebb77ccb233ca8a2f8b3cf4bec09c764e",
+          "logical_failure": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+        },
+        "label_type": "Observed Functional Dependency in the executed perturbation domain"
+      },
+      {
+        "project": "Quits",
+        "anchor": "quits-qlp",
+        "coordinate": "extractor",
+        "variant_configuration": {
+          "code": "QLP",
+          "extractor": "cardinal",
+          "noise": "SD6",
+          "rounds": 2,
+          "decompose_errors": true,
+          "shots": 8,
+          "sampler_seed": 7,
+          "decoder": "PyMatching",
+          "decoder_seed": 13
+        },
+        "status": "executed",
+        "changed_nodes": [
+          "circuit",
+          "dem",
+          "samples",
+          "predictions"
+        ],
+        "unchanged_nodes": [
+          "code",
+          "logical_failure"
+        ],
+        "base_digests": {
+          "code": "2c4dfa30564b4f883d6a14766a797615d0e1cba59ec811f3dcfc4a5215c8f58e",
+          "circuit": "7bbfd4cbe020c979da107e4481b71c113241b68892482a32cb2c8b213f020a9d",
+          "dem": "ce2e34a731d0caaa7060e8def6987f289082a616eb612003589120ab9956e021",
+          "samples": "4bb6ae5a9ffad181bb559c2a6b538f70e272c06441323836bde10a2e45291314",
+          "predictions": "3211e6aefc4dcb48006be405d9dad0b9d2cd110af662143c2d5ff5f4ff34d023",
+          "logical_failure": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+        },
+        "variant_digests": {
+          "code": "2c4dfa30564b4f883d6a14766a797615d0e1cba59ec811f3dcfc4a5215c8f58e",
+          "circuit": "ec55cea2351d71eda262116d7b222928f7462875c592e77a928405aec14d4c94",
+          "dem": "95a784dcc9122acf839bc7c894d66a8804094968750e980c04b7c2e3b66ebccd",
+          "samples": "eb036f2d40684cf84f86c978b18392fb01dbe2251060f480c0b17847944d7e55",
+          "predictions": "95d567e39b30fb02ef289f996a49192b6def78d0f2768704c76762a3d63ceb52",
+          "logical_failure": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+        },
+        "label_type": "Observed Functional Dependency in the executed perturbation domain"
+      },
+      {
+        "project": "Quits",
+        "anchor": "quits-qlp",
+        "coordinate": "noise",
+        "variant_configuration": {
+          "code": "QLP",
+          "extractor": "zxcoloration",
+          "noise": "SI1000",
+          "rounds": 2,
+          "decompose_errors": true,
+          "shots": 8,
+          "sampler_seed": 7,
+          "decoder": "PyMatching",
+          "decoder_seed": 13
+        },
+        "status": "executed",
+        "changed_nodes": [
+          "circuit",
+          "dem",
+          "samples",
+          "predictions"
+        ],
+        "unchanged_nodes": [
+          "code",
+          "logical_failure"
+        ],
+        "base_digests": {
+          "code": "2c4dfa30564b4f883d6a14766a797615d0e1cba59ec811f3dcfc4a5215c8f58e",
+          "circuit": "7bbfd4cbe020c979da107e4481b71c113241b68892482a32cb2c8b213f020a9d",
+          "dem": "ce2e34a731d0caaa7060e8def6987f289082a616eb612003589120ab9956e021",
+          "samples": "4bb6ae5a9ffad181bb559c2a6b538f70e272c06441323836bde10a2e45291314",
+          "predictions": "3211e6aefc4dcb48006be405d9dad0b9d2cd110af662143c2d5ff5f4ff34d023",
+          "logical_failure": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+        },
+        "variant_digests": {
+          "code": "2c4dfa30564b4f883d6a14766a797615d0e1cba59ec811f3dcfc4a5215c8f58e",
+          "circuit": "7ecfdecd9b0b59f0ae5e8e707e2a777a9700f788bde10401744f7af6005dfe05",
+          "dem": "17fef30026084f6d2be0440b45c685ac151576e4102f23802274d0f449f566d7",
+          "samples": "26b3a27720a4c488e53093c33cdc62f38164b5abcdcb4163d7e30994597d5012",
+          "predictions": "a9e58126e780b8fd6be488355d5c90502d1a5be870194ec3a34ee349e6cd09a7",
+          "logical_failure": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+        },
+        "label_type": "Observed Functional Dependency in the executed perturbation domain"
+      },
+      {
+        "project": "Quits",
+        "anchor": "quits-qlp",
+        "coordinate": "rounds",
+        "variant_configuration": {
+          "code": "QLP",
+          "extractor": "zxcoloration",
+          "noise": "SD6",
+          "rounds": 3,
+          "decompose_errors": true,
+          "shots": 8,
+          "sampler_seed": 7,
+          "decoder": "PyMatching",
+          "decoder_seed": 13
+        },
+        "status": "executed",
+        "changed_nodes": [
+          "circuit",
+          "dem",
+          "samples",
+          "predictions"
+        ],
+        "unchanged_nodes": [
+          "code",
+          "logical_failure"
+        ],
+        "base_digests": {
+          "code": "2c4dfa30564b4f883d6a14766a797615d0e1cba59ec811f3dcfc4a5215c8f58e",
+          "circuit": "7bbfd4cbe020c979da107e4481b71c113241b68892482a32cb2c8b213f020a9d",
+          "dem": "ce2e34a731d0caaa7060e8def6987f289082a616eb612003589120ab9956e021",
+          "samples": "4bb6ae5a9ffad181bb559c2a6b538f70e272c06441323836bde10a2e45291314",
+          "predictions": "3211e6aefc4dcb48006be405d9dad0b9d2cd110af662143c2d5ff5f4ff34d023",
+          "logical_failure": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+        },
+        "variant_digests": {
+          "code": "2c4dfa30564b4f883d6a14766a797615d0e1cba59ec811f3dcfc4a5215c8f58e",
+          "circuit": "92fecfb033133ce7015b49ddca7d64db93cd93dd31b560a104720202fea54781",
+          "dem": "b4628e68925ad055d5f76464e38bb8bbb57761dececffa3c1f2875f6aac38aa1",
+          "samples": "6fc84564c94078690987d0def659126197497227b08f2a97ee4ec100201cef91",
+          "predictions": "131afc620c160cd6025761408fe14495862c57273bd53029e25018cbee29f67d",
+          "logical_failure": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+        },
+        "label_type": "Observed Functional Dependency in the executed perturbation domain"
+      },
+      {
+        "project": "Quits",
+        "anchor": "quits-qlp",
+        "coordinate": "decoder",
+        "variant_configuration": {
+          "code": "QLP",
+          "extractor": "zxcoloration",
+          "noise": "SD6",
+          "rounds": 2,
+          "decompose_errors": true,
+          "shots": 8,
+          "sampler_seed": 7,
+          "decoder": "BP-OSD",
+          "decoder_seed": 13
+        },
+        "status": "executed",
+        "changed_nodes": [],
+        "unchanged_nodes": [
+          "code",
+          "circuit",
+          "dem",
+          "samples",
+          "predictions",
+          "logical_failure"
+        ],
+        "base_digests": {
+          "code": "2c4dfa30564b4f883d6a14766a797615d0e1cba59ec811f3dcfc4a5215c8f58e",
+          "circuit": "7bbfd4cbe020c979da107e4481b71c113241b68892482a32cb2c8b213f020a9d",
+          "dem": "ce2e34a731d0caaa7060e8def6987f289082a616eb612003589120ab9956e021",
+          "samples": "4bb6ae5a9ffad181bb559c2a6b538f70e272c06441323836bde10a2e45291314",
+          "predictions": "3211e6aefc4dcb48006be405d9dad0b9d2cd110af662143c2d5ff5f4ff34d023",
+          "logical_failure": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+        },
+        "variant_digests": {
+          "code": "2c4dfa30564b4f883d6a14766a797615d0e1cba59ec811f3dcfc4a5215c8f58e",
+          "circuit": "7bbfd4cbe020c979da107e4481b71c113241b68892482a32cb2c8b213f020a9d",
+          "dem": "ce2e34a731d0caaa7060e8def6987f289082a616eb612003589120ab9956e021",
+          "samples": "4bb6ae5a9ffad181bb559c2a6b538f70e272c06441323836bde10a2e45291314",
+          "predictions": "3211e6aefc4dcb48006be405d9dad0b9d2cd110af662143c2d5ff5f4ff34d023",
+          "logical_failure": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+        },
+        "label_type": "Observed Functional Dependency in the executed perturbation domain"
+      },
+      {
+        "project": "Quits",
+        "anchor": "quits-qlp",
+        "coordinate": "decoder_seed",
+        "variant_configuration": {
+          "code": "QLP",
+          "extractor": "zxcoloration",
+          "noise": "SD6",
+          "rounds": 2,
+          "decompose_errors": true,
+          "shots": 8,
+          "sampler_seed": 7,
+          "decoder": "PyMatching",
+          "decoder_seed": 14
+        },
+        "status": "executed",
+        "changed_nodes": [],
+        "unchanged_nodes": [
+          "code",
+          "circuit",
+          "dem",
+          "samples",
+          "predictions",
+          "logical_failure"
+        ],
+        "base_digests": {
+          "code": "2c4dfa30564b4f883d6a14766a797615d0e1cba59ec811f3dcfc4a5215c8f58e",
+          "circuit": "7bbfd4cbe020c979da107e4481b71c113241b68892482a32cb2c8b213f020a9d",
+          "dem": "ce2e34a731d0caaa7060e8def6987f289082a616eb612003589120ab9956e021",
+          "samples": "4bb6ae5a9ffad181bb559c2a6b538f70e272c06441323836bde10a2e45291314",
+          "predictions": "3211e6aefc4dcb48006be405d9dad0b9d2cd110af662143c2d5ff5f4ff34d023",
+          "logical_failure": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+        },
+        "variant_digests": {
+          "code": "2c4dfa30564b4f883d6a14766a797615d0e1cba59ec811f3dcfc4a5215c8f58e",
+          "circuit": "7bbfd4cbe020c979da107e4481b71c113241b68892482a32cb2c8b213f020a9d",
+          "dem": "ce2e34a731d0caaa7060e8def6987f289082a616eb612003589120ab9956e021",
+          "samples": "4bb6ae5a9ffad181bb559c2a6b538f70e272c06441323836bde10a2e45291314",
+          "predictions": "3211e6aefc4dcb48006be405d9dad0b9d2cd110af662143c2d5ff5f4ff34d023",
+          "logical_failure": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+        },
+        "label_type": "Observed Functional Dependency in the executed perturbation domain"
+      },
+      {
+        "project": "Quits",
+        "anchor": "quits-qlp",
+        "coordinate": "shots",
+        "variant_configuration": {
+          "code": "QLP",
+          "extractor": "zxcoloration",
+          "noise": "SD6",
+          "rounds": 2,
+          "decompose_errors": true,
+          "shots": 16,
+          "sampler_seed": 7,
+          "decoder": "PyMatching",
+          "decoder_seed": 13
+        },
+        "status": "executed",
+        "changed_nodes": [
+          "samples",
+          "predictions",
+          "logical_failure"
+        ],
+        "unchanged_nodes": [
+          "code",
+          "circuit",
+          "dem"
+        ],
+        "base_digests": {
+          "code": "2c4dfa30564b4f883d6a14766a797615d0e1cba59ec811f3dcfc4a5215c8f58e",
+          "circuit": "7bbfd4cbe020c979da107e4481b71c113241b68892482a32cb2c8b213f020a9d",
+          "dem": "ce2e34a731d0caaa7060e8def6987f289082a616eb612003589120ab9956e021",
+          "samples": "4bb6ae5a9ffad181bb559c2a6b538f70e272c06441323836bde10a2e45291314",
+          "predictions": "3211e6aefc4dcb48006be405d9dad0b9d2cd110af662143c2d5ff5f4ff34d023",
+          "logical_failure": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+        },
+        "variant_digests": {
+          "code": "2c4dfa30564b4f883d6a14766a797615d0e1cba59ec811f3dcfc4a5215c8f58e",
+          "circuit": "7bbfd4cbe020c979da107e4481b71c113241b68892482a32cb2c8b213f020a9d",
+          "dem": "ce2e34a731d0caaa7060e8def6987f289082a616eb612003589120ab9956e021",
+          "samples": "8ec14c15bc7b3136d3dd1d05f6eb994bac3c884e88683a54e70dfc71a6fd053d",
+          "predictions": "12b9e45a5ee904f380f607c31bc15233a2d65cb9ae8cd58cc736c6d3d3c828f7",
+          "logical_failure": "b9e86225a402709497667a3c613ec39191eadaf529a6714410d2edeb38372103"
+        },
+        "label_type": "Observed Functional Dependency in the executed perturbation domain"
+      },
+      {
+        "project": "Quits",
+        "anchor": "quits-qlp",
+        "coordinate": "sampler_seed",
+        "variant_configuration": {
+          "code": "QLP",
+          "extractor": "zxcoloration",
+          "noise": "SD6",
+          "rounds": 2,
+          "decompose_errors": true,
+          "shots": 8,
+          "sampler_seed": 8,
+          "decoder": "PyMatching",
+          "decoder_seed": 13
+        },
+        "status": "executed",
+        "changed_nodes": [
+          "samples",
+          "predictions"
+        ],
+        "unchanged_nodes": [
+          "code",
+          "circuit",
+          "dem",
+          "logical_failure"
+        ],
+        "base_digests": {
+          "code": "2c4dfa30564b4f883d6a14766a797615d0e1cba59ec811f3dcfc4a5215c8f58e",
+          "circuit": "7bbfd4cbe020c979da107e4481b71c113241b68892482a32cb2c8b213f020a9d",
+          "dem": "ce2e34a731d0caaa7060e8def6987f289082a616eb612003589120ab9956e021",
+          "samples": "4bb6ae5a9ffad181bb559c2a6b538f70e272c06441323836bde10a2e45291314",
+          "predictions": "3211e6aefc4dcb48006be405d9dad0b9d2cd110af662143c2d5ff5f4ff34d023",
+          "logical_failure": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+        },
+        "variant_digests": {
+          "code": "2c4dfa30564b4f883d6a14766a797615d0e1cba59ec811f3dcfc4a5215c8f58e",
+          "circuit": "7bbfd4cbe020c979da107e4481b71c113241b68892482a32cb2c8b213f020a9d",
+          "dem": "ce2e34a731d0caaa7060e8def6987f289082a616eb612003589120ab9956e021",
+          "samples": "2bb9e4475574f122d45a6f4c8c58c84a81d177ee484ed39dca0e28c624e3255a",
+          "predictions": "857a9b3bcf57c9641d3c581b0f23d9e79cdc5747b3663fc7acd3bf7a2e8d2c7c",
+          "logical_failure": "256f7d7d5c23f7defb1933549c248c26bdf2fc79c1de06a144cb89b0e74e17f3"
+        },
+        "label_type": "Observed Functional Dependency in the executed perturbation domain"
+      }
+    ],
+    "labels_kept_separate": true
+  },
+  "acceptance": {
+    "all_structural_prechecks_passed": true,
+    "unique_design_ids": true,
+    "orders_cover_same_designs": true,
+    "g3_all_legal_perturbations_executed": true,
+    "development_and_holdout_present": true
+  }
+}

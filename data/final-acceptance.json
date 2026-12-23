@@ -1,0 +1,51 @@
+{
+  "status": "passed",
+  "checks_passed": 220,
+  "paper": "E:\\ISCAS OOPSLA ESOP\\OOPSLA (2)\\paper\\tcad\\main.pdf",
+  "paper_sha256": "917aa5e4e09ff467a54872d783781e80979012ec47ba13e4d224cb056ec0a91c",
+  "paper_pages": 6,
+  "historical_files_verified": 43,
+  "phase4_jobs": 2486,
+  "final_regression": {
+    "tcad": {
+      "command": [
+        "E:\\ISCAS OOPSLA ESOP\\.harness\\envs\\qldpc-submission-audit\\Scripts\\python.exe",
+        "-m",
+        "pytest",
+        "experiments/tcad",
+        "-q"
+      ],
+      "exit_code": 0,
+      "passed": 64,
+      "failed": 0,
+      "failed_tests": [],
+      "new_regressions": [],
+      "duration_seconds": 13.73,
+      "log": "final-tcad-regression.log"
+    },
+    "project": {
+      "command": [
+        "E:\\ISCAS OOPSLA ESOP\\.harness\\envs\\qldpc-submission-audit\\Scripts\\python.exe",
+        "-m",
+        "pytest",
+        "experiments",
+        "-q"
+      ],
+      "exit_code": 1,
+      "passed": 282,
+      "failed": 2,
+      "failed_tests": [
+        "experiments/test_artifact_hygiene.py::test_ci_uses_the_shared_comparator_rather_than_a_private_one",
+        "experiments/test_silent_error.py::test_stale_dem_does_not_move_aggregate_rate"
+      ],
+      "new_regressions": [],
+      "duration_seconds": 123.42,
+      "log": "final-project-regression.log"
+    },
+    "new_regressions": 0,
+    "known_project_failures": [
+      "experiments/test_artifact_hygiene.py::test_ci_uses_the_shared_comparator_rather_than_a_private_one",
+      "experiments/test_silent_error.py::test_stale_dem_does_not_move_aggregate_rate"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "checks_passed": 17,
+  "occurrence_pairs": 888,
+  "physical_clusters": 142,
+  "pareto_scope": "Original order only; every method executes the same 142 designs",
+  "ours_direct_ratio": 6.130064463638498,
+  "ours_direct_ci95": [
+    4.8558917289363785,
+    7.728825051968
+  ]
+}
