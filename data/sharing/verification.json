@@ -1,0 +1,23 @@
+{
+  "counts": {
+    "demands": 8280,
+    "k": 5214,
+    "full": 6960,
+    "requests": 1440,
+    "artifact_comparisons": 74520,
+    "summary_comparisons": 12960,
+    "timed_plans": 2592
+  },
+  "templates": 48,
+  "checksums": 324,
+  "source": "37ba422bfa532daff64b3f213c912e48203338ddbe3d9f984b36356c0e820d8b",
+  "intervals_verified": 8,
+  "manual_partitions": [
+    "whole",
+    "dataset",
+    "stage"
+  ],
+  "raw_artifact_check": "Stored per-method comparison results, not a second simulation.",
+  "statistics": "c47c2734693bf8b5b8a14648c2ae107e87825a8be2b116f1f32850443af6895f",
+  "success": true
+}

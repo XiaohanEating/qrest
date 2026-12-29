@@ -1,31 +1,7 @@
-# OOPSLA artifact — pinned dependency versions
-#
-# Generated on the reference machine (Windows, conda env "qldpc") on 2026-10-08.
-# This is a `pip freeze --all` of the exact interpreter that produced every
-# checked-in artifact (cone_table.*, artifact_invariance.*, quant_evidence.*).
-#
-# Install with:
-#     python -m pip install -r requirements-lock.txt
-# or, preferably, with the conda environment (recommended, pins the interpreter):
-#     conda env create -f environment.yml && conda activate oopsla-quits
-#
-# Python: 3.11.17 (CPython, win_amd64)
-#
-# NOTE on `quits`: the *pinned reference tree* under ../third_party/
-# quits-0f36b8c5a9b81d6b7be0cef2c81c61b5850c0452 is the ground truth for every
-# measurement in experiments/quant_evidence.py.  It is NOT installed as a
-# package; quant_evidence.py puts that tree's `src/` first on sys.path and
-# asserts the imported module comes from there.  The `quits==1.2.0` wheel below
-# is only needed for its runtime dependencies (numpy/scipy/stim/ldpc/...).
-#
-# NOTE on `pip`: the reference environment's pip is a conda-managed build
-# installed from a temporary local path, so it is listed here by its resolved
-# version (26.2.1) rather than by path.
-
-# --- interpreter -------------------------------------------------------------
-# python == 3.11.17
-
-# --- direct dependencies of this artifact ------------------------------------
+# QReST experiment environment for CPython 3.11.17
+# QUITS metadata is used by the campaign. The adapter imports the bundled source.
+psutil==7.2.2
+pymandala==0.2.0a0
 numpy==2.4.6
 scipy==1.17.1
 stim==1.16.0
@@ -34,7 +10,7 @@ qldpc==0.4.1
 quits==1.2.0
 pytest==9.1.1
 
-# --- full resolved environment (`pip freeze --all`) ---------------------------
+# Additional dependencies pinned on the reference host.
 cffi==2.1.1
 clarabel==0.11.1
 cloudpickle==3.1.2

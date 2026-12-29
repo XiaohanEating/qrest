@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "qrest"
 version = "1.0.0"
-description = "Reliable incremental simulation for quantum error correction design space exploration"
+description = "Stage-level computation reuse for quantum error correction design space exploration"
 requires-python = ">=3.11,<3.12"
 license = {file = "LICENSE"}
 

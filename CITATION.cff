@@ -1,7 +1,9 @@
 cff-version: 1.2.0
-title: QReST: Reliable Incremental Simulation for Quantum Error Correction Design Space Exploration
+title: "QReST: Scaling Quantum Error Correction Design Space Exploration Through Computation Reuse"
 type: software
-message: Please cite the QReST paper and this software release when using the code or data.
+message: Please cite this software and record the commit used for your experiments.
+repository-code: "https://github.com/XiaohanEating/qrest"
+license: MIT
 authors:
   - family-names: Yu
     given-names: Xiaohan

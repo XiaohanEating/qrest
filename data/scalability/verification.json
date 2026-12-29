@@ -1,0 +1,14 @@
+{
+  "success": true,
+  "checks": {
+    "composed_prior_partitions": 9,
+    "matched_requests": 89600,
+    "matched_arrays": 268800,
+    "sample_lifetimes": 35,
+    "complete_comparisons": 9,
+    "binomial_intervals": 80,
+    "paired_risk_ratios": 4
+  },
+  "hashes_verified": 35,
+  "note": "Timing, resource and output digests are original measurements. Counting and lifetime checks are independently reconstructed."
+}

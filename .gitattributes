@@ -1,0 +1,10 @@
+# Stable text for ordinary files and byte-exact experiment inputs for both platforms.
+* text=auto eol=lf
+src/tcad_incremental/** -text
+experiments/tcad/sharing/** -text
+experiments/tcad/sharing_analysis/** -text
+experiments/tcad/scalability/** -text
+data/sharing/** -text
+data/scalability/** -text
+data/phase3/workload-manifest.json -text
+data/matched-p0/summary.json -text
